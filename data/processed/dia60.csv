@@ -1,0 +1,591 @@
+account_id,uso_mes0,uso_mes1,velocidad,y_baja_61_120
+WS-00001,0.933,1.0,Estable o al alza,0
+WS-00009,1.0,1.0,Estable o al alza,0
+WS-00021,1.0,0.161,Caída ≥50%,1
+WS-00031,0.0,0.742,Sin base (mes 0 sin actividad),0
+WS-00034,0.889,1.0,Estable o al alza,0
+WS-00038,0.963,1.0,Estable o al alza,0
+WS-00044,0.893,1.0,Estable o al alza,0
+WS-00047,0.1,0.0,Caída ≥50%,1
+WS-00051,1.0,0.0,Caída ≥50%,1
+WS-00069,1.0,1.0,Estable o al alza,0
+WS-00070,0.739,1.0,Estable o al alza,0
+WS-00077,0.857,1.0,Estable o al alza,1
+WS-00081,1.0,0.067,Caída ≥50%,1
+WS-00090,0.714,1.0,Estable o al alza,0
+WS-00100,1.0,1.0,Estable o al alza,0
+WS-00104,0.885,1.0,Estable o al alza,0
+WS-00109,0.727,1.0,Estable o al alza,1
+WS-00117,1.0,1.0,Estable o al alza,0
+WS-00152,0.679,1.0,Estable o al alza,1
+WS-00158,1.0,1.0,Estable o al alza,0
+WS-00165,1.0,0.839,Caída <50%,0
+WS-00170,0.7,1.0,Estable o al alza,0
+WS-00173,0.357,1.0,Estable o al alza,0
+WS-00176,1.0,0.935,Caída <50%,1
+WS-00177,1.0,1.0,Estable o al alza,0
+WS-00184,1.0,1.0,Estable o al alza,0
+WS-00193,0.786,1.0,Estable o al alza,1
+WS-00196,0.556,0.774,Estable o al alza,1
+WS-00203,0.917,1.0,Estable o al alza,0
+WS-00212,1.0,1.0,Estable o al alza,0
+WS-00215,1.0,0.9,Caída <50%,1
+WS-00237,0.833,1.0,Estable o al alza,0
+WS-00238,0.88,1.0,Estable o al alza,0
+WS-00239,1.0,1.0,Estable o al alza,0
+WS-00246,1.0,1.0,Estable o al alza,0
+WS-00251,1.0,0.839,Caída <50%,0
+WS-00255,1.0,1.0,Estable o al alza,0
+WS-00259,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-00262,0.875,1.0,Estable o al alza,0
+WS-00266,1.0,0.967,Caída <50%,1
+WS-00270,0.357,0.733,Estable o al alza,1
+WS-00281,0.8,0.968,Estable o al alza,0
+WS-00285,0.0,0.567,Sin base (mes 0 sin actividad),0
+WS-00291,0.889,1.0,Estable o al alza,0
+WS-00292,0.682,0.452,Caída <50%,1
+WS-00301,1.0,1.0,Estable o al alza,0
+WS-00302,0.963,1.0,Estable o al alza,0
+WS-00304,1.0,1.0,Estable o al alza,0
+WS-00310,1.0,0.667,Caída <50%,1
+WS-00320,0.964,0.1,Caída ≥50%,1
+WS-00321,0.571,1.0,Estable o al alza,0
+WS-00322,1.0,0.867,Caída <50%,0
+WS-00324,0.923,0.9,Caída <50%,0
+WS-00326,1.0,1.0,Estable o al alza,0
+WS-00331,0.833,0.967,Estable o al alza,0
+WS-00338,1.0,0.2,Caída ≥50%,0
+WS-00340,1.0,1.0,Estable o al alza,0
+WS-00341,0.619,1.0,Estable o al alza,0
+WS-00347,0.967,0.833,Caída <50%,0
+WS-00352,0.81,1.0,Estable o al alza,0
+WS-00354,0.375,1.0,Estable o al alza,0
+WS-00355,1.0,0.833,Caída <50%,1
+WS-00357,0.967,1.0,Estable o al alza,0
+WS-00367,0.9,0.5,Caída <50%,1
+WS-00368,1.0,1.0,Estable o al alza,0
+WS-00379,1.0,1.0,Estable o al alza,1
+WS-00382,1.0,0.967,Caída <50%,0
+WS-00386,0.667,0.933,Estable o al alza,1
+WS-00404,0.842,0.967,Estable o al alza,0
+WS-00417,0.1,1.0,Estable o al alza,0
+WS-00422,1.0,0.233,Caída ≥50%,0
+WS-00426,1.0,1.0,Estable o al alza,0
+WS-00431,0.455,0.867,Estable o al alza,0
+WS-00432,0.895,0.3,Caída ≥50%,1
+WS-00443,1.0,0.1,Caída ≥50%,1
+WS-00444,0.524,0.968,Estable o al alza,0
+WS-00445,0.833,1.0,Estable o al alza,0
+WS-00459,1.0,0.967,Caída <50%,0
+WS-00461,1.0,1.0,Estable o al alza,1
+WS-00467,1.0,1.0,Estable o al alza,0
+WS-00470,1.0,0.935,Caída <50%,0
+WS-00474,1.0,1.0,Estable o al alza,0
+WS-00485,0.0,0.742,Sin base (mes 0 sin actividad),0
+WS-00487,1.0,1.0,Estable o al alza,0
+WS-00494,1.0,1.0,Estable o al alza,0
+WS-00497,1.0,1.0,Estable o al alza,0
+WS-00501,1.0,1.0,Estable o al alza,0
+WS-00502,1.0,0.9,Caída <50%,0
+WS-00507,1.0,1.0,Estable o al alza,0
+WS-00508,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-00513,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-00523,0.905,0.968,Estable o al alza,1
+WS-00524,1.0,1.0,Estable o al alza,0
+WS-00528,0.926,1.0,Estable o al alza,0
+WS-00538,1.0,1.0,Estable o al alza,0
+WS-00548,0.5,1.0,Estable o al alza,0
+WS-00553,1.0,1.0,Estable o al alza,0
+WS-00559,1.0,1.0,Estable o al alza,1
+WS-00564,0.833,1.0,Estable o al alza,0
+WS-00565,1.0,0.935,Caída <50%,0
+WS-00566,1.0,0.933,Caída <50%,0
+WS-00571,0.87,1.0,Estable o al alza,1
+WS-00581,0.963,0.968,Estable o al alza,0
+WS-00588,1.0,0.5,Caída ≥50%,1
+WS-00592,1.0,1.0,Estable o al alza,0
+WS-00604,1.0,1.0,Estable o al alza,0
+WS-00611,0.947,0.677,Caída <50%,0
+WS-00614,1.0,1.0,Estable o al alza,0
+WS-00637,0.579,1.0,Estable o al alza,1
+WS-00638,1.0,0.967,Caída <50%,1
+WS-00642,1.0,1.0,Estable o al alza,0
+WS-00650,1.0,0.968,Caída <50%,0
+WS-00655,1.0,1.0,Estable o al alza,0
+WS-00656,0.929,1.0,Estable o al alza,1
+WS-00663,1.0,0.533,Caída <50%,1
+WS-00667,1.0,1.0,Estable o al alza,0
+WS-00669,1.0,1.0,Estable o al alza,0
+WS-00673,0.8,0.967,Estable o al alza,1
+WS-00674,0.636,1.0,Estable o al alza,0
+WS-00678,1.0,1.0,Estable o al alza,0
+WS-00679,1.0,1.0,Estable o al alza,0
+WS-00683,0.759,1.0,Estable o al alza,0
+WS-00690,1.0,0.8,Caída <50%,0
+WS-00697,0.607,1.0,Estable o al alza,0
+WS-00699,0.931,0.7,Caída <50%,0
+WS-00702,0.429,1.0,Estable o al alza,0
+WS-00714,0.7,1.0,Estable o al alza,0
+WS-00715,0.833,0.967,Estable o al alza,0
+WS-00722,1.0,1.0,Estable o al alza,1
+WS-00723,1.0,1.0,Estable o al alza,0
+WS-00729,0.938,1.0,Estable o al alza,0
+WS-00738,1.0,1.0,Estable o al alza,0
+WS-00748,0.727,1.0,Estable o al alza,0
+WS-00749,1.0,1.0,Estable o al alza,0
+WS-00751,1.0,1.0,Estable o al alza,0
+WS-00764,0.75,1.0,Estable o al alza,0
+WS-00771,0.9,0.839,Caída <50%,1
+WS-00774,1.0,0.9,Caída <50%,0
+WS-00779,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-00781,0.52,0.8,Estable o al alza,0
+WS-00785,1.0,1.0,Estable o al alza,1
+WS-00791,1.0,1.0,Estable o al alza,0
+WS-00796,1.0,0.967,Caída <50%,0
+WS-00802,1.0,1.0,Estable o al alza,0
+WS-00809,1.0,0.7,Caída <50%,0
+WS-00810,0.286,1.0,Estable o al alza,0
+WS-00811,0.444,0.767,Estable o al alza,0
+WS-00820,1.0,1.0,Estable o al alza,1
+WS-00824,1.0,1.0,Estable o al alza,1
+WS-00833,0.684,1.0,Estable o al alza,0
+WS-00835,0.667,0.871,Estable o al alza,0
+WS-00843,1.0,1.0,Estable o al alza,0
+WS-00844,0.793,1.0,Estable o al alza,0
+WS-00846,1.0,1.0,Estable o al alza,0
+WS-00849,0.421,1.0,Estable o al alza,0
+WS-00851,0.75,1.0,Estable o al alza,0
+WS-00856,1.0,1.0,Estable o al alza,1
+WS-00858,0.833,0.6,Caída <50%,0
+WS-00861,0.8,1.0,Estable o al alza,0
+WS-00868,0.926,1.0,Estable o al alza,0
+WS-00895,0.767,0.833,Estable o al alza,0
+WS-00899,0.84,1.0,Estable o al alza,0
+WS-00905,1.0,1.0,Estable o al alza,0
+WS-00907,1.0,1.0,Estable o al alza,1
+WS-00910,0.867,0.933,Estable o al alza,0
+WS-00915,1.0,1.0,Estable o al alza,0
+WS-00920,1.0,0.9,Caída <50%,0
+WS-00921,1.0,1.0,Estable o al alza,0
+WS-00922,1.0,1.0,Estable o al alza,1
+WS-00933,1.0,1.0,Estable o al alza,0
+WS-00948,1.0,1.0,Estable o al alza,0
+WS-00950,1.0,0.903,Caída <50%,0
+WS-00953,1.0,1.0,Estable o al alza,0
+WS-00957,0.893,1.0,Estable o al alza,0
+WS-00962,0.0,0.133,Sin base (mes 0 sin actividad),1
+WS-00967,0.786,1.0,Estable o al alza,1
+WS-00969,0.474,0.226,Caída ≥50%,0
+WS-00975,1.0,1.0,Estable o al alza,0
+WS-00981,0.917,1.0,Estable o al alza,1
+WS-00984,1.0,1.0,Estable o al alza,0
+WS-00986,0.808,0.935,Estable o al alza,0
+WS-00990,1.0,1.0,Estable o al alza,0
+WS-00994,1.0,1.0,Estable o al alza,1
+WS-01002,0.724,1.0,Estable o al alza,0
+WS-01003,0.0,0.7,Sin base (mes 0 sin actividad),0
+WS-01006,0.862,1.0,Estable o al alza,0
+WS-01007,0.967,1.0,Estable o al alza,0
+WS-01047,1.0,1.0,Estable o al alza,1
+WS-01053,1.0,1.0,Estable o al alza,1
+WS-01056,0.963,1.0,Estable o al alza,0
+WS-01066,1.0,0.774,Caída <50%,0
+WS-01072,1.0,1.0,Estable o al alza,0
+WS-01083,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-01090,1.0,1.0,Estable o al alza,0
+WS-01092,1.0,1.0,Estable o al alza,0
+WS-01103,1.0,1.0,Estable o al alza,0
+WS-01120,0.2,0.645,Estable o al alza,0
+WS-01123,1.0,0.967,Caída <50%,0
+WS-01125,0.0,0.065,Sin base (mes 0 sin actividad),0
+WS-01126,0.652,1.0,Estable o al alza,0
+WS-01127,0.579,0.933,Estable o al alza,0
+WS-01129,0.722,0.871,Estable o al alza,0
+WS-01137,0.75,0.967,Estable o al alza,0
+WS-01151,1.0,1.0,Estable o al alza,0
+WS-01152,1.0,1.0,Estable o al alza,0
+WS-01153,1.0,1.0,Estable o al alza,0
+WS-01158,1.0,0.967,Caída <50%,0
+WS-01160,0.429,1.0,Estable o al alza,0
+WS-01161,1.0,1.0,Estable o al alza,0
+WS-01174,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-01175,0.067,0.935,Estable o al alza,0
+WS-01186,1.0,1.0,Estable o al alza,0
+WS-01188,1.0,1.0,Estable o al alza,0
+WS-01190,1.0,1.0,Estable o al alza,0
+WS-01201,1.0,0.968,Caída <50%,0
+WS-01209,0.222,0.903,Estable o al alza,0
+WS-01211,0.643,0.933,Estable o al alza,0
+WS-01212,0.875,0.867,Caída <50%,1
+WS-01213,0.8,1.0,Estable o al alza,0
+WS-01221,1.0,1.0,Estable o al alza,0
+WS-01228,1.0,1.0,Estable o al alza,0
+WS-01229,1.0,1.0,Estable o al alza,0
+WS-01234,1.0,1.0,Estable o al alza,1
+WS-01236,0.571,1.0,Estable o al alza,0
+WS-01242,1.0,1.0,Estable o al alza,0
+WS-01247,1.0,1.0,Estable o al alza,0
+WS-01249,1.0,1.0,Estable o al alza,0
+WS-01254,1.0,1.0,Estable o al alza,0
+WS-01257,1.0,1.0,Estable o al alza,0
+WS-01259,0.65,0.933,Estable o al alza,1
+WS-01260,0.667,0.065,Caída ≥50%,1
+WS-01270,0.885,1.0,Estable o al alza,0
+WS-01271,0.286,0.567,Estable o al alza,0
+WS-01273,0.429,1.0,Estable o al alza,0
+WS-01279,0.0,0.567,Sin base (mes 0 sin actividad),1
+WS-01289,0.588,1.0,Estable o al alza,0
+WS-01290,0.259,1.0,Estable o al alza,1
+WS-01291,0.5,0.967,Estable o al alza,0
+WS-01296,0.727,1.0,Estable o al alza,1
+WS-01301,1.0,1.0,Estable o al alza,1
+WS-01307,0.8,0.871,Estable o al alza,0
+WS-01316,0.19,0.032,Caída ≥50%,0
+WS-01318,1.0,0.968,Caída <50%,0
+WS-01322,0.714,1.0,Estable o al alza,0
+WS-01331,1.0,0.968,Caída <50%,0
+WS-01341,1.0,0.667,Caída <50%,0
+WS-01349,0.941,1.0,Estable o al alza,0
+WS-01351,1.0,0.935,Caída <50%,0
+WS-01356,0.231,0.4,Estable o al alza,1
+WS-01360,0.857,1.0,Estable o al alza,0
+WS-01361,1.0,1.0,Estable o al alza,0
+WS-01363,0.867,0.871,Estable o al alza,0
+WS-01372,1.0,0.839,Caída <50%,1
+WS-01376,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-01377,0.5,0.967,Estable o al alza,0
+WS-01378,0.267,0.387,Estable o al alza,1
+WS-01385,0.5,1.0,Estable o al alza,0
+WS-01386,0.778,1.0,Estable o al alza,1
+WS-01388,0.2,1.0,Estable o al alza,1
+WS-01389,0.714,1.0,Estable o al alza,1
+WS-01392,0.857,1.0,Estable o al alza,0
+WS-01393,0.938,1.0,Estable o al alza,1
+WS-01400,0.875,0.133,Caída ≥50%,0
+WS-01404,1.0,1.0,Estable o al alza,1
+WS-01412,1.0,0.267,Caída ≥50%,0
+WS-01413,1.0,0.968,Caída <50%,1
+WS-01425,1.0,1.0,Estable o al alza,0
+WS-01444,0.96,1.0,Estable o al alza,0
+WS-01445,0.85,0.871,Estable o al alza,0
+WS-01454,0.308,0.3,Caída <50%,0
+WS-01457,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-01464,0.68,0.5,Caída <50%,0
+WS-01473,0.111,0.533,Estable o al alza,0
+WS-01477,1.0,1.0,Estable o al alza,0
+WS-01480,1.0,1.0,Estable o al alza,0
+WS-01489,0.4,0.613,Estable o al alza,0
+WS-01490,1.0,1.0,Estable o al alza,0
+WS-01496,1.0,1.0,Estable o al alza,1
+WS-01501,1.0,0.968,Caída <50%,0
+WS-01503,0.75,1.0,Estable o al alza,0
+WS-01504,0.783,0.871,Estable o al alza,0
+WS-01517,0.867,0.935,Estable o al alza,0
+WS-01527,0.615,0.933,Estable o al alza,0
+WS-01530,1.0,1.0,Estable o al alza,0
+WS-01537,0.793,1.0,Estable o al alza,1
+WS-01538,1.0,0.967,Caída <50%,0
+WS-01541,1.0,0.806,Caída <50%,0
+WS-01544,0.154,0.867,Estable o al alza,0
+WS-01549,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-01570,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-01581,0.75,0.774,Estable o al alza,0
+WS-01592,0.607,1.0,Estable o al alza,0
+WS-01594,1.0,0.967,Caída <50%,0
+WS-01604,1.0,1.0,Estable o al alza,0
+WS-01606,1.0,0.935,Caída <50%,0
+WS-01610,1.0,0.967,Caída <50%,0
+WS-01615,0.583,1.0,Estable o al alza,1
+WS-01620,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-01621,0.889,1.0,Estable o al alza,0
+WS-01630,0.0,0.871,Sin base (mes 0 sin actividad),1
+WS-01635,1.0,1.0,Estable o al alza,1
+WS-01636,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-01640,1.0,1.0,Estable o al alza,1
+WS-01645,0.714,0.933,Estable o al alza,0
+WS-01669,0.684,1.0,Estable o al alza,0
+WS-01674,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-01677,1.0,0.968,Caída <50%,0
+WS-01686,0.846,0.935,Estable o al alza,0
+WS-01697,0.462,0.8,Estable o al alza,1
+WS-01700,0.933,0.9,Caída <50%,0
+WS-01701,0.0,0.2,Sin base (mes 0 sin actividad),1
+WS-01710,1.0,1.0,Estable o al alza,0
+WS-01717,1.0,1.0,Estable o al alza,0
+WS-01725,1.0,1.0,Estable o al alza,0
+WS-01733,1.0,1.0,Estable o al alza,1
+WS-01736,1.0,1.0,Estable o al alza,0
+WS-01737,1.0,1.0,Estable o al alza,0
+WS-01740,1.0,0.967,Caída <50%,0
+WS-01741,0.636,1.0,Estable o al alza,0
+WS-01746,0.95,1.0,Estable o al alza,0
+WS-01748,0.7,0.9,Estable o al alza,0
+WS-01749,1.0,1.0,Estable o al alza,0
+WS-01751,1.0,0.968,Caída <50%,0
+WS-01755,1.0,1.0,Estable o al alza,0
+WS-01764,0.96,0.968,Estable o al alza,1
+WS-01770,0.875,0.933,Estable o al alza,0
+WS-01787,0.667,1.0,Estable o al alza,0
+WS-01791,1.0,1.0,Estable o al alza,0
+WS-01812,0.667,1.0,Estable o al alza,1
+WS-01817,1.0,1.0,Estable o al alza,0
+WS-01821,0.696,0.867,Estable o al alza,0
+WS-01833,0.0,1.0,Sin base (mes 0 sin actividad),0
+WS-01852,0.957,1.0,Estable o al alza,0
+WS-01854,0.957,1.0,Estable o al alza,0
+WS-01859,0.0,0.29,Sin base (mes 0 sin actividad),1
+WS-01862,1.0,0.967,Caída <50%,1
+WS-01865,1.0,0.968,Caída <50%,0
+WS-01872,1.0,0.0,Caída ≥50%,0
+WS-01881,1.0,0.667,Caída <50%,1
+WS-01889,1.0,1.0,Estable o al alza,0
+WS-01892,0.0,0.467,Sin base (mes 0 sin actividad),1
+WS-01897,1.0,0.933,Caída <50%,0
+WS-01905,1.0,0.935,Caída <50%,0
+WS-01912,0.933,1.0,Estable o al alza,1
+WS-01924,1.0,0.9,Caída <50%,1
+WS-01931,0.714,0.933,Estable o al alza,0
+WS-01972,0.933,0.839,Caída <50%,0
+WS-01978,0.714,0.548,Caída <50%,0
+WS-01984,0.857,1.0,Estable o al alza,0
+WS-02002,0.0,0.433,Sin base (mes 0 sin actividad),0
+WS-02033,1.0,1.0,Estable o al alza,0
+WS-02037,0.739,1.0,Estable o al alza,1
+WS-02040,1.0,0.935,Caída <50%,1
+WS-02042,0.0,0.067,Sin base (mes 0 sin actividad),1
+WS-02045,1.0,1.0,Estable o al alza,0
+WS-02071,1.0,0.613,Caída <50%,0
+WS-02074,0.6,0.935,Estable o al alza,0
+WS-02083,0.5,1.0,Estable o al alza,1
+WS-02085,0.9,0.967,Estable o al alza,0
+WS-02086,1.0,0.933,Caída <50%,1
+WS-02090,0.5,0.9,Estable o al alza,0
+WS-02097,0.385,0.667,Estable o al alza,1
+WS-02110,1.0,1.0,Estable o al alza,0
+WS-02111,1.0,1.0,Estable o al alza,0
+WS-02112,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-02116,0.375,0.7,Estable o al alza,0
+WS-02120,0.0,1.0,Sin base (mes 0 sin actividad),1
+WS-02126,0.667,0.774,Estable o al alza,0
+WS-02128,1.0,0.567,Caída <50%,0
+WS-02129,0.417,0.1,Caída ≥50%,0
+WS-02134,1.0,0.871,Caída <50%,0
+WS-02147,1.0,0.968,Caída <50%,0
+WS-02154,0.0,0.903,Sin base (mes 0 sin actividad),0
+WS-02167,1.0,1.0,Estable o al alza,0
+WS-02170,1.0,0.968,Caída <50%,1
+WS-02173,0.81,0.967,Estable o al alza,0
+WS-02198,1.0,1.0,Estable o al alza,0
+WS-02201,1.0,0.267,Caída ≥50%,1
+WS-02208,0.0,0.677,Sin base (mes 0 sin actividad),1
+WS-02209,1.0,1.0,Estable o al alza,0
+WS-02212,1.0,0.267,Caída ≥50%,0
+WS-02217,1.0,1.0,Estable o al alza,1
+WS-02223,1.0,1.0,Estable o al alza,1
+WS-02227,1.0,1.0,Estable o al alza,0
+WS-02231,0.0,0.548,Sin base (mes 0 sin actividad),1
+WS-02239,0.375,1.0,Estable o al alza,0
+WS-02245,0.895,0.867,Caída <50%,0
+WS-02251,0.857,1.0,Estable o al alza,0
+WS-02252,1.0,0.733,Caída <50%,0
+WS-02254,0.182,0.387,Estable o al alza,1
+WS-02257,0.958,1.0,Estable o al alza,0
+WS-02273,0.448,0.645,Estable o al alza,0
+WS-02278,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-02279,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-02281,0.778,1.0,Estable o al alza,0
+WS-02288,0.857,0.967,Estable o al alza,0
+WS-02292,1.0,1.0,Estable o al alza,0
+WS-02293,1.0,0.267,Caída ≥50%,1
+WS-02295,0.714,1.0,Estable o al alza,0
+WS-02301,0.833,0.9,Estable o al alza,0
+WS-02303,0.727,1.0,Estable o al alza,0
+WS-02309,1.0,1.0,Estable o al alza,1
+WS-02312,1.0,1.0,Estable o al alza,0
+WS-02320,0.786,0.871,Estable o al alza,1
+WS-02323,0.444,1.0,Estable o al alza,0
+WS-02343,1.0,0.933,Caída <50%,1
+WS-02359,1.0,1.0,Estable o al alza,1
+WS-02363,0.333,0.806,Estable o al alza,0
+WS-02377,1.0,0.833,Caída <50%,0
+WS-02378,1.0,0.5,Caída ≥50%,1
+WS-02379,1.0,1.0,Estable o al alza,1
+WS-02395,1.0,0.967,Caída <50%,0
+WS-02398,0.448,1.0,Estable o al alza,0
+WS-02405,0.818,0.6,Caída <50%,1
+WS-02415,1.0,1.0,Estable o al alza,0
+WS-02424,0.769,1.0,Estable o al alza,0
+WS-02437,0.64,0.9,Estable o al alza,0
+WS-02445,1.0,1.0,Estable o al alza,0
+WS-02446,0.0,0.367,Sin base (mes 0 sin actividad),1
+WS-02448,1.0,0.968,Caída <50%,1
+WS-02456,1.0,1.0,Estable o al alza,0
+WS-02459,0.867,0.871,Estable o al alza,1
+WS-02469,0.895,0.613,Caída <50%,0
+WS-02474,1.0,1.0,Estable o al alza,0
+WS-02475,0.483,0.032,Caída ≥50%,1
+WS-02484,1.0,1.0,Estable o al alza,0
+WS-02488,0.857,1.0,Estable o al alza,0
+WS-02499,1.0,1.0,Estable o al alza,0
+WS-02505,0.593,0.419,Caída <50%,1
+WS-02509,0.769,1.0,Estable o al alza,1
+WS-02514,0.871,1.0,Estable o al alza,1
+WS-02515,0.0,0.419,Sin base (mes 0 sin actividad),0
+WS-02519,0.429,0.133,Caída ≥50%,0
+WS-02524,1.0,1.0,Estable o al alza,0
+WS-02529,0.913,0.903,Caída <50%,1
+WS-02533,1.0,1.0,Estable o al alza,0
+WS-02536,0.917,0.9,Caída <50%,0
+WS-02541,1.0,1.0,Estable o al alza,0
+WS-02558,0.923,1.0,Estable o al alza,0
+WS-02562,0.667,0.867,Estable o al alza,1
+WS-02570,1.0,1.0,Estable o al alza,0
+WS-02574,0.931,1.0,Estable o al alza,0
+WS-02586,1.0,0.968,Caída <50%,0
+WS-02588,1.0,1.0,Estable o al alza,0
+WS-02600,1.0,0.935,Caída <50%,0
+WS-02603,1.0,1.0,Estable o al alza,1
+WS-02606,0.857,0.9,Estable o al alza,0
+WS-02608,0.5,0.806,Estable o al alza,0
+WS-02611,0.308,1.0,Estable o al alza,0
+WS-02613,1.0,1.0,Estable o al alza,0
+WS-02619,1.0,1.0,Estable o al alza,0
+WS-02633,1.0,1.0,Estable o al alza,1
+WS-02642,0.963,1.0,Estable o al alza,0
+WS-02653,0.667,0.968,Estable o al alza,0
+WS-02657,0.6,0.452,Caída <50%,0
+WS-02664,0.25,0.161,Caída <50%,1
+WS-02682,1.0,1.0,Estable o al alza,0
+WS-02686,0.059,0.733,Estable o al alza,0
+WS-02689,1.0,0.968,Caída <50%,0
+WS-02692,1.0,1.0,Estable o al alza,0
+WS-02694,0.6,1.0,Estable o al alza,0
+WS-02697,1.0,1.0,Estable o al alza,0
+WS-02704,0.8,1.0,Estable o al alza,0
+WS-02718,0.786,1.0,Estable o al alza,0
+WS-02721,1.0,1.0,Estable o al alza,0
+WS-02725,1.0,1.0,Estable o al alza,0
+WS-02731,0.65,0.6,Caída <50%,0
+WS-02732,0.4,0.968,Estable o al alza,0
+WS-02734,0.955,1.0,Estable o al alza,0
+WS-02738,1.0,1.0,Estable o al alza,0
+WS-02741,0.5,1.0,Estable o al alza,0
+WS-02746,0.0,0.733,Sin base (mes 0 sin actividad),1
+WS-02754,0.48,0.4,Caída <50%,1
+WS-02766,0.25,0.0,Caída ≥50%,0
+WS-02781,1.0,1.0,Estable o al alza,0
+WS-02794,1.0,1.0,Estable o al alza,0
+WS-02798,1.0,1.0,Estable o al alza,1
+WS-02801,1.0,1.0,Estable o al alza,0
+WS-02802,0.724,0.2,Caída ≥50%,1
+WS-02813,0.857,0.9,Estable o al alza,0
+WS-02828,0.964,0.6,Caída <50%,0
+WS-02836,0.111,0.355,Estable o al alza,0
+WS-02856,1.0,0.871,Caída <50%,0
+WS-02865,1.0,1.0,Estable o al alza,1
+WS-02867,0.952,1.0,Estable o al alza,0
+WS-02869,1.0,1.0,Estable o al alza,0
+WS-02871,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-02872,0.963,0.516,Caída <50%,0
+WS-02873,1.0,0.6,Caída <50%,1
+WS-02886,0.852,0.867,Estable o al alza,0
+WS-02912,0.0,0.167,Sin base (mes 0 sin actividad),1
+WS-02914,1.0,1.0,Estable o al alza,0
+WS-02919,0.438,0.968,Estable o al alza,0
+WS-02922,0.222,1.0,Estable o al alza,1
+WS-02925,1.0,1.0,Estable o al alza,0
+WS-02934,1.0,1.0,Estable o al alza,0
+WS-02938,0.0,0.967,Sin base (mes 0 sin actividad),0
+WS-02940,0.4,0.967,Estable o al alza,0
+WS-02943,1.0,1.0,Estable o al alza,0
+WS-02953,1.0,1.0,Estable o al alza,0
+WS-02957,1.0,1.0,Estable o al alza,0
+WS-02960,0.846,1.0,Estable o al alza,0
+WS-02982,0.923,1.0,Estable o al alza,1
+WS-02986,0.96,1.0,Estable o al alza,0
+WS-02988,0.913,1.0,Estable o al alza,0
+WS-02989,1.0,1.0,Estable o al alza,0
+WS-03002,1.0,1.0,Estable o al alza,0
+WS-03004,1.0,0.967,Caída <50%,0
+WS-03008,1.0,1.0,Estable o al alza,0
+WS-03022,1.0,0.967,Caída <50%,0
+WS-03025,1.0,1.0,Estable o al alza,0
+WS-03027,0.133,0.935,Estable o al alza,0
+WS-03030,1.0,1.0,Estable o al alza,1
+WS-03039,1.0,1.0,Estable o al alza,0
+WS-03057,1.0,1.0,Estable o al alza,0
+WS-03058,1.0,0.968,Caída <50%,0
+WS-03059,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-03061,1.0,1.0,Estable o al alza,1
+WS-03069,0.696,1.0,Estable o al alza,0
+WS-03082,1.0,0.935,Caída <50%,1
+WS-03085,0.2,0.067,Caída ≥50%,1
+WS-03089,1.0,1.0,Estable o al alza,0
+WS-03095,0.7,0.367,Caída <50%,0
+WS-03097,1.0,1.0,Estable o al alza,0
+WS-03129,0.095,1.0,Estable o al alza,0
+WS-03130,0.8,0.935,Estable o al alza,0
+WS-03143,1.0,0.933,Caída <50%,0
+WS-03147,0.588,1.0,Estable o al alza,1
+WS-03149,1.0,0.935,Caída <50%,0
+WS-03155,0.571,1.0,Estable o al alza,0
+WS-03172,0.444,0.7,Estable o al alza,1
+WS-03176,1.0,1.0,Estable o al alza,0
+WS-03178,0.567,0.774,Estable o al alza,0
+WS-03179,0.0,0.067,Sin base (mes 0 sin actividad),1
+WS-03180,0.667,1.0,Estable o al alza,0
+WS-03181,1.0,0.935,Caída <50%,0
+WS-03185,1.0,0.933,Caída <50%,0
+WS-03187,0.87,1.0,Estable o al alza,0
+WS-03193,0.05,0.774,Estable o al alza,0
+WS-03194,1.0,1.0,Estable o al alza,1
+WS-03196,0.048,1.0,Estable o al alza,1
+WS-03199,0.69,0.871,Estable o al alza,0
+WS-03203,1.0,0.516,Caída <50%,1
+WS-03210,0.0,0.333,Sin base (mes 0 sin actividad),1
+WS-03216,0.893,0.967,Estable o al alza,0
+WS-03232,0.0,0.0,Sin base (mes 0 sin actividad),0
+WS-03237,0.9,1.0,Estable o al alza,0
+WS-03238,0.955,0.7,Caída <50%,0
+WS-03240,0.833,0.839,Estable o al alza,0
+WS-03245,1.0,1.0,Estable o al alza,0
+WS-03246,0.667,0.968,Estable o al alza,0
+WS-03247,1.0,1.0,Estable o al alza,0
+WS-03259,1.0,1.0,Estable o al alza,0
+WS-03260,0.824,1.0,Estable o al alza,1
+WS-03261,0.273,0.0,Caída ≥50%,1
+WS-03263,0.75,0.967,Estable o al alza,0
+WS-03267,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-03276,0.0,1.0,Sin base (mes 0 sin actividad),0
+WS-03283,0.947,0.516,Caída <50%,0
+WS-03287,0.793,1.0,Estable o al alza,0
+WS-03316,1.0,1.0,Estable o al alza,1
+WS-03320,0.727,1.0,Estable o al alza,0
+WS-03326,1.0,0.9,Caída <50%,1
+WS-03333,0.682,1.0,Estable o al alza,0
+WS-03342,1.0,1.0,Estable o al alza,0
+WS-03355,1.0,1.0,Estable o al alza,0
+WS-03356,0.824,0.935,Estable o al alza,0
+WS-03367,0.148,0.533,Estable o al alza,1
+WS-03379,1.0,1.0,Estable o al alza,0
+WS-03382,0.0,0.367,Sin base (mes 0 sin actividad),1
+WS-03385,0.042,0.367,Estable o al alza,0
+WS-03388,0.857,0.935,Estable o al alza,1
+WS-03396,0.0,0.0,Sin base (mes 0 sin actividad),1
+WS-03399,0.143,0.0,Caída ≥50%,0
+WS-03403,0.786,0.2,Caída ≥50%,0
+WS-03412,0.857,1.0,Estable o al alza,0
+WS-03416,1.0,0.7,Caída <50%,0
+WS-03431,0.448,1.0,Estable o al alza,0
+WS-03432,0.0,0.5,Sin base (mes 0 sin actividad),0
+WS-03435,0.885,0.967,Estable o al alza,0
+WS-03455,0.562,0.903,Estable o al alza,0
+WS-03456,0.842,0.677,Caída <50%,0
+WS-03459,1.0,1.0,Estable o al alza,1
+WS-03479,0.0,0.867,Sin base (mes 0 sin actividad),0
+WS-03495,0.296,0.033,Caída ≥50%,0
+WS-03509,1.0,0.194,Caída ≥50%,0
+WS-03511,1.0,0.967,Caída <50%,0
+WS-03520,0.565,1.0,Estable o al alza,0
+WS-03523,0.385,0.387,Estable o al alza,1
+WS-03525,0.875,1.0,Estable o al alza,1

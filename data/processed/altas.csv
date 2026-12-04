@@ -1,0 +1,987 @@
+account_id,fecha_inicio,dur,segmento,plan,cohorte
+WS-00001,2026-03-02,,Básico/Leads,Basic,2026-03
+WS-00002,2026-06-24,73.0,Básico/Leads,Basic,2026-06
+WS-00009,2026-06-03,,WhatsApp API,Professional,2026-06
+WS-00021,2026-04-06,61.0,Básico/Leads,Basic,2026-04
+WS-00026,2026-05-20,31.0,WhatsApp API,Professional,2026-05
+WS-00031,2026-06-17,,WhatsApp API,Professional,2026-06
+WS-00033,2026-07-08,,Básico/Leads,Basic,2026-07
+WS-00034,2026-05-05,,Básico/Leads,Basic,2026-05
+WS-00038,2026-06-04,,WhatsApp API,Professional,2026-06
+WS-00044,2026-04-03,,WhatsApp API,Professional,2026-04
+WS-00047,2026-03-12,92.0,WhatsApp API,Professional,2026-03
+WS-00048,2026-07-20,43.0,Básico/Leads,Basic,2026-07
+WS-00050,2026-07-13,36.0,WhatsApp API,Professional,2026-07
+WS-00051,2026-04-28,61.0,WhatsApp API,Professional,2026-04
+WS-00057,2026-07-20,,WhatsApp API,Professional,2026-07
+WS-00058,2026-04-23,45.0,WhatsApp API,Professional,2026-04
+WS-00064,2026-06-25,,Básico/Leads,Basic,2026-06
+WS-00069,2026-06-03,,WhatsApp API,Professional,2026-06
+WS-00070,2026-04-08,,Básico/Leads,Basic,2026-04
+WS-00075,2026-05-21,42.0,Básico/Leads,Basic,2026-05
+WS-00077,2026-03-18,92.0,Básico/Leads,Basic,2026-03
+WS-00081,2026-05-19,61.0,WhatsApp API,Professional,2026-05
+WS-00089,2026-06-09,41.0,WhatsApp API,Professional,2026-06
+WS-00090,2026-06-10,,WhatsApp API,Professional,2026-06
+WS-00093,2026-07-01,,Básico/Leads,Basic,2026-07
+WS-00098,2026-05-18,31.0,WhatsApp API,Professional,2026-05
+WS-00100,2026-05-20,,Básico/Leads,Basic,2026-05
+WS-00104,2026-06-05,,WhatsApp API,Professional,2026-06
+WS-00109,2026-04-09,72.0,Básico/Leads,Basic,2026-04
+WS-00117,2026-03-17,,Básico/Leads,Basic,2026-03
+WS-00118,2026-06-30,27.0,WhatsApp API,Professional,2026-06
+WS-00119,2026-06-23,71.0,WhatsApp API,Professional,2026-06
+WS-00139,2026-06-16,2.0,WhatsApp API,Professional,2026-06
+WS-00151,2026-04-01,13.0,WhatsApp API,Professional,2026-04
+WS-00152,2026-05-04,92.0,WhatsApp API,Professional,2026-05
+WS-00156,2026-07-13,,Básico/Leads,Basic,2026-07
+WS-00158,2026-05-05,,WhatsApp API,Professional,2026-05
+WS-00160,2026-07-16,106.0,WhatsApp API,Professional,2026-07
+WS-00161,2026-07-13,,WhatsApp API,Professional,2026-07
+WS-00165,2026-06-13,,WhatsApp API,Professional,2026-06
+WS-00170,2026-04-21,,WhatsApp API,Professional,2026-04
+WS-00171,2026-07-24,43.0,WhatsApp API,Professional,2026-07
+WS-00173,2026-05-04,,WhatsApp API,Professional,2026-05
+WS-00176,2026-04-05,61.0,Básico/Leads,Basic,2026-04
+WS-00177,2026-05-28,,Básico/Leads,Basic,2026-05
+WS-00184,2026-05-28,153.0,Básico/Leads,Basic,2026-05
+WS-00185,2026-07-14,,WhatsApp API,Professional,2026-07
+WS-00189,2026-07-01,,WhatsApp API,Professional,2026-07
+WS-00191,2026-03-06,60.0,Básico/Leads,Basic,2026-03
+WS-00193,2026-05-04,92.0,WhatsApp API,Professional,2026-05
+WS-00195,2026-04-16,41.0,Básico/Leads,Basic,2026-04
+WS-00196,2026-04-13,61.0,Básico/Leads,Basic,2026-04
+WS-00203,2026-04-07,183.0,Básico/Leads,Basic,2026-04
+WS-00212,2026-06-11,,WhatsApp API,Professional,2026-06
+WS-00214,2026-07-20,,WhatsApp API,Professional,2026-07
+WS-00215,2026-03-26,92.0,Básico/Leads,Basic,2026-03
+WS-00221,2026-04-13,41.0,Básico/Leads,Basic,2026-04
+WS-00228,2026-03-31,29.0,Básico/Leads,Basic,2026-03
+WS-00237,2026-04-01,,Básico/Leads,Basic,2026-04
+WS-00238,2026-04-06,,WhatsApp API,Professional,2026-04
+WS-00239,2026-05-08,,Básico/Leads,Basic,2026-05
+WS-00246,2026-04-10,,Básico/Leads,Basic,2026-04
+WS-00251,2026-04-28,,Básico/Leads,Basic,2026-04
+WS-00252,2026-07-21,,WhatsApp API,Professional,2026-07
+WS-00254,2026-07-13,31.0,Básico/Leads,Basic,2026-07
+WS-00255,2026-05-30,,Básico/Leads,Basic,2026-05
+WS-00257,2026-07-17,,Básico/Leads,Basic,2026-07
+WS-00259,2026-05-04,,WhatsApp API,Professional,2026-05
+WS-00260,2026-07-23,,WhatsApp API,Professional,2026-07
+WS-00261,2026-06-29,42.0,WhatsApp API,Professional,2026-06
+WS-00262,2026-04-07,167.0,Básico/Leads,Basic,2026-04
+WS-00266,2026-03-17,61.0,Básico/Leads,Basic,2026-03
+WS-00267,2026-03-25,42.0,Básico/Leads,Basic,2026-03
+WS-00270,2026-03-18,92.0,WhatsApp API,Professional,2026-03
+WS-00281,2026-04-01,,Básico/Leads,Basic,2026-04
+WS-00285,2026-03-29,,WhatsApp API,Professional,2026-03
+WS-00286,2026-07-01,,WhatsApp API,Professional,2026-07
+WS-00291,2026-04-22,,Básico/Leads,Basic,2026-04
+WS-00292,2026-06-09,101.0,Básico/Leads,Basic,2026-06
+WS-00301,2026-04-28,,Básico/Leads,Basic,2026-04
+WS-00302,2026-03-05,,WhatsApp API,Advanced,2026-03
+WS-00303,2026-06-22,,WhatsApp API,Professional,2026-06
+WS-00304,2026-04-30,,Básico/Leads,Basic,2026-04
+WS-00310,2026-03-11,92.0,WhatsApp API,Professional,2026-03
+WS-00311,2026-07-07,,Básico/Leads,Basic,2026-07
+WS-00315,2026-04-24,42.0,WhatsApp API,Professional,2026-04
+WS-00320,2026-05-04,98.0,WhatsApp API,Professional,2026-05
+WS-00321,2026-06-17,,WhatsApp API,Professional,2026-06
+WS-00322,2026-03-22,,WhatsApp API,Professional,2026-03
+WS-00324,2026-03-19,,Básico/Leads,Basic,2026-03
+WS-00326,2026-06-08,,WhatsApp API,Professional,2026-06
+WS-00331,2026-03-26,,Básico/Leads,Basic,2026-03
+WS-00334,2026-06-25,,WhatsApp API,Professional,2026-06
+WS-00338,2026-05-19,,Básico/Leads,Basic,2026-05
+WS-00340,2026-03-26,122.0,Básico/Leads,Basic,2026-03
+WS-00341,2026-03-11,,Básico/Leads,Basic,2026-03
+WS-00342,2026-04-16,29.0,WhatsApp API,Professional,2026-04
+WS-00347,2026-03-02,,Básico/Leads,Basic,2026-03
+WS-00352,2026-05-11,,WhatsApp API,Professional,2026-05
+WS-00354,2026-04-23,,WhatsApp API,Professional,2026-04
+WS-00355,2026-03-13,72.0,Básico/Leads,Basic,2026-03
+WS-00357,2026-03-02,,Básico/Leads,Basic,2026-03
+WS-00361,2026-05-20,42.0,WhatsApp API,Professional,2026-05
+WS-00366,2026-03-23,31.0,Básico/Leads,Basic,2026-03
+WS-00367,2026-05-22,92.0,WhatsApp API,Professional,2026-05
+WS-00368,2026-04-29,,Básico/Leads,Basic,2026-04
+WS-00372,2026-06-03,30.0,Básico/Leads,Basic,2026-06
+WS-00374,2026-05-04,31.0,WhatsApp API,Professional,2026-05
+WS-00379,2026-03-04,103.0,WhatsApp API,Professional,2026-03
+WS-00381,2026-05-14,31.0,WhatsApp API,Professional,2026-05
+WS-00382,2026-05-23,154.0,Básico/Leads,Basic,2026-05
+WS-00386,2026-03-23,104.0,WhatsApp API,Professional,2026-03
+WS-00393,2026-07-09,31.0,WhatsApp API,Professional,2026-07
+WS-00397,2026-06-25,44.0,Básico/Leads,Basic,2026-06
+WS-00404,2026-03-13,122.0,WhatsApp API,Professional,2026-03
+WS-00410,2026-04-08,30.0,Básico/Leads,Basic,2026-04
+WS-00417,2026-04-21,,WhatsApp API,Professional,2026-04
+WS-00421,2026-05-14,31.0,Básico/Leads,Basic,2026-05
+WS-00422,2026-05-11,,WhatsApp API,Professional,2026-05
+WS-00426,2026-04-02,134.0,WhatsApp API,Professional,2026-04
+WS-00430,2026-05-21,60.0,Básico/Leads,Basic,2026-05
+WS-00431,2026-05-21,,WhatsApp API,Professional,2026-05
+WS-00432,2026-05-13,105.0,Básico/Leads,Basic,2026-05
+WS-00437,2026-06-19,,Básico/Leads,Basic,2026-06
+WS-00440,2026-07-17,,WhatsApp API,Professional,2026-07
+WS-00441,2026-06-23,,WhatsApp API,Professional,2026-06
+WS-00443,2026-03-21,103.0,Básico/Leads,Basic,2026-03
+WS-00444,2026-04-10,197.0,WhatsApp API,Professional,2026-04
+WS-00445,2026-04-13,,Básico/Leads,Basic,2026-04
+WS-00459,2026-05-05,,Básico/Leads,Basic,2026-05
+WS-00460,2026-06-26,92.0,Básico/Leads,Basic,2026-06
+WS-00461,2026-05-28,104.0,Básico/Leads,Basic,2026-05
+WS-00464,2026-06-25,0.0,WhatsApp API,Professional,2026-06
+WS-00466,2026-07-09,,Básico/Leads,Basic,2026-07
+WS-00467,2026-03-30,,Básico/Leads,Basic,2026-03
+WS-00470,2026-04-13,,Básico/Leads,Basic,2026-04
+WS-00474,2026-06-09,,WhatsApp API,Professional,2026-06
+WS-00480,2026-07-16,,WhatsApp API,Professional,2026-07
+WS-00485,2026-04-20,,Básico/Leads,Basic,2026-04
+WS-00487,2026-04-08,153.0,WhatsApp API,Professional,2026-04
+WS-00491,2026-03-31,30.0,WhatsApp API,Professional,2026-03
+WS-00494,2026-06-09,,Básico/Leads,Basic,2026-06
+WS-00495,2026-06-10,30.0,WhatsApp API,Professional,2026-06
+WS-00497,2026-05-11,,Básico/Leads,Basic,2026-05
+WS-00500,2026-06-18,,Básico/Leads,Basic,2026-06
+WS-00501,2026-05-14,,Básico/Leads,Basic,2026-05
+WS-00502,2026-05-22,,Básico/Leads,Basic,2026-05
+WS-00507,2026-06-16,,Básico/Leads,Basic,2026-06
+WS-00508,2026-05-22,61.0,WhatsApp API,Professional,2026-05
+WS-00513,2026-04-09,91.0,Básico/Leads,Basic,2026-04
+WS-00523,2026-06-10,106.0,WhatsApp API,Professional,2026-06
+WS-00524,2026-06-03,,Básico/Leads,Basic,2026-06
+WS-00525,2026-06-18,,WhatsApp API,Professional,2026-06
+WS-00528,2026-05-05,,Básico/Leads,Basic,2026-05
+WS-00536,2026-04-16,30.0,WhatsApp API,Professional,2026-04
+WS-00538,2026-04-28,183.0,Básico/Leads,Basic,2026-04
+WS-00548,2026-04-17,,Básico/Leads,Basic,2026-04
+WS-00550,2026-06-23,,Básico/Leads,Basic,2026-06
+WS-00551,2026-03-14,30.0,Básico/Leads,Basic,2026-03
+WS-00553,2026-03-19,,Básico/Leads,Basic,2026-03
+WS-00559,2026-04-28,72.0,Básico/Leads,Basic,2026-04
+WS-00564,2026-03-26,,Básico/Leads,Basic,2026-03
+WS-00565,2026-04-13,,Básico/Leads,Basic,2026-04
+WS-00566,2026-03-11,,Básico/Leads,Basic,2026-03
+WS-00571,2026-03-09,92.0,WhatsApp API,Professional,2026-03
+WS-00577,2026-04-22,41.0,WhatsApp API,Professional,2026-04
+WS-00581,2026-06-04,,Básico/Leads,Basic,2026-06
+WS-00583,2026-06-17,30.0,Básico/Leads,Basic,2026-06
+WS-00588,2026-05-22,92.0,WhatsApp API,Professional,2026-05
+WS-00592,2026-05-15,,WhatsApp API,Professional,2026-05
+WS-00601,2026-07-03,,WhatsApp API,Professional,2026-07
+WS-00604,2026-05-14,153.0,WhatsApp API,Professional,2026-05
+WS-00607,2026-06-24,92.0,WhatsApp API,Professional,2026-06
+WS-00608,2026-04-09,60.0,Básico/Leads,Basic,2026-04
+WS-00611,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-00613,2026-04-29,41.0,WhatsApp API,Advanced,2026-04
+WS-00614,2026-06-16,,WhatsApp API,Professional,2026-06
+WS-00626,2026-07-01,31.0,Básico/Leads,Basic,2026-07
+WS-00627,2026-05-08,31.0,WhatsApp API,Professional,2026-05
+WS-00637,2026-05-13,104.0,Básico/Leads,Basic,2026-05
+WS-00638,2026-05-14,104.0,Básico/Leads,Basic,2026-05
+WS-00642,2026-03-25,,Básico/Leads,Basic,2026-03
+WS-00650,2026-06-08,,Básico/Leads,Basic,2026-06
+WS-00655,2026-03-30,,Básico/Leads,Basic,2026-03
+WS-00656,2026-05-04,104.0,Básico/Leads,Basic,2026-05
+WS-00663,2026-03-30,92.0,WhatsApp API,Professional,2026-03
+WS-00667,2026-04-23,153.0,WhatsApp API,Professional,2026-04
+WS-00668,2026-04-22,29.0,Básico/Leads,Basic,2026-04
+WS-00669,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-00671,2026-06-30,73.0,WhatsApp API,Advanced,2026-06
+WS-00672,2026-07-20,,Básico/Leads,Basic,2026-07
+WS-00673,2026-05-07,105.0,Básico/Leads,Basic,2026-05
+WS-00674,2026-04-09,,WhatsApp API,Professional,2026-04
+WS-00678,2026-06-02,,Básico/Leads,Basic,2026-06
+WS-00679,2026-04-02,,Básico/Leads,Basic,2026-04
+WS-00681,2026-07-31,,WhatsApp API,Professional,2026-07
+WS-00683,2026-03-03,122.0,WhatsApp API,Professional,2026-03
+WS-00690,2026-03-24,147.0,Básico/Leads,Basic,2026-03
+WS-00695,2026-05-21,42.0,WhatsApp API,Professional,2026-05
+WS-00697,2026-04-03,,Básico/Leads,Basic,2026-04
+WS-00699,2026-03-03,,WhatsApp API,Professional,2026-03
+WS-00702,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-00704,2026-07-18,92.0,WhatsApp API,Professional,2026-07
+WS-00707,2026-07-28,,Básico/Leads,Basic,2026-07
+WS-00711,2026-06-19,,WhatsApp API,Professional,2026-06
+WS-00714,2026-05-22,,WhatsApp API,Professional,2026-05
+WS-00715,2026-05-08,,Básico/Leads,Basic,2026-05
+WS-00722,2026-05-12,72.0,Básico/Leads,Basic,2026-05
+WS-00723,2026-04-09,,Básico/Leads,Basic,2026-04
+WS-00725,2026-07-06,,Básico/Leads,Basic,2026-07
+WS-00728,2026-04-11,30.0,WhatsApp API,Professional,2026-04
+WS-00729,2026-06-15,,WhatsApp API,Professional,2026-06
+WS-00738,2026-05-26,,Básico/Leads,Basic,2026-05
+WS-00739,2026-03-06,33.0,Básico/Leads,Basic,2026-03
+WS-00741,2026-07-21,31.0,Básico/Leads,Basic,2026-07
+WS-00744,2026-07-29,92.0,WhatsApp API,Professional,2026-07
+WS-00748,2026-04-20,,WhatsApp API,Professional,2026-04
+WS-00749,2026-05-14,,WhatsApp API,Professional,2026-05
+WS-00751,2026-04-30,,Básico/Leads,Basic,2026-04
+WS-00761,2026-06-22,61.0,WhatsApp API,Professional,2026-06
+WS-00764,2026-04-27,,Básico/Leads,Basic,2026-04
+WS-00766,2026-06-30,30.0,WhatsApp API,Professional,2026-06
+WS-00768,2026-07-27,,WhatsApp API,Professional,2026-07
+WS-00771,2026-04-11,61.0,WhatsApp API,Professional,2026-04
+WS-00774,2026-05-25,,WhatsApp API,Professional,2026-05
+WS-00776,2026-05-18,31.0,WhatsApp API,Professional,2026-05
+WS-00779,2026-03-27,104.0,WhatsApp API,Professional,2026-03
+WS-00780,2026-06-25,61.0,WhatsApp API,Professional,2026-06
+WS-00781,2026-05-07,,Básico/Leads,Basic,2026-05
+WS-00785,2026-05-20,92.0,WhatsApp API,Professional,2026-05
+WS-00788,2026-05-06,26.0,WhatsApp API,Professional,2026-05
+WS-00791,2026-04-25,,WhatsApp API,Professional,2026-04
+WS-00796,2026-05-18,,Básico/Leads,Basic,2026-05
+WS-00798,2026-07-13,92.0,Básico/Leads,Basic,2026-07
+WS-00801,2026-07-15,,Básico/Leads,Basic,2026-07
+WS-00802,2026-03-18,,Básico/Leads,Basic,2026-03
+WS-00809,2026-05-18,137.0,Básico/Leads,Basic,2026-05
+WS-00810,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-00811,2026-05-23,,Básico/Leads,Basic,2026-05
+WS-00820,2026-05-19,107.0,WhatsApp API,Professional,2026-05
+WS-00824,2026-05-13,70.0,Básico/Leads,Basic,2026-05
+WS-00826,2026-07-27,,Básico/Leads,Basic,2026-07
+WS-00831,2026-07-06,99.0,WhatsApp API,Professional,2026-07
+WS-00833,2026-03-13,,Básico/Leads,Basic,2026-03
+WS-00835,2026-04-07,183.0,WhatsApp API,Professional,2026-04
+WS-00843,2026-05-05,,Básico/Leads,Basic,2026-05
+WS-00844,2026-06-02,,Básico/Leads,Basic,2026-06
+WS-00846,2026-05-27,,Básico/Leads,Basic,2026-05
+WS-00849,2026-03-13,187.0,WhatsApp API,Professional,2026-03
+WS-00851,2026-03-24,,Básico/Leads,Basic,2026-03
+WS-00856,2026-04-18,91.0,Básico/Leads,Basic,2026-04
+WS-00857,2026-07-27,,Básico/Leads,Basic,2026-07
+WS-00858,2026-05-08,,Básico/Leads,Basic,2026-05
+WS-00859,2026-07-21,31.0,WhatsApp API,Professional,2026-07
+WS-00861,2026-03-27,,Básico/Leads,Basic,2026-03
+WS-00864,2026-03-17,31.0,Básico/Leads,Basic,2026-03
+WS-00866,2026-07-01,,Básico/Leads,Basic,2026-07
+WS-00868,2026-05-05,,Básico/Leads,Basic,2026-05
+WS-00874,2026-05-04,31.0,WhatsApp API,Professional,2026-05
+WS-00875,2026-06-23,,Básico/Leads,Basic,2026-06
+WS-00878,2026-05-06,28.0,WhatsApp API,Professional,2026-05
+WS-00879,2026-07-31,,WhatsApp API,Professional,2026-07
+WS-00880,2026-07-27,62.0,WhatsApp API,Professional,2026-07
+WS-00882,2026-07-13,,WhatsApp API,Professional,2026-07
+WS-00895,2026-03-02,,Básico/Leads,Basic,2026-03
+WS-00896,2026-05-01,42.0,Básico/Leads,Basic,2026-05
+WS-00899,2026-04-06,,Básico/Leads,Basic,2026-04
+WS-00900,2026-07-29,92.0,WhatsApp API,Professional,2026-07
+WS-00901,2026-04-28,60.0,Básico/Leads,Basic,2026-04
+WS-00905,2026-06-16,,Básico/Leads,Basic,2026-06
+WS-00906,2026-07-27,,Básico/Leads,Basic,2026-07
+WS-00907,2026-06-03,61.0,Básico/Leads,Basic,2026-06
+WS-00910,2026-03-17,,WhatsApp API,Professional,2026-03
+WS-00915,2026-05-19,,WhatsApp API,Professional,2026-05
+WS-00920,2026-03-21,,Básico/Leads,Basic,2026-03
+WS-00921,2026-03-20,,WhatsApp API,Advanced,2026-03
+WS-00922,2026-04-28,61.0,WhatsApp API,Professional,2026-04
+WS-00927,2026-06-08,30.0,WhatsApp API,Professional,2026-06
+WS-00932,2026-06-02,30.0,WhatsApp API,Professional,2026-06
+WS-00933,2026-04-10,,Básico/Leads,Basic,2026-04
+WS-00942,2026-07-16,31.0,Básico/Leads,Basic,2026-07
+WS-00946,2026-04-09,60.0,WhatsApp API,Advanced,2026-04
+WS-00948,2026-04-14,,Básico/Leads,Basic,2026-04
+WS-00950,2026-04-06,,Básico/Leads,Basic,2026-04
+WS-00953,2026-05-08,,WhatsApp API,Professional,2026-05
+WS-00957,2026-06-03,,WhatsApp API,Professional,2026-06
+WS-00958,2026-06-18,,Básico/Leads,Basic,2026-06
+WS-00961,2026-05-12,31.0,Básico/Leads,Basic,2026-05
+WS-00962,2026-03-26,103.0,Básico/Leads,Basic,2026-03
+WS-00967,2026-05-04,92.0,Básico/Leads,Basic,2026-05
+WS-00969,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-00974,2026-04-22,30.0,WhatsApp API,Professional,2026-04
+WS-00975,2026-04-14,,WhatsApp API,Professional,2026-04
+WS-00981,2026-05-08,92.0,WhatsApp API,Professional,2026-05
+WS-00982,2026-05-19,30.0,WhatsApp API,Professional,2026-05
+WS-00984,2026-03-19,,WhatsApp API,Professional,2026-03
+WS-00986,2026-06-05,,Básico/Leads,Basic,2026-06
+WS-00989,2026-03-02,31.0,Básico/Leads,Basic,2026-03
+WS-00990,2026-04-30,,WhatsApp API,Professional,2026-04
+WS-00994,2026-04-27,61.0,Básico/Leads,Basic,2026-04
+WS-00996,2026-06-09,3.0,WhatsApp API,Professional,2026-06
+WS-01002,2026-06-02,141.0,WhatsApp API,Professional,2026-06
+WS-01003,2026-05-29,,Básico/Leads,Basic,2026-05
+WS-01006,2026-03-03,,WhatsApp API,Professional,2026-03
+WS-01007,2026-03-02,,WhatsApp API,Professional,2026-03
+WS-01012,2026-03-18,31.0,Básico/Leads,Basic,2026-03
+WS-01028,2026-03-31,30.0,WhatsApp API,Professional,2026-03
+WS-01030,2026-04-14,41.0,WhatsApp API,Professional,2026-04
+WS-01032,2026-07-02,,WhatsApp API,Professional,2026-07
+WS-01035,2026-03-17,48.0,Básico/Leads,Basic,2026-03
+WS-01038,2026-06-24,106.0,WhatsApp API,Professional,2026-06
+WS-01045,2026-04-16,30.0,Básico/Leads,Basic,2026-04
+WS-01046,2026-04-14,30.0,Básico/Leads,Basic,2026-04
+WS-01047,2026-03-23,61.0,Básico/Leads,Basic,2026-03
+WS-01053,2026-03-17,90.0,Básico/Leads,Basic,2026-03
+WS-01056,2026-05-05,,WhatsApp API,Professional,2026-05
+WS-01060,2026-06-23,,WhatsApp API,Professional,2026-06
+WS-01061,2026-07-29,,WhatsApp API,Professional,2026-07
+WS-01066,2026-04-16,183.0,Básico/Leads,Basic,2026-04
+WS-01072,2026-03-23,,Básico/Leads,Basic,2026-03
+WS-01083,2026-05-18,,Básico/Leads,Basic,2026-05
+WS-01090,2026-03-26,,WhatsApp API,Professional,2026-03
+WS-01092,2026-05-12,,Básico/Leads,Basic,2026-05
+WS-01103,2026-04-07,,Básico/Leads,Basic,2026-04
+WS-01106,2026-07-14,,WhatsApp API,Professional,2026-07
+WS-01109,2026-03-25,42.0,Básico/Leads,Basic,2026-03
+WS-01120,2026-06-16,,WhatsApp API,Professional,2026-06
+WS-01123,2026-03-05,,Básico/Leads,Basic,2026-03
+WS-01125,2026-06-09,,WhatsApp API,Professional,2026-06
+WS-01126,2026-03-09,,WhatsApp API,Professional,2026-03
+WS-01127,2026-03-13,184.0,WhatsApp API,Professional,2026-03
+WS-01129,2026-04-13,183.0,WhatsApp API,Professional,2026-04
+WS-01137,2026-03-24,178.0,Básico/Leads,Basic,2026-03
+WS-01144,2026-04-17,30.0,Básico/Leads,Basic,2026-04
+WS-01147,2026-06-29,30.0,WhatsApp API,Professional,2026-06
+WS-01151,2026-03-25,,Básico/Leads,Basic,2026-03
+WS-01152,2026-04-08,,Básico/Leads,Basic,2026-04
+WS-01153,2026-03-04,153.0,Básico/Leads,Basic,2026-03
+WS-01157,2026-07-14,31.0,WhatsApp API,Professional,2026-07
+WS-01158,2026-03-30,,Básico/Leads,Basic,2026-03
+WS-01160,2026-04-24,183.0,WhatsApp API,Professional,2026-04
+WS-01161,2026-03-26,184.0,Básico/Leads,Basic,2026-03
+WS-01169,2026-07-31,,WhatsApp API,Professional,2026-07
+WS-01174,2026-06-02,97.0,WhatsApp API,Professional,2026-06
+WS-01175,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-01186,2026-03-23,184.0,Básico/Leads,Basic,2026-03
+WS-01188,2026-03-10,,Básico/Leads,Basic,2026-03
+WS-01189,2026-07-15,76.0,Básico/Leads,Basic,2026-07
+WS-01190,2026-06-15,,Básico/Leads,Basic,2026-06
+WS-01197,2026-03-26,31.0,WhatsApp API,Professional,2026-03
+WS-01198,2026-07-18,,WhatsApp API,Professional,2026-07
+WS-01199,2026-06-25,,Básico/Leads,Basic,2026-06
+WS-01201,2026-04-28,,Básico/Leads,Basic,2026-04
+WS-01209,2026-04-13,,WhatsApp API,Professional,2026-04
+WS-01211,2026-03-04,,Básico/Leads,Basic,2026-03
+WS-01212,2026-05-08,92.0,Básico/Leads,Basic,2026-05
+WS-01213,2026-06-16,,WhatsApp API,Professional,2026-06
+WS-01221,2026-04-05,,WhatsApp API,Professional,2026-04
+WS-01225,2026-07-01,,Básico/Leads,Basic,2026-07
+WS-01228,2026-04-02,,Básico/Leads,Basic,2026-04
+WS-01229,2026-05-06,,WhatsApp API,Professional,2026-05
+WS-01234,2026-04-01,102.0,Básico/Leads,Basic,2026-04
+WS-01236,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-01242,2026-05-31,153.0,WhatsApp API,Professional,2026-05
+WS-01243,2026-05-29,31.0,Básico/Leads,Basic,2026-05
+WS-01244,2026-06-24,92.0,Básico/Leads,Basic,2026-06
+WS-01247,2026-05-21,,WhatsApp API,Professional,2026-05
+WS-01248,2026-05-27,43.0,WhatsApp API,Professional,2026-05
+WS-01249,2026-04-13,,Básico/Leads,Basic,2026-04
+WS-01253,2026-05-08,31.0,Básico/Leads,Basic,2026-05
+WS-01254,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-01256,2026-03-05,32.0,Básico/Leads,Basic,2026-03
+WS-01257,2026-05-06,,WhatsApp API,Professional,2026-05
+WS-01259,2026-03-12,104.0,WhatsApp API,Professional,2026-03
+WS-01260,2026-06-10,106.0,Básico/Leads,Basic,2026-06
+WS-01268,2026-07-01,43.0,WhatsApp API,Professional,2026-07
+WS-01270,2026-03-06,,WhatsApp API,Professional,2026-03
+WS-01271,2026-03-18,153.0,Básico/Leads,Basic,2026-03
+WS-01273,2026-04-10,,WhatsApp API,Professional,2026-04
+WS-01276,2026-07-08,62.0,WhatsApp API,Professional,2026-07
+WS-01279,2026-03-31,103.0,WhatsApp API,Professional,2026-03
+WS-01280,2026-06-08,42.0,WhatsApp API,Professional,2026-06
+WS-01286,2026-07-21,,WhatsApp API,Professional,2026-07
+WS-01289,2026-04-14,196.0,WhatsApp API,Professional,2026-04
+WS-01290,2026-06-04,106.0,WhatsApp API,Professional,2026-06
+WS-01291,2026-03-10,122.0,WhatsApp API,Professional,2026-03
+WS-01296,2026-06-09,74.0,WhatsApp API,Professional,2026-06
+WS-01301,2026-04-20,61.0,Básico/Leads,Basic,2026-04
+WS-01304,2026-06-26,,WhatsApp API,Professional,2026-06
+WS-01306,2026-07-27,,WhatsApp API,Professional,2026-07
+WS-01307,2026-04-06,,Básico/Leads,Basic,2026-04
+WS-01309,2026-07-01,,Básico/Leads,Basic,2026-07
+WS-01316,2026-06-10,,Básico/Leads,Basic,2026-06
+WS-01317,2026-07-27,,WhatsApp API,Professional,2026-07
+WS-01318,2026-06-02,,WhatsApp API,Professional,2026-06
+WS-01322,2026-05-25,,WhatsApp API,Professional,2026-05
+WS-01325,2026-07-24,,WhatsApp API,Professional,2026-07
+WS-01331,2026-04-22,,Básico/Leads,Basic,2026-04
+WS-01340,2026-06-20,,WhatsApp API,Professional,2026-06
+WS-01341,2026-03-24,,Básico/Leads,Basic,2026-03
+WS-01349,2026-04-14,,WhatsApp API,Professional,2026-04
+WS-01351,2026-04-28,184.0,Básico/Leads,Basic,2026-04
+WS-01352,2026-07-11,62.0,Básico/Leads,Basic,2026-07
+WS-01356,2026-05-06,61.0,Básico/Leads,Basic,2026-05
+WS-01360,2026-04-10,,Básico/Leads,Basic,2026-04
+WS-01361,2026-03-12,,Básico/Leads,Basic,2026-03
+WS-01363,2026-04-01,,Básico/Leads,Basic,2026-04
+WS-01364,2026-07-13,,Básico/Leads,Basic,2026-07
+WS-01370,2026-07-28,,WhatsApp API,Advanced,2026-07
+WS-01371,2026-06-02,42.0,Básico/Leads,Basic,2026-06
+WS-01372,2026-06-03,109.0,WhatsApp API,Professional,2026-06
+WS-01374,2026-07-01,40.0,WhatsApp API,Professional,2026-07
+WS-01376,2026-05-19,72.0,WhatsApp API,Professional,2026-05
+WS-01377,2026-03-24,156.0,Básico/Leads,Basic,2026-03
+WS-01378,2026-06-16,73.0,WhatsApp API,Professional,2026-06
+WS-01384,2026-06-23,73.0,WhatsApp API,Professional,2026-06
+WS-01385,2026-03-30,,Básico/Leads,Basic,2026-03
+WS-01386,2026-04-13,68.0,WhatsApp API,Professional,2026-04
+WS-01388,2026-03-27,103.0,Básico/Leads,Basic,2026-03
+WS-01389,2026-04-10,103.0,Básico/Leads,Basic,2026-04
+WS-01392,2026-05-18,,WhatsApp API,Professional,2026-05
+WS-01393,2026-06-15,92.0,WhatsApp API,Professional,2026-06
+WS-01398,2026-07-30,,WhatsApp API,Professional,2026-07
+WS-01399,2026-07-04,,Básico/Leads,Basic,2026-07
+WS-01400,2026-05-08,123.0,Básico/Leads,Basic,2026-05
+WS-01404,2026-04-22,61.0,Básico/Leads,Basic,2026-04
+WS-01412,2026-05-19,,Básico/Leads,Basic,2026-05
+WS-01413,2026-04-09,61.0,Básico/Leads,Basic,2026-04
+WS-01425,2026-03-04,,Básico/Leads,Basic,2026-03
+WS-01426,2026-05-01,42.0,Básico/Leads,Basic,2026-05
+WS-01433,2026-04-09,30.0,Básico/Leads,Basic,2026-04
+WS-01437,2026-07-29,,WhatsApp API,Professional,2026-07
+WS-01443,2026-05-05,30.0,Básico/Leads,Basic,2026-05
+WS-01444,2026-05-07,,WhatsApp API,Professional,2026-05
+WS-01445,2026-06-11,,Básico/Leads,Basic,2026-06
+WS-01447,2026-06-18,,Básico/Leads,Basic,2026-06
+WS-01454,2026-03-19,,WhatsApp API,Professional,2026-03
+WS-01457,2026-05-08,,Básico/Leads,Basic,2026-05
+WS-01464,2026-05-07,,Básico/Leads,Basic,2026-05
+WS-01473,2026-03-23,214.0,WhatsApp API,Professional,2026-03
+WS-01477,2026-03-19,,WhatsApp API,Professional,2026-03
+WS-01480,2026-03-06,,Básico/Leads,Basic,2026-03
+WS-01489,2026-06-16,,Básico/Leads,Basic,2026-06
+WS-01490,2026-03-18,,Básico/Leads,Basic,2026-03
+WS-01491,2026-06-02,30.0,WhatsApp API,Professional,2026-06
+WS-01496,2026-05-19,61.0,Básico/Leads,Basic,2026-05
+WS-01501,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-01503,2026-03-20,,Básico/Leads,Basic,2026-03
+WS-01504,2026-06-08,,Básico/Leads,Basic,2026-06
+WS-01510,2026-03-06,42.0,WhatsApp API,Professional,2026-03
+WS-01517,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-01527,2026-03-19,214.0,Básico/Leads,Basic,2026-03
+WS-01530,2026-05-28,,WhatsApp API,Professional,2026-05
+WS-01537,2026-04-02,91.0,WhatsApp API,Professional,2026-04
+WS-01538,2026-03-24,219.0,Básico/Leads,Basic,2026-03
+WS-01541,2026-04-16,,Básico/Leads,Basic,2026-04
+WS-01544,2026-03-19,184.0,Básico/Leads,Basic,2026-03
+WS-01549,2026-04-30,89.0,Básico/Leads,Basic,2026-04
+WS-01558,2026-04-21,30.0,Básico/Leads,Basic,2026-04
+WS-01570,2026-05-27,73.0,Básico/Leads,Basic,2026-05
+WS-01581,2026-06-03,,Básico/Leads,Basic,2026-06
+WS-01582,2026-04-28,41.0,Básico/Leads,Basic,2026-04
+WS-01588,2026-07-01,31.0,WhatsApp API,Professional,2026-07
+WS-01592,2026-06-03,,WhatsApp API,Professional,2026-06
+WS-01594,2026-03-04,,Básico/Leads,Basic,2026-03
+WS-01595,2026-06-23,,Básico/Leads,Basic,2026-06
+WS-01599,2026-04-01,30.0,Básico/Leads,Basic,2026-04
+WS-01604,2026-03-11,,Básico/Leads,Basic,2026-03
+WS-01606,2026-04-25,,Básico/Leads,Basic,2026-04
+WS-01610,2026-05-12,,Básico/Leads,Basic,2026-05
+WS-01615,2026-05-20,61.0,WhatsApp API,Professional,2026-05
+WS-01620,2026-04-28,,WhatsApp API,Advanced,2026-04
+WS-01621,2026-03-23,,WhatsApp API,Professional,2026-03
+WS-01630,2026-04-28,97.0,Básico/Leads,Basic,2026-04
+WS-01635,2026-04-21,72.0,Básico/Leads,Basic,2026-04
+WS-01636,2026-05-04,123.0,WhatsApp API,Professional,2026-05
+WS-01638,2026-06-26,,WhatsApp API,Professional,2026-06
+WS-01640,2026-03-12,61.0,WhatsApp API,Professional,2026-03
+WS-01645,2026-03-04,,WhatsApp API,Professional,2026-03
+WS-01654,2026-06-19,,WhatsApp API,Professional,2026-06
+WS-01657,2026-07-01,,Básico/Leads,Basic,2026-07
+WS-01661,2026-06-10,30.0,WhatsApp API,Professional,2026-06
+WS-01662,2026-07-25,92.0,WhatsApp API,Professional,2026-07
+WS-01663,2026-07-16,31.0,WhatsApp API,Professional,2026-07
+WS-01667,2026-07-08,62.0,Básico/Leads,Basic,2026-07
+WS-01669,2026-05-13,,WhatsApp API,Professional,2026-05
+WS-01672,2026-05-21,30.0,Básico/Leads,Basic,2026-05
+WS-01673,2026-07-10,43.0,WhatsApp API,Professional,2026-07
+WS-01674,2026-05-21,,WhatsApp API,Professional,2026-05
+WS-01677,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-01679,2026-04-13,30.0,Básico/Leads,Basic,2026-04
+WS-01682,2026-07-06,,Básico/Leads,Basic,2026-07
+WS-01686,2026-06-05,,Básico/Leads,Basic,2026-06
+WS-01690,2026-04-20,30.0,Básico/Leads,Basic,2026-04
+WS-01695,2026-06-24,103.0,Básico/Leads,Basic,2026-06
+WS-01697,2026-05-06,92.0,Básico/Leads,Basic,2026-05
+WS-01699,2026-04-17,30.0,WhatsApp API,Professional,2026-04
+WS-01700,2026-05-17,154.0,WhatsApp API,Professional,2026-05
+WS-01701,2026-05-29,73.0,WhatsApp API,Professional,2026-05
+WS-01710,2026-05-19,,WhatsApp API,Professional,2026-05
+WS-01717,2026-05-15,,WhatsApp API,Professional,2026-05
+WS-01724,2026-06-19,,Básico/Leads,Basic,2026-06
+WS-01725,2026-04-30,,Básico/Leads,Basic,2026-04
+WS-01733,2026-03-29,85.0,Básico/Leads,Basic,2026-03
+WS-01734,2026-07-08,,WhatsApp API,Professional,2026-07
+WS-01736,2026-03-31,,WhatsApp API,Professional,2026-03
+WS-01737,2026-04-08,,Básico/Leads,Basic,2026-04
+WS-01739,2026-07-03,44.0,WhatsApp API,Professional,2026-07
+WS-01740,2026-05-22,,Básico/Leads,Basic,2026-05
+WS-01741,2026-05-21,,WhatsApp API,Professional,2026-05
+WS-01746,2026-06-11,,WhatsApp API,Professional,2026-06
+WS-01748,2026-03-12,215.0,WhatsApp API,Professional,2026-03
+WS-01749,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-01751,2026-04-29,,WhatsApp API,Professional,2026-04
+WS-01755,2026-04-08,,Básico/Leads,Basic,2026-04
+WS-01757,2026-06-26,,WhatsApp API,Professional,2026-06
+WS-01763,2026-07-13,,Básico/Leads,Basic,2026-07
+WS-01764,2026-04-06,91.0,Básico/Leads,Basic,2026-04
+WS-01770,2026-03-24,122.0,Básico/Leads,Basic,2026-03
+WS-01772,2026-03-20,30.0,WhatsApp API,Professional,2026-03
+WS-01774,2026-07-28,,Básico/Leads,Basic,2026-07
+WS-01778,2026-07-07,,WhatsApp API,Professional,2026-07
+WS-01787,2026-03-26,,Básico/Leads,Basic,2026-03
+WS-01791,2026-03-24,,Básico/Leads,Basic,2026-03
+WS-01794,2026-06-24,,Básico/Leads,Basic,2026-06
+WS-01799,2026-07-12,92.0,Básico/Leads,Basic,2026-07
+WS-01808,2026-04-01,36.0,WhatsApp API,Professional,2026-04
+WS-01812,2026-05-26,61.0,Básico/Leads,Basic,2026-05
+WS-01816,2026-07-01,92.0,Básico/Leads,Basic,2026-07
+WS-01817,2026-05-06,,WhatsApp API,Professional,2026-05
+WS-01819,2026-05-25,34.0,Básico/Leads,Basic,2026-05
+WS-01820,2026-07-15,,WhatsApp API,Professional,2026-07
+WS-01821,2026-03-09,,Básico/Leads,Basic,2026-03
+WS-01827,2026-07-23,,Básico/Leads,Basic,2026-07
+WS-01833,2026-04-30,,Básico/Leads,Basic,2026-04
+WS-01839,2026-07-14,,Básico/Leads,Basic,2026-07
+WS-01851,2026-07-28,,WhatsApp API,Advanced,2026-07
+WS-01852,2026-04-08,,WhatsApp API,Professional,2026-04
+WS-01854,2026-03-09,,Básico/Leads,Basic,2026-03
+WS-01856,2026-07-27,62.0,WhatsApp API,Professional,2026-07
+WS-01859,2026-04-27,91.0,Básico/Leads,Basic,2026-04
+WS-01862,2026-03-17,61.0,WhatsApp API,Professional,2026-03
+WS-01864,2026-04-30,30.0,Básico/Leads,Basic,2026-04
+WS-01865,2026-04-10,153.0,Básico/Leads,Basic,2026-04
+WS-01872,2026-05-28,153.0,Básico/Leads,Basic,2026-05
+WS-01875,2026-07-08,68.0,WhatsApp API,Professional,2026-07
+WS-01881,2026-05-11,61.0,WhatsApp API,Professional,2026-05
+WS-01889,2026-04-03,,Básico/Leads,Basic,2026-04
+WS-01892,2026-03-31,91.0,Básico/Leads,Basic,2026-03
+WS-01897,2026-03-23,122.0,Básico/Leads,Basic,2026-03
+WS-01903,2026-06-18,,WhatsApp API,Professional,2026-06
+WS-01905,2026-04-23,,Básico/Leads,Basic,2026-04
+WS-01912,2026-04-16,73.0,WhatsApp API,Professional,2026-04
+WS-01921,2026-06-23,,Básico/Leads,Basic,2026-06
+WS-01922,2026-03-24,42.0,Básico/Leads,Basic,2026-03
+WS-01924,2026-05-30,105.0,WhatsApp API,Professional,2026-05
+WS-01931,2026-03-25,,Básico/Leads,Basic,2026-03
+WS-01932,2026-06-05,41.0,WhatsApp API,Advanced,2026-06
+WS-01941,2026-04-06,41.0,Básico/Leads,Basic,2026-04
+WS-01955,2026-05-20,31.0,Básico/Leads,Basic,2026-05
+WS-01956,2026-05-12,31.0,Básico/Leads,Basic,2026-05
+WS-01958,2026-05-29,31.0,WhatsApp API,Professional,2026-05
+WS-01972,2026-06-16,,Básico/Leads,Basic,2026-06
+WS-01978,2026-06-17,,WhatsApp API,Professional,2026-06
+WS-01983,2026-07-06,76.0,WhatsApp API,Professional,2026-07
+WS-01984,2026-05-18,,Básico/Leads,Basic,2026-05
+WS-01986,2026-03-30,31.0,Básico/Leads,Basic,2026-03
+WS-01989,2026-04-21,30.0,WhatsApp API,Professional,2026-04
+WS-01999,2026-06-09,0.0,Básico/Leads,Basic,2026-06
+WS-02000,2026-06-05,30.0,Básico/Leads,Basic,2026-06
+WS-02002,2026-05-29,,WhatsApp API,Professional,2026-05
+WS-02003,2026-05-12,31.0,Básico/Leads,Basic,2026-05
+WS-02013,2026-03-08,30.0,Básico/Leads,Basic,2026-03
+WS-02022,2026-07-22,,WhatsApp API,Professional,2026-07
+WS-02024,2026-05-22,31.0,Básico/Leads,Basic,2026-05
+WS-02028,2026-07-20,,WhatsApp API,Professional,2026-07
+WS-02029,2026-03-17,31.0,Básico/Leads,Basic,2026-03
+WS-02033,2026-04-30,,Básico/Leads,Basic,2026-04
+WS-02036,2026-07-14,,Básico/Leads,Basic,2026-07
+WS-02037,2026-04-08,72.0,Básico/Leads,Basic,2026-04
+WS-02040,2026-04-22,91.0,Básico/Leads,Basic,2026-04
+WS-02042,2026-05-11,61.0,Básico/Leads,Basic,2026-05
+WS-02045,2026-04-30,,Básico/Leads,Basic,2026-04
+WS-02054,2026-06-12,30.0,WhatsApp API,Advanced,2026-06
+WS-02057,2026-07-09,77.0,WhatsApp API,Professional,2026-07
+WS-02068,2026-05-06,30.0,Básico/Leads,Basic,2026-05
+WS-02071,2026-04-28,153.0,Básico/Leads,Basic,2026-04
+WS-02073,2026-05-14,47.0,Básico/Leads,Basic,2026-05
+WS-02074,2026-04-21,,WhatsApp API,Professional,2026-04
+WS-02076,2026-04-15,30.0,WhatsApp API,Professional,2026-04
+WS-02083,2026-03-18,103.0,Básico/Leads,Basic,2026-03
+WS-02085,2026-05-12,,WhatsApp API,Professional,2026-05
+WS-02086,2026-03-11,61.0,Básico/Leads,Basic,2026-03
+WS-02089,2026-06-17,41.0,Básico/Leads,Basic,2026-06
+WS-02090,2026-05-28,,WhatsApp API,Professional,2026-05
+WS-02096,2026-03-13,45.0,WhatsApp API,Professional,2026-03
+WS-02097,2026-03-19,103.0,WhatsApp API,Professional,2026-03
+WS-02102,2026-05-12,31.0,WhatsApp API,Professional,2026-05
+WS-02110,2026-03-21,,Básico/Leads,Basic,2026-03
+WS-02111,2026-05-27,,Básico/Leads,Basic,2026-05
+WS-02112,2026-03-23,134.0,WhatsApp API,Professional,2026-03
+WS-02116,2026-03-24,,Básico/Leads,Basic,2026-03
+WS-02120,2026-03-09,72.0,WhatsApp API,Professional,2026-03
+WS-02126,2026-06-16,,WhatsApp API,Professional,2026-06
+WS-02128,2026-05-21,,Básico/Leads,Basic,2026-05
+WS-02129,2026-03-20,121.0,Básico/Leads,Basic,2026-03
+WS-02132,2026-03-30,31.0,WhatsApp API,Professional,2026-03
+WS-02134,2026-04-29,,Básico/Leads,Basic,2026-04
+WS-02136,2026-06-03,36.0,WhatsApp API,Professional,2026-06
+WS-02144,2026-06-09,30.0,WhatsApp API,Professional,2026-06
+WS-02145,2026-07-01,31.0,Básico/Leads,Basic,2026-07
+WS-02147,2026-04-29,,Básico/Leads,Basic,2026-04
+WS-02149,2026-06-18,30.0,Básico/Leads,Basic,2026-06
+WS-02153,2026-05-20,31.0,WhatsApp API,Professional,2026-05
+WS-02154,2026-04-28,,Básico/Leads,Basic,2026-04
+WS-02167,2026-03-19,,Básico/Leads,Basic,2026-03
+WS-02170,2026-04-14,91.0,Básico/Leads,Basic,2026-04
+WS-02173,2026-05-11,,WhatsApp API,Professional,2026-05
+WS-02195,2026-06-19,,WhatsApp API,Professional,2026-06
+WS-02198,2026-05-22,,WhatsApp API,Advanced,2026-05
+WS-02201,2026-05-04,62.0,Básico/Leads,Basic,2026-05
+WS-02208,2026-04-30,91.0,Básico/Leads,Basic,2026-04
+WS-02209,2026-03-04,,Básico/Leads,Basic,2026-03
+WS-02210,2026-07-09,,WhatsApp API,Professional,2026-07
+WS-02211,2026-05-23,42.0,Básico/Leads,Basic,2026-05
+WS-02212,2026-05-21,,Básico/Leads,Basic,2026-05
+WS-02217,2026-03-05,61.0,Básico/Leads,Basic,2026-03
+WS-02223,2026-04-11,90.0,Básico/Leads,Basic,2026-04
+WS-02227,2026-03-12,,Básico/Leads,Basic,2026-03
+WS-02228,2026-07-09,92.0,Básico/Leads,Basic,2026-07
+WS-02231,2026-06-15,61.0,WhatsApp API,Professional,2026-06
+WS-02233,2026-03-05,31.0,Básico/Leads,Basic,2026-03
+WS-02239,2026-04-23,,Básico/Leads,Basic,2026-04
+WS-02243,2026-07-30,31.0,WhatsApp API,Professional,2026-07
+WS-02245,2026-05-13,153.0,WhatsApp API,Professional,2026-05
+WS-02251,2026-04-10,,Básico/Leads,Basic,2026-04
+WS-02252,2026-03-14,,WhatsApp API,Professional,2026-03
+WS-02253,2026-06-23,,WhatsApp API,Professional,2026-06
+WS-02254,2026-04-20,104.0,WhatsApp API,Professional,2026-04
+WS-02257,2026-04-07,,Básico/Leads,Basic,2026-04
+WS-02259,2026-07-29,,WhatsApp API,Professional,2026-07
+WS-02267,2026-04-21,29.0,WhatsApp API,Professional,2026-04
+WS-02268,2026-04-07,41.0,Básico/Leads,Basic,2026-04
+WS-02273,2026-06-02,127.0,WhatsApp API,Professional,2026-06
+WS-02276,2026-06-22,,WhatsApp API,Professional,2026-06
+WS-02278,2026-05-28,,WhatsApp API,Professional,2026-05
+WS-02279,2026-06-05,74.0,WhatsApp API,Professional,2026-06
+WS-02281,2026-05-05,,WhatsApp API,Professional,2026-05
+WS-02288,2026-03-18,,WhatsApp API,Professional,2026-03
+WS-02292,2026-03-30,,Básico/Leads,Basic,2026-03
+WS-02293,2026-05-29,104.0,WhatsApp API,Professional,2026-05
+WS-02295,2026-06-17,,Básico/Leads,Basic,2026-06
+WS-02299,2026-07-23,,WhatsApp API,Professional,2026-07
+WS-02300,2026-05-07,36.0,WhatsApp API,Professional,2026-05
+WS-02301,2026-03-26,,Básico/Leads,Basic,2026-03
+WS-02303,2026-04-09,,Básico/Leads,Basic,2026-04
+WS-02309,2026-04-23,91.0,Básico/Leads,Basic,2026-04
+WS-02311,2026-04-10,29.0,Básico/Leads,Basic,2026-04
+WS-02312,2026-06-08,,WhatsApp API,Professional,2026-06
+WS-02319,2026-07-13,,WhatsApp API,Professional,2026-07
+WS-02320,2026-04-17,61.0,WhatsApp API,Professional,2026-04
+WS-02323,2026-04-22,,WhatsApp API,Professional,2026-04
+WS-02329,2026-05-20,42.0,Básico/Leads,Basic,2026-05
+WS-02333,2026-06-26,42.0,WhatsApp API,Professional,2026-06
+WS-02340,2026-07-23,,Básico/Leads,Basic,2026-07
+WS-02343,2026-03-03,61.0,WhatsApp API,Professional,2026-03
+WS-02350,2026-06-19,41.0,WhatsApp API,Professional,2026-06
+WS-02352,2026-07-01,,Básico/Leads,Basic,2026-07
+WS-02358,2026-07-13,,Básico/Leads,Basic,2026-07
+WS-02359,2026-04-07,61.0,WhatsApp API,Professional,2026-04
+WS-02362,2026-07-07,,WhatsApp API,Professional,2026-07
+WS-02363,2026-04-22,,WhatsApp API,Professional,2026-04
+WS-02371,2026-07-21,31.0,WhatsApp API,Professional,2026-07
+WS-02377,2026-05-29,,WhatsApp API,Professional,2026-05
+WS-02378,2026-05-29,73.0,WhatsApp API,Professional,2026-05
+WS-02379,2026-04-17,91.0,Básico/Leads,Basic,2026-04
+WS-02380,2026-07-24,,Básico/Leads,Basic,2026-07
+WS-02384,2026-06-27,30.0,WhatsApp API,Professional,2026-06
+WS-02385,2026-06-17,30.0,Básico/Leads,Basic,2026-06
+WS-02387,2026-04-03,30.0,Básico/Leads,Basic,2026-04
+WS-02389,2026-06-17,30.0,Básico/Leads,Basic,2026-06
+WS-02392,2026-06-25,,WhatsApp API,Professional,2026-06
+WS-02395,2026-05-08,,Básico/Leads,Basic,2026-05
+WS-02396,2026-05-26,42.0,Básico/Leads,Basic,2026-05
+WS-02398,2026-04-02,,Básico/Leads,Basic,2026-04
+WS-02405,2026-03-21,103.0,Básico/Leads,Basic,2026-03
+WS-02411,2026-07-24,,WhatsApp API,Professional,2026-07
+WS-02412,2026-07-06,,WhatsApp API,Professional,2026-07
+WS-02415,2026-04-12,,Básico/Leads,Basic,2026-04
+WS-02419,2026-05-13,42.0,WhatsApp API,Professional,2026-05
+WS-02424,2026-05-06,,WhatsApp API,Professional,2026-05
+WS-02430,2026-07-27,,WhatsApp API,Professional,2026-07
+WS-02435,2026-06-24,61.0,WhatsApp API,Professional,2026-06
+WS-02437,2026-05-07,,Básico/Leads,Basic,2026-05
+WS-02445,2026-04-08,,Básico/Leads,Basic,2026-04
+WS-02446,2026-05-29,105.0,WhatsApp API,Professional,2026-05
+WS-02448,2026-06-17,69.0,Básico/Leads,Basic,2026-06
+WS-02456,2026-03-02,,WhatsApp API,Advanced,2026-03
+WS-02459,2026-04-16,61.0,Básico/Leads,Basic,2026-04
+WS-02461,2026-07-15,62.0,Básico/Leads,Basic,2026-07
+WS-02467,2026-07-21,,WhatsApp API,Professional,2026-07
+WS-02469,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-02474,2026-05-20,,Básico/Leads,Basic,2026-05
+WS-02475,2026-06-02,61.0,Básico/Leads,Basic,2026-06
+WS-02477,2026-07-15,43.0,WhatsApp API,Professional,2026-07
+WS-02484,2026-04-06,143.0,WhatsApp API,Professional,2026-04
+WS-02486,2026-06-22,92.0,WhatsApp API,Professional,2026-06
+WS-02488,2026-05-25,,Básico/Leads,Basic,2026-05
+WS-02491,2026-07-30,,WhatsApp API,Professional,2026-07
+WS-02499,2026-03-03,,WhatsApp API,Professional,2026-03
+WS-02505,2026-06-04,106.0,WhatsApp API,Professional,2026-06
+WS-02509,2026-03-06,106.0,WhatsApp API,Professional,2026-03
+WS-02510,2026-07-02,,Básico/Leads,Basic,2026-07
+WS-02514,2026-05-01,92.0,Básico/Leads,Basic,2026-05
+WS-02515,2026-04-20,,Básico/Leads,Basic,2026-04
+WS-02519,2026-05-25,123.0,WhatsApp API,Professional,2026-05
+WS-02524,2026-04-09,,Básico/Leads,Basic,2026-04
+WS-02527,2026-05-07,31.0,Básico/Leads,Basic,2026-05
+WS-02529,2026-04-08,91.0,Básico/Leads,Basic,2026-04
+WS-02530,2026-07-03,92.0,Básico/Leads,Basic,2026-07
+WS-02533,2026-05-05,,WhatsApp API,Professional,2026-05
+WS-02536,2026-05-20,,Básico/Leads,Basic,2026-05
+WS-02541,2026-05-18,,Básico/Leads,Basic,2026-05
+WS-02546,2026-04-05,30.0,Básico/Leads,Basic,2026-04
+WS-02550,2026-07-13,92.0,Básico/Leads,Basic,2026-07
+WS-02554,2026-06-22,,WhatsApp API,Professional,2026-06
+WS-02557,2026-07-13,31.0,Básico/Leads,Basic,2026-07
+WS-02558,2026-05-06,,WhatsApp API,Professional,2026-05
+WS-02560,2026-08-01,,WhatsApp API,Professional,2026-08
+WS-02562,2026-05-14,61.0,WhatsApp API,Professional,2026-05
+WS-02570,2026-04-08,,WhatsApp API,Professional,2026-04
+WS-02574,2026-04-02,,Básico/Leads,Basic,2026-04
+WS-02581,2026-07-21,,Básico/Leads,Basic,2026-07
+WS-02582,2026-04-14,30.0,WhatsApp API,Professional,2026-04
+WS-02586,2026-04-16,153.0,Básico/Leads,Basic,2026-04
+WS-02588,2026-06-04,,WhatsApp API,Professional,2026-06
+WS-02589,2026-07-02,,Básico/Leads,Basic,2026-07
+WS-02596,2026-06-24,40.0,WhatsApp API,Professional,2026-06
+WS-02600,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-02602,2026-06-29,,WhatsApp API,Professional,2026-06
+WS-02603,2026-03-18,61.0,Básico/Leads,Basic,2026-03
+WS-02605,2026-03-06,42.0,Básico/Leads,Basic,2026-03
+WS-02606,2026-03-25,,Básico/Leads,Basic,2026-03
+WS-02608,2026-04-21,,Básico/Leads,Basic,2026-04
+WS-02611,2026-03-06,,WhatsApp API,Professional,2026-03
+WS-02613,2026-06-17,,Básico/Leads,Basic,2026-06
+WS-02614,2026-05-28,5.0,WhatsApp API,Professional,2026-05
+WS-02619,2026-04-08,,WhatsApp API,Professional,2026-04
+WS-02625,2026-06-25,,WhatsApp API,Professional,2026-06
+WS-02633,2026-04-14,103.0,Básico/Leads,Basic,2026-04
+WS-02642,2026-06-04,,Básico/Leads,Basic,2026-06
+WS-02651,2026-04-08,41.0,WhatsApp API,Professional,2026-04
+WS-02653,2026-04-28,,Básico/Leads,Basic,2026-04
+WS-02657,2026-04-21,,WhatsApp API,Professional,2026-04
+WS-02664,2026-06-07,61.0,Básico/Leads,Basic,2026-06
+WS-02679,2026-07-28,92.0,WhatsApp API,Professional,2026-07
+WS-02682,2026-04-01,,Básico/Leads,Basic,2026-04
+WS-02684,2026-07-31,,WhatsApp API,Professional,2026-07
+WS-02685,2026-06-06,41.0,WhatsApp API,Professional,2026-06
+WS-02686,2026-05-15,,WhatsApp API,Professional,2026-05
+WS-02689,2026-06-08,,WhatsApp API,Professional,2026-06
+WS-02692,2026-05-05,,Básico/Leads,Basic,2026-05
+WS-02694,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-02697,2026-05-29,,WhatsApp API,Professional,2026-05
+WS-02704,2026-06-16,,Básico/Leads,Basic,2026-06
+WS-02718,2026-04-17,,Básico/Leads,Basic,2026-04
+WS-02721,2026-05-26,,WhatsApp API,Professional,2026-05
+WS-02724,2026-07-03,92.0,WhatsApp API,Professional,2026-07
+WS-02725,2026-05-18,,Básico/Leads,Basic,2026-05
+WS-02730,2026-07-14,31.0,Básico/Leads,Basic,2026-07
+WS-02731,2026-05-12,123.0,WhatsApp API,Professional,2026-05
+WS-02732,2026-06-11,,Básico/Leads,Basic,2026-06
+WS-02734,2026-06-09,,WhatsApp API,Advanced,2026-06
+WS-02738,2026-06-08,,Básico/Leads,Basic,2026-06
+WS-02741,2026-04-09,,WhatsApp API,Professional,2026-04
+WS-02743,2026-03-10,31.0,WhatsApp API,Professional,2026-03
+WS-02746,2026-03-30,92.0,Básico/Leads,Basic,2026-03
+WS-02754,2026-03-07,70.0,WhatsApp API,Professional,2026-03
+WS-02762,2026-07-13,,WhatsApp API,Professional,2026-07
+WS-02766,2026-05-20,,Básico/Leads,Basic,2026-05
+WS-02781,2026-05-25,,WhatsApp API,Professional,2026-05
+WS-02782,2026-03-10,31.0,Básico/Leads,Basic,2026-03
+WS-02788,2026-07-31,,Básico/Leads,Basic,2026-07
+WS-02791,2026-06-29,31.0,Básico/Leads,Basic,2026-06
+WS-02794,2026-04-27,,Básico/Leads,Basic,2026-04
+WS-02798,2026-06-03,61.0,Básico/Leads,Basic,2026-06
+WS-02799,2026-06-13,29.0,WhatsApp API,Professional,2026-06
+WS-02801,2026-05-04,,WhatsApp API,Professional,2026-05
+WS-02802,2026-03-03,104.0,Básico/Leads,Basic,2026-03
+WS-02813,2026-05-11,,WhatsApp API,Professional,2026-05
+WS-02820,2026-06-26,,WhatsApp API,Professional,2026-06
+WS-02824,2026-07-09,44.0,Básico/Leads,Basic,2026-07
+WS-02826,2026-03-25,42.0,Básico/Leads,Basic,2026-03
+WS-02827,2026-07-24,,Básico/Leads,Basic,2026-07
+WS-02828,2026-05-04,,WhatsApp API,Professional,2026-05
+WS-02836,2026-04-22,,WhatsApp API,Professional,2026-04
+WS-02853,2026-03-13,31.0,Básico/Leads,Basic,2026-03
+WS-02855,2026-06-19,,Básico/Leads,Basic,2026-06
+WS-02856,2026-06-12,,WhatsApp API,Professional,2026-06
+WS-02859,2026-04-22,41.0,Básico/Leads,Basic,2026-04
+WS-02860,2026-07-07,31.0,Básico/Leads,Basic,2026-07
+WS-02863,2026-07-15,,WhatsApp API,Professional,2026-07
+WS-02865,2026-04-06,102.0,WhatsApp API,Professional,2026-04
+WS-02867,2026-03-11,,Básico/Leads,Basic,2026-03
+WS-02869,2026-06-09,,WhatsApp API,Professional,2026-06
+WS-02871,2026-06-15,106.0,WhatsApp API,Professional,2026-06
+WS-02872,2026-06-04,122.0,WhatsApp API,Professional,2026-06
+WS-02873,2026-03-23,61.0,WhatsApp API,Professional,2026-03
+WS-02874,2026-07-13,92.0,Básico/Leads,Basic,2026-07
+WS-02886,2026-03-05,,Básico/Leads,Basic,2026-03
+WS-02887,2026-06-23,,WhatsApp API,Professional,2026-06
+WS-02899,2026-05-29,31.0,WhatsApp API,Professional,2026-05
+WS-02905,2026-06-24,,WhatsApp API,Professional,2026-06
+WS-02907,2026-06-18,124.0,WhatsApp API,Professional,2026-06
+WS-02910,2026-06-23,0.0,WhatsApp API,Professional,2026-06
+WS-02912,2026-03-18,92.0,WhatsApp API,Professional,2026-03
+WS-02914,2026-03-10,153.0,Básico/Leads,Basic,2026-03
+WS-02919,2026-04-15,,WhatsApp API,Professional,2026-04
+WS-02920,2026-06-03,42.0,WhatsApp API,Professional,2026-06
+WS-02922,2026-03-23,61.0,Básico/Leads,Basic,2026-03
+WS-02925,2026-03-08,,Básico/Leads,Basic,2026-03
+WS-02930,2026-07-07,,WhatsApp API,Professional,2026-07
+WS-02934,2026-04-23,149.0,Básico/Leads,Basic,2026-04
+WS-02938,2026-03-30,122.0,Básico/Leads,Basic,2026-03
+WS-02940,2026-05-27,,WhatsApp API,Professional,2026-05
+WS-02943,2026-03-19,,Básico/Leads,Basic,2026-03
+WS-02950,2026-03-27,27.0,Básico/Leads,Basic,2026-03
+WS-02953,2026-06-08,,WhatsApp API,Professional,2026-06
+WS-02957,2026-03-05,,WhatsApp API,Professional,2026-03
+WS-02960,2026-03-06,198.0,WhatsApp API,Professional,2026-03
+WS-02968,2026-04-26,30.0,WhatsApp API,Professional,2026-04
+WS-02982,2026-03-19,61.0,Básico/Leads,Basic,2026-03
+WS-02986,2026-05-07,,Básico/Leads,Basic,2026-05
+WS-02988,2026-03-09,,WhatsApp API,Professional,2026-03
+WS-02989,2026-05-06,,WhatsApp API,Professional,2026-05
+WS-02998,2026-06-24,30.0,Básico/Leads,Basic,2026-06
+WS-02999,2026-07-31,,WhatsApp API,Professional,2026-07
+WS-03002,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-03004,2026-03-18,,WhatsApp API,Advanced,2026-03
+WS-03008,2026-03-02,,WhatsApp API,Professional,2026-03
+WS-03011,2026-07-21,31.0,Básico/Leads,Basic,2026-07
+WS-03018,2026-06-22,84.0,WhatsApp API,Professional,2026-06
+WS-03022,2026-05-13,,Básico/Leads,Basic,2026-05
+WS-03023,2026-07-24,,Básico/Leads,Basic,2026-07
+WS-03025,2026-03-05,,Básico/Leads,Basic,2026-03
+WS-03026,2026-06-24,,WhatsApp API,Professional,2026-06
+WS-03027,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-03030,2026-04-06,91.0,Básico/Leads,Basic,2026-04
+WS-03032,2026-03-28,31.0,WhatsApp API,Professional,2026-03
+WS-03034,2026-04-30,44.0,WhatsApp API,Professional,2026-04
+WS-03039,2026-06-10,,Básico/Leads,Basic,2026-06
+WS-03040,2026-07-09,,Básico/Leads,Basic,2026-07
+WS-03042,2026-07-16,92.0,WhatsApp API,Professional,2026-07
+WS-03055,2026-03-11,31.0,WhatsApp API,Professional,2026-03
+WS-03056,2026-03-31,41.0,Básico/Leads,Basic,2026-03
+WS-03057,2026-04-21,,WhatsApp API,Professional,2026-04
+WS-03058,2026-04-29,122.0,WhatsApp API,Professional,2026-04
+WS-03059,2026-05-12,61.0,Básico/Leads,Basic,2026-05
+WS-03061,2026-03-30,61.0,Básico/Leads,Basic,2026-03
+WS-03062,2026-06-25,,WhatsApp API,Professional,2026-06
+WS-03069,2026-04-08,,Básico/Leads,Basic,2026-04
+WS-03079,2026-06-02,30.0,WhatsApp API,Professional,2026-06
+WS-03082,2026-04-23,61.0,Básico/Leads,Basic,2026-04
+WS-03083,2026-03-27,31.0,WhatsApp API,Professional,2026-03
+WS-03085,2026-03-12,103.0,Básico/Leads,Basic,2026-03
+WS-03088,2026-04-07,30.0,Básico/Leads,Basic,2026-04
+WS-03089,2026-05-30,,Básico/Leads,Basic,2026-05
+WS-03090,2026-07-21,,WhatsApp API,Professional,2026-07
+WS-03095,2026-03-12,153.0,Básico/Leads,Basic,2026-03
+WS-03097,2026-04-17,,WhatsApp API,Professional,2026-04
+WS-03100,2026-04-03,41.0,Básico/Leads,Basic,2026-04
+WS-03106,2026-03-28,30.0,Básico/Leads,Basic,2026-03
+WS-03123,2026-07-31,61.0,WhatsApp API,Professional,2026-07
+WS-03129,2026-04-10,197.0,WhatsApp API,Professional,2026-04
+WS-03130,2026-04-21,,WhatsApp API,Professional,2026-04
+WS-03139,2026-07-15,,Básico/Leads,Basic,2026-07
+WS-03143,2026-05-19,,Básico/Leads,Basic,2026-05
+WS-03147,2026-04-14,91.0,WhatsApp API,Professional,2026-04
+WS-03148,2026-03-24,30.0,Básico/Leads,Basic,2026-03
+WS-03149,2026-04-24,,Básico/Leads,Basic,2026-04
+WS-03155,2026-03-18,,WhatsApp API,Professional,2026-03
+WS-03156,2026-07-28,,WhatsApp API,Professional,2026-07
+WS-03159,2026-06-24,,WhatsApp API,Professional,2026-06
+WS-03172,2026-03-05,61.0,Básico/Leads,Basic,2026-03
+WS-03176,2026-05-08,,WhatsApp API,Professional,2026-05
+WS-03178,2026-06-01,,Básico/Leads,Basic,2026-06
+WS-03179,2026-05-29,73.0,WhatsApp API,Professional,2026-05
+WS-03180,2026-05-26,,Básico/Leads,Basic,2026-05
+WS-03181,2026-04-30,,WhatsApp API,Professional,2026-04
+WS-03183,2026-07-30,,WhatsApp API,Professional,2026-07
+WS-03184,2026-06-29,,Básico/Leads,Basic,2026-06
+WS-03185,2026-03-27,,Básico/Leads,Basic,2026-03
+WS-03187,2026-03-09,,WhatsApp API,Professional,2026-03
+WS-03191,2026-07-14,,Básico/Leads,Basic,2026-07
+WS-03193,2026-06-11,,Básico/Leads,Basic,2026-06
+WS-03194,2026-03-17,92.0,Básico/Leads,Basic,2026-03
+WS-03196,2026-04-10,91.0,WhatsApp API,Professional,2026-04
+WS-03199,2026-06-02,,WhatsApp API,Professional,2026-06
+WS-03201,2026-03-09,42.0,Básico/Leads,Basic,2026-03
+WS-03202,2026-07-13,76.0,WhatsApp API,Professional,2026-07
+WS-03203,2026-06-16,74.0,WhatsApp API,Professional,2026-06
+WS-03210,2026-05-26,92.0,WhatsApp API,Professional,2026-05
+WS-03212,2026-06-25,42.0,Básico/Leads,Basic,2026-06
+WS-03215,2026-03-11,31.0,Básico/Leads,Basic,2026-03
+WS-03216,2026-05-04,,WhatsApp API,Professional,2026-05
+WS-03224,2026-04-16,30.0,Básico/Leads,Basic,2026-04
+WS-03231,2026-07-24,,WhatsApp API,Professional,2026-07
+WS-03232,2026-06-01,,WhatsApp API,Professional,2026-06
+WS-03236,2026-05-09,34.0,WhatsApp API,Professional,2026-05
+WS-03237,2026-05-12,,WhatsApp API,Professional,2026-05
+WS-03238,2026-05-10,,Básico/Leads,Basic,2026-05
+WS-03240,2026-04-07,,Básico/Leads,Basic,2026-04
+WS-03245,2026-05-21,153.0,WhatsApp API,Professional,2026-05
+WS-03246,2026-04-28,,Básico/Leads,Basic,2026-04
+WS-03247,2026-04-20,,Básico/Leads,Basic,2026-04
+WS-03251,2026-06-24,29.0,Básico/Leads,Basic,2026-06
+WS-03256,2026-05-13,31.0,Básico/Leads,Basic,2026-05
+WS-03259,2026-04-14,183.0,WhatsApp API,Professional,2026-04
+WS-03260,2026-03-15,103.0,WhatsApp API,Professional,2026-03
+WS-03261,2026-06-09,106.0,Básico/Leads,Legacy,2026-06
+WS-03263,2026-03-12,,Básico/Leads,Basic,2026-03
+WS-03267,2026-05-18,61.0,WhatsApp API,Professional,2026-05
+WS-03268,2026-03-10,31.0,WhatsApp API,Professional,2026-03
+WS-03275,2026-07-24,,WhatsApp API,Professional,2026-07
+WS-03276,2026-03-30,,Básico/Leads,Basic,2026-03
+WS-03283,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-03287,2026-06-02,,Básico/Leads,Basic,2026-06
+WS-03294,2026-05-26,42.0,WhatsApp API,Professional,2026-05
+WS-03302,2026-07-22,,WhatsApp API,Professional,2026-07
+WS-03304,2026-06-22,,Básico/Leads,Basic,2026-06
+WS-03312,2026-06-03,16.0,WhatsApp API,Professional,2026-06
+WS-03313,2026-06-03,30.0,Básico/Leads,Basic,2026-06
+WS-03316,2026-03-05,92.0,Básico/Leads,Basic,2026-03
+WS-03320,2026-03-21,,Básico/Leads,Basic,2026-03
+WS-03326,2026-03-03,72.0,Básico/Leads,Basic,2026-03
+WS-03327,2026-07-10,43.0,Básico/Leads,Basic,2026-07
+WS-03328,2026-06-25,,WhatsApp API,Professional,2026-06
+WS-03331,2026-07-14,,WhatsApp API,Professional,2026-07
+WS-03333,2026-06-09,,WhatsApp API,Professional,2026-06
+WS-03335,2026-07-02,,WhatsApp API,Professional,2026-07
+WS-03339,2026-05-05,31.0,Básico/Leads,Basic,2026-05
+WS-03342,2026-03-02,,Básico/Leads,Basic,2026-03
+WS-03352,2026-07-30,,WhatsApp API,Professional,2026-07
+WS-03354,2026-07-31,,WhatsApp API,Professional,2026-07
+WS-03355,2026-06-09,,Básico/Leads,Basic,2026-06
+WS-03356,2026-04-14,,Básico/Leads,Basic,2026-04
+WS-03357,2026-07-21,43.0,WhatsApp API,Professional,2026-07
+WS-03360,2026-07-01,,WhatsApp API,Professional,2026-07
+WS-03367,2026-05-05,105.0,WhatsApp API,Professional,2026-05
+WS-03379,2026-03-10,,Básico/Leads,Basic,2026-03
+WS-03382,2026-05-26,92.0,WhatsApp API,Professional,2026-05
+WS-03385,2026-05-08,,WhatsApp API,Professional,2026-05
+WS-03386,2026-07-07,,Básico/Leads,Basic,2026-07
+WS-03388,2026-06-17,92.0,Básico/Leads,Basic,2026-06
+WS-03392,2026-04-13,41.0,WhatsApp API,Professional,2026-04
+WS-03396,2026-06-17,73.0,Básico/Leads,Basic,2026-06
+WS-03399,2026-05-25,,Básico/Leads,Basic,2026-05
+WS-03403,2026-05-18,,WhatsApp API,Professional,2026-05
+WS-03411,2026-03-02,31.0,Básico/Leads,Basic,2026-03
+WS-03412,2026-03-11,153.0,Básico/Leads,Basic,2026-03
+WS-03416,2026-05-16,,Básico/Leads,Basic,2026-05
+WS-03431,2026-06-02,,WhatsApp API,Professional,2026-06
+WS-03432,2026-03-23,,Básico/Leads,Basic,2026-03
+WS-03435,2026-05-06,132.0,Básico/Leads,Basic,2026-05
+WS-03438,2026-04-07,30.0,Básico/Leads,Basic,2026-04
+WS-03446,2026-07-08,,WhatsApp API,Professional,2026-07
+WS-03449,2026-07-06,92.0,Básico/Leads,Basic,2026-07
+WS-03455,2026-04-15,,WhatsApp API,Professional,2026-04
+WS-03456,2026-06-12,,Básico/Leads,Basic,2026-06
+WS-03458,2026-04-28,30.0,Básico/Leads,Basic,2026-04
+WS-03459,2026-04-27,91.0,Básico/Leads,Basic,2026-04
+WS-03461,2026-07-26,31.0,WhatsApp API,Professional,2026-07
+WS-03470,2026-07-30,,WhatsApp API,Professional,2026-07
+WS-03479,2026-05-29,,WhatsApp API,Professional,2026-05
+WS-03483,2026-06-26,92.0,WhatsApp API,Professional,2026-06
+WS-03490,2026-04-20,40.0,WhatsApp API,Professional,2026-04
+WS-03495,2026-03-05,153.0,Básico/Leads,Basic,2026-03
+WS-03496,2026-03-20,31.0,Básico/Leads,Basic,2026-03
+WS-03499,2026-06-17,30.0,Básico/Leads,Basic,2026-06
+WS-03507,2026-07-23,,Básico/Leads,Basic,2026-07
+WS-03509,2026-06-09,,WhatsApp API,Professional,2026-06
+WS-03511,2026-05-29,135.0,Básico/Leads,Basic,2026-05
+WS-03520,2026-06-08,,WhatsApp API,Professional,2026-06
+WS-03521,2026-06-29,,Básico/Leads,Basic,2026-06
+WS-03523,2026-06-05,94.0,WhatsApp API,Professional,2026-06
+WS-03525,2026-06-15,106.0,WhatsApp API,Professional,2026-06

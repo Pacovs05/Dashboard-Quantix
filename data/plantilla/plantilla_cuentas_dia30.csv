@@ -1,0 +1,4 @@
+account_id,fecha_inicio,segmento,plan,mrr_mes0_usd,dias_activos_mes0,mensajes_mes0,uso_antes_de_pagar,reuniones_acompanamiento,tickets,pct_tickets_negativos,minutos_primera_respuesta_humana,tema_repetido,ticket_escalado,pidio_cancelar,pago_atrasado,pago_sin_recuperar_7d,toques_kam,dias_hasta_conectar_whatsapp
+EJEMPLO-001,2026-10-01,WhatsApp API,Professional,189.00,6,420,no,0,3,33.3,45,si,no,si,no,no,0,18
+EJEMPLO-002,2026-10-06,Básico/Leads,Basic,129.00,24,3150,si,1,1,0,4,no,no,no,si,no,1,
+EJEMPLO-003,2026-10-08,WhatsApp API,Advanced,310.00,21,5400,no,2,0,,,no,no,no,no,no,0,4

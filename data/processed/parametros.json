@@ -1,0 +1,11 @@
+{
+  "corte_datos": "2026-10-31",
+  "corte_texto": "2026-08-16",
+  "umbral_respuesta_lenta_min": 10.47,
+  "tope_tickets_p99": 8.240000000000009,
+  "n_altas": 986,
+  "n_dia30": 843,
+  "bajas_31_90": 212,
+  "n_dia60": 590,
+  "bajas_61_120": 156
+}

@@ -1,0 +1,844 @@
+account_id,fecha_inicio,segmento,plan,mrr_mes0_usd,dias_activos_mes0,mensajes_mes0,uso_antes_de_pagar,reuniones_acompanamiento,tickets,pct_tickets_negativos,minutos_primera_respuesta_humana,tema_repetido,ticket_escalado,pidio_cancelar,pago_atrasado,pago_sin_recuperar_7d,toques_kam,dias_hasta_conectar_whatsapp,y_baja_31_90,particion
+WS-00001,2026-03-02,Básico/Leads,Basic,97.0,28,1546,no,3,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00002,2026-06-24,Básico/Leads,Basic,134.57,6,1470,no,0,0,,,no,no,no,si,no,0,,1,evaluacion
+WS-00009,2026-06-03,WhatsApp API,Professional,187.26,28,7260,no,1,1,100.0,2.5,no,si,no,no,no,0,0.0,0,evaluacion
+WS-00021,2026-04-06,Básico/Leads,Basic,132.11,25,3386,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00026,2026-05-20,WhatsApp API,Professional,186.14,4,718,no,4,2,50.0,4.8,no,no,si,no,no,0,8.0,1,entrenamiento
+WS-00031,2026-06-17,WhatsApp API,Professional,169.45,0,0,no,0,0,,,no,no,no,no,no,0,19.0,0,evaluacion
+WS-00033,2026-07-08,Básico/Leads,Basic,97.0,31,8877,si,0,1,0.0,2.7,no,no,no,no,no,0,,0,evaluacion
+WS-00034,2026-05-05,Básico/Leads,Basic,121.36,24,3678,no,2,2,0.0,3.8,si,no,no,no,no,0,,0,entrenamiento
+WS-00038,2026-06-04,WhatsApp API,Professional,186.97,26,9651,no,2,3,0.0,0.8,no,si,no,no,no,0,1.0,0,evaluacion
+WS-00044,2026-04-03,WhatsApp API,Professional,181.47,25,837,si,6,1,100.0,4.3,no,no,no,si,no,0,3.0,0,entrenamiento
+WS-00047,2026-03-12,WhatsApp API,Professional,164.64,2,37,no,4,0,,,no,no,no,si,no,29,12.0,0,entrenamiento
+WS-00050,2026-07-13,WhatsApp API,Professional,133.0,27,4416,si,0,2,0.0,27.5,no,si,no,no,no,0,-14.0,1,evaluacion
+WS-00051,2026-04-28,WhatsApp API,Professional,133.0,13,3496,si,0,0,,,no,no,no,si,no,9,-14.0,1,entrenamiento
+WS-00058,2026-04-23,WhatsApp API,Professional,133.0,21,15694,si,2,1,100.0,2.5,no,si,no,no,no,0,7.0,1,entrenamiento
+WS-00064,2026-06-25,Básico/Leads,Basic,107.25,0,0,no,0,1,0.0,31.4,no,no,no,no,no,0,,0,evaluacion
+WS-00069,2026-06-03,WhatsApp API,Professional,133.0,30,52438,si,0,5,80.0,3.3,si,si,no,no,no,0,-14.0,0,evaluacion
+WS-00070,2026-04-08,Básico/Leads,Basic,207.19,17,6537,no,5,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00075,2026-05-21,Básico/Leads,Basic,136.45,27,6493,si,0,1,0.0,6.9,no,si,no,si,no,0,,1,entrenamiento
+WS-00077,2026-03-18,Básico/Leads,Basic,202.81,12,2637,no,2,1,100.0,5.9,no,no,no,no,no,0,,0,entrenamiento
+WS-00081,2026-05-19,WhatsApp API,Professional,381.87,13,2559,si,2,0,,,no,no,no,no,no,0,-12.0,1,entrenamiento
+WS-00089,2026-06-09,WhatsApp API,Professional,185.48,30,17494,si,0,0,,,no,no,no,si,no,0,-20.0,1,evaluacion
+WS-00090,2026-06-10,WhatsApp API,Professional,320.12,15,2369,no,0,0,,,no,no,no,no,no,0,6.0,0,evaluacion
+WS-00093,2026-07-01,Básico/Leads,Basic,135.12,30,21206,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00098,2026-05-18,WhatsApp API,Professional,186.87,0,0,no,1,1,0.0,5.3,no,si,no,no,no,2,,1,entrenamiento
+WS-00100,2026-05-20,Básico/Leads,Basic,190.66,26,22341,si,0,2,0.0,8.0,si,si,no,si,no,0,,0,entrenamiento
+WS-00104,2026-06-05,WhatsApp API,Professional,151.87,23,7475,no,0,2,50.0,3.3,si,si,no,si,no,0,3.0,0,evaluacion
+WS-00109,2026-04-09,Básico/Leads,Basic,135.49,16,2291,no,2,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-00117,2026-03-17,Básico/Leads,Basic,204.97,31,19568,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00119,2026-06-23,WhatsApp API,Professional,133.0,13,145,si,0,0,,,no,no,no,no,no,0,-13.0,1,evaluacion
+WS-00152,2026-05-04,WhatsApp API,Professional,167.16,19,4226,no,3,0,,,no,no,no,si,no,4,9.0,0,entrenamiento
+WS-00156,2026-07-13,Básico/Leads,Basic,134.99,31,10965,si,0,3,0.0,8.0,si,si,no,no,no,0,,0,evaluacion
+WS-00158,2026-05-05,WhatsApp API,Professional,184.89,31,14943,si,0,0,,,no,no,no,no,no,0,-13.0,0,entrenamiento
+WS-00160,2026-07-16,WhatsApp API,Professional,186.36,18,3204,si,0,0,,119.2,no,no,no,no,no,0,1.0,0,evaluacion
+WS-00161,2026-07-13,WhatsApp API,Professional,83.79,1,2,no,1,0,,,no,no,no,si,no,0,14.0,0,evaluacion
+WS-00165,2026-06-13,WhatsApp API,Professional,187.12,24,2937,si,0,0,,,no,no,no,no,no,0,7.0,0,evaluacion
+WS-00170,2026-04-21,WhatsApp API,Professional,133.0,7,11565,no,4,2,0.0,2.3,si,no,no,no,no,0,3.0,0,entrenamiento
+WS-00173,2026-05-04,WhatsApp API,Professional,119.7,10,106,si,0,3,0.0,4.8,si,si,no,no,no,0,17.0,0,entrenamiento
+WS-00176,2026-04-05,Básico/Leads,Basic,97.0,30,7241,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00177,2026-05-28,Básico/Leads,Basic,136.03,18,8081,si,0,1,100.0,13.4,no,si,no,no,no,0,,0,entrenamiento
+WS-00184,2026-05-28,Básico/Leads,Basic,154.83,17,10337,si,0,9,33.3,3.8,si,si,no,si,no,0,,0,entrenamiento
+WS-00185,2026-07-14,WhatsApp API,Professional,156.0,31,22546,si,0,0,,,no,no,no,si,no,0,-13.0,0,evaluacion
+WS-00189,2026-07-01,WhatsApp API,Professional,118.11,25,15068,no,0,0,,,no,no,no,si,no,0,6.0,0,evaluacion
+WS-00191,2026-03-06,Básico/Leads,Basic,97.0,31,33359,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00193,2026-05-04,WhatsApp API,Professional,218.24,22,1652,no,3,0,,,no,no,no,no,no,5,5.0,0,entrenamiento
+WS-00195,2026-04-16,Básico/Leads,Basic,97.0,15,5645,si,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-00196,2026-04-13,Básico/Leads,Basic,259.2,10,32822,no,3,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-00203,2026-04-07,Básico/Leads,Basic,113.03,22,26142,no,5,4,0.0,3.8,si,si,no,no,no,0,,0,entrenamiento
+WS-00212,2026-06-11,WhatsApp API,Professional,133.0,30,27344,si,0,2,0.0,4.1,si,si,no,no,no,0,-14.0,0,evaluacion
+WS-00215,2026-03-26,Básico/Leads,Basic,97.0,7,25,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00221,2026-04-13,Básico/Leads,Basic,135.57,9,3513,no,2,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00237,2026-04-01,Básico/Leads,Basic,149.79,25,28095,no,2,2,0.0,6.9,no,no,no,si,no,0,,0,entrenamiento
+WS-00238,2026-04-06,WhatsApp API,Professional,181.15,22,5150,no,3,1,0.0,3.8,no,si,no,no,no,0,4.0,0,entrenamiento
+WS-00239,2026-05-08,Básico/Leads,Basic,99.0,24,18607,no,3,1,0.0,17.2,no,si,no,no,no,0,,0,entrenamiento
+WS-00246,2026-04-10,Básico/Leads,Basic,136.0,21,6708,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00251,2026-04-28,Básico/Leads,Basic,0.0,9,2115,si,0,1,100.0,2.4,no,no,no,no,no,0,,0,entrenamiento
+WS-00254,2026-07-13,Básico/Leads,Basic,134.99,27,1777,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-00255,2026-05-30,Básico/Leads,Basic,136.15,16,17170,si,0,2,0.0,3.6,no,si,no,no,no,0,,0,entrenamiento
+WS-00257,2026-07-17,Básico/Leads,Basic,82.45,11,204,si,0,1,100.0,100.2,no,si,no,no,no,0,,0,evaluacion
+WS-00259,2026-05-04,WhatsApp API,Professional,183.83,0,0,no,0,1,0.0,2.2,no,no,no,si,no,0,,0,entrenamiento
+WS-00261,2026-06-29,WhatsApp API,Professional,149.08,0,0,no,2,1,100.0,2.2,no,si,no,si,no,0,17.0,1,evaluacion
+WS-00262,2026-04-07,Básico/Leads,Basic,132.98,21,1785,si,4,1,0.0,14.0,no,no,no,no,no,0,,0,entrenamiento
+WS-00266,2026-03-17,Básico/Leads,Basic,151.32,28,13459,si,0,2,0.0,8.2,no,si,no,si,no,0,,1,entrenamiento
+WS-00267,2026-03-25,Básico/Leads,Basic,97.0,22,8746,si,0,1,0.0,10.6,no,no,no,no,no,0,,1,entrenamiento
+WS-00270,2026-03-18,WhatsApp API,Professional,183.5,5,34,no,5,1,100.0,6.4,no,no,no,no,no,21,7.0,0,entrenamiento
+WS-00281,2026-04-01,Básico/Leads,Basic,167.49,24,8151,no,6,1,0.0,787.1,no,no,no,no,no,0,,0,entrenamiento
+WS-00285,2026-03-29,WhatsApp API,Professional,178.78,0,0,si,4,0,,,no,no,no,si,no,1,16.0,0,entrenamiento
+WS-00286,2026-07-01,WhatsApp API,Professional,239.18,30,15726,si,0,2,50.0,2.7,no,no,no,si,no,0,1.0,0,evaluacion
+WS-00291,2026-04-22,Básico/Leads,Basic,282.46,8,4253,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00292,2026-06-09,Básico/Leads,Basic,135.31,15,357,si,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-00301,2026-04-28,Básico/Leads,Basic,172.38,4,372,si,0,1,0.0,8.2,no,si,no,no,no,0,,0,entrenamiento
+WS-00302,2026-03-05,WhatsApp API,Advanced,268.72,26,40701,no,4,0,,,no,no,no,no,no,0,6.0,0,entrenamiento
+WS-00303,2026-06-22,WhatsApp API,Professional,242.8,0,0,no,2,0,,,no,no,no,no,no,0,17.0,0,evaluacion
+WS-00304,2026-04-30,Básico/Leads,Basic,134.71,1,136,no,0,1,100.0,751.0,no,si,no,no,no,0,,0,entrenamiento
+WS-00310,2026-03-11,WhatsApp API,Professional,279.53,31,1667,si,0,1,100.0,5.3,no,no,no,no,no,7,-7.0,0,entrenamiento
+WS-00311,2026-07-07,Básico/Leads,Basic,135.16,25,9284,no,0,5,60.0,4.0,si,si,no,no,no,0,,0,evaluacion
+WS-00315,2026-04-24,WhatsApp API,Professional,186.02,1,89,si,6,0,,,no,no,no,no,no,0,6.0,1,entrenamiento
+WS-00320,2026-05-04,WhatsApp API,Professional,221.9,27,4205,no,0,0,,,no,no,no,si,si,0,1.0,0,entrenamiento
+WS-00321,2026-06-17,WhatsApp API,Professional,188.28,8,928,no,2,5,0.0,5.5,si,si,no,no,no,0,5.0,0,evaluacion
+WS-00322,2026-03-22,WhatsApp API,Professional,181.02,16,169,si,0,1,0.0,1.0,no,si,no,si,no,0,-14.0,0,entrenamiento
+WS-00324,2026-03-19,Básico/Leads,Basic,167.78,12,3043,no,3,5,0.0,3.0,si,si,no,si,no,0,,0,entrenamiento
+WS-00326,2026-06-08,WhatsApp API,Professional,185.48,30,22475,si,2,0,,,no,no,no,no,no,0,-17.0,0,evaluacion
+WS-00331,2026-03-26,Básico/Leads,Basic,132.89,5,1081,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00334,2026-06-25,WhatsApp API,Professional,133.0,16,6042,si,1,4,25.0,7.6,si,si,no,no,no,0,-10.0,0,evaluacion
+WS-00338,2026-05-19,Básico/Leads,Basic,242.63,20,1294,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00340,2026-03-26,Básico/Leads,Basic,132.89,6,3241,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00341,2026-03-11,Básico/Leads,Basic,132.97,13,7889,si,3,3,33.3,5.9,si,si,no,no,no,0,8.0,0,entrenamiento
+WS-00347,2026-03-02,Básico/Leads,Basic,136.3,29,3414,si,0,0,,,no,no,no,si,no,2,,0,entrenamiento
+WS-00352,2026-05-11,WhatsApp API,Professional,317.41,17,3586,si,3,8,37.5,6.9,si,si,no,no,no,0,2.0,0,entrenamiento
+WS-00354,2026-04-23,WhatsApp API,Professional,251.38,3,337,si,3,0,,,no,no,no,no,no,2,5.0,0,entrenamiento
+WS-00355,2026-03-13,Básico/Leads,Basic,132.48,19,14358,no,0,1,0.0,10.7,no,no,no,no,no,0,,1,entrenamiento
+WS-00357,2026-03-02,Básico/Leads,Basic,171.85,29,1310,no,2,1,100.0,834.1,no,si,no,no,no,4,,0,entrenamiento
+WS-00361,2026-05-20,WhatsApp API,Professional,133.0,0,0,si,0,0,,,no,no,no,no,no,0,24.0,1,entrenamiento
+WS-00366,2026-03-23,Básico/Leads,Basic,97.0,9,2152,no,1,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00367,2026-05-22,WhatsApp API,Professional,221.9,9,1818,si,2,0,,,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-00368,2026-04-29,Básico/Leads,Basic,135.94,16,7673,si,0,1,100.0,0.7,no,no,no,si,no,0,,0,entrenamiento
+WS-00374,2026-05-04,WhatsApp API,Professional,338.85,24,2862,no,5,0,,,no,no,no,si,no,5,4.0,1,entrenamiento
+WS-00379,2026-03-04,WhatsApp API,Professional,187.17,31,7775,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00381,2026-05-14,WhatsApp API,Professional,219.69,17,6016,si,2,2,50.0,4.2,si,si,no,no,no,0,8.0,1,entrenamiento
+WS-00382,2026-05-23,Básico/Leads,Basic,97.0,22,1661,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00386,2026-03-23,WhatsApp API,Professional,212.24,6,496,si,4,0,,,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-00393,2026-07-09,WhatsApp API,Professional,184.33,13,100,no,0,1,0.0,993.2,no,no,no,si,no,0,0.0,1,evaluacion
+WS-00397,2026-06-25,Básico/Leads,Basic,135.01,5,3135,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-00404,2026-03-13,WhatsApp API,Professional,181.64,16,8618,no,0,0,,,no,no,no,no,no,20,3.0,0,entrenamiento
+WS-00417,2026-04-21,WhatsApp API,Professional,305.33,1,25,si,4,4,0.0,3.6,si,si,no,no,no,0,7.0,0,entrenamiento
+WS-00421,2026-05-14,Básico/Leads,Basic,137.62,16,4065,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00422,2026-05-11,WhatsApp API,Professional,221.9,21,3728,no,0,0,,,no,no,no,no,no,0,0.0,0,entrenamiento
+WS-00426,2026-04-02,WhatsApp API,Professional,181.11,30,45844,si,0,0,,,no,no,no,si,no,0,-12.0,0,entrenamiento
+WS-00430,2026-05-21,Básico/Leads,Basic,97.0,11,1643,si,0,3,33.3,3.5,si,no,no,no,no,0,,1,entrenamiento
+WS-00431,2026-05-21,WhatsApp API,Professional,219.83,5,434,no,4,0,,,no,no,no,no,no,0,4.0,0,entrenamiento
+WS-00432,2026-05-13,Básico/Leads,Basic,110.0,17,722,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00437,2026-06-19,Básico/Leads,Basic,136.17,29,2543,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00440,2026-07-17,WhatsApp API,Professional,133.0,29,33115,si,0,3,0.0,145.6,si,si,no,no,no,0,-4.0,0,evaluacion
+WS-00441,2026-06-23,WhatsApp API,Professional,93.27,0,0,no,0,6,83.3,19.2,si,no,no,no,no,0,14.0,0,evaluacion
+WS-00443,2026-03-21,Básico/Leads,Basic,97.0,28,16077,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00444,2026-04-10,WhatsApp API,Professional,206.16,11,3069,si,4,0,,,no,no,no,no,no,0,11.0,0,entrenamiento
+WS-00445,2026-04-13,Básico/Leads,Basic,135.57,15,1371,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00459,2026-05-05,Básico/Leads,Basic,134.85,31,7307,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00460,2026-06-26,Básico/Leads,Basic,121.51,3,961,no,0,4,50.0,2.9,si,si,no,no,no,0,,0,evaluacion
+WS-00461,2026-05-28,Básico/Leads,Basic,97.0,18,12747,si,0,1,0.0,765.0,no,no,no,no,no,0,,0,entrenamiento
+WS-00466,2026-07-09,Básico/Leads,Basic,153.43,13,3501,no,0,2,0.0,28.2,si,si,no,no,no,0,,0,evaluacion
+WS-00467,2026-03-30,Básico/Leads,Basic,130.27,2,256,no,4,0,,3.8,no,no,no,no,no,0,,0,entrenamiento
+WS-00470,2026-04-13,Básico/Leads,Basic,135.57,24,1968,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00474,2026-06-09,WhatsApp API,Professional,185.53,24,15997,si,3,0,,,no,no,no,no,no,0,1.0,0,evaluacion
+WS-00480,2026-07-16,WhatsApp API,Professional,432.0,7,104,si,0,1,0.0,,no,no,no,no,no,0,-14.0,0,evaluacion
+WS-00485,2026-04-20,Básico/Leads,Basic,154.29,0,0,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00487,2026-04-08,WhatsApp API,Professional,133.0,29,12724,si,0,0,,,no,no,no,si,no,0,-12.0,0,entrenamiento
+WS-00494,2026-06-09,Básico/Leads,Basic,123.0,22,7771,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00497,2026-05-11,Básico/Leads,Basic,174.0,31,12865,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00500,2026-06-18,Básico/Leads,Basic,154.81,9,383,si,0,5,20.0,3.9,si,si,no,no,no,0,,0,evaluacion
+WS-00501,2026-05-14,Básico/Leads,Basic,123.86,18,3830,si,2,2,100.0,2.0,si,si,no,no,no,0,,0,entrenamiento
+WS-00502,2026-05-22,Básico/Leads,Basic,191.35,21,4042,si,0,1,100.0,8.8,no,si,no,no,no,0,,0,entrenamiento
+WS-00507,2026-06-16,Básico/Leads,Basic,97.0,26,11475,si,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-00508,2026-05-22,WhatsApp API,Professional,187.3,0,0,no,0,0,,,no,no,no,no,no,9,,1,entrenamiento
+WS-00513,2026-04-09,Básico/Leads,Basic,87.3,0,0,no,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00523,2026-06-10,WhatsApp API,Professional,167.02,19,616,no,2,8,12.5,4.0,si,si,no,no,no,0,1.0,0,evaluacion
+WS-00524,2026-06-03,Básico/Leads,Basic,136.57,30,25792,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00525,2026-06-18,WhatsApp API,Professional,184.51,0,0,no,0,0,,,no,no,no,no,no,2,,0,evaluacion
+WS-00528,2026-05-05,Básico/Leads,Basic,97.0,25,4496,no,1,1,0.0,1.0,no,no,no,no,no,0,,0,entrenamiento
+WS-00538,2026-04-28,Básico/Leads,Basic,163.97,3,746,no,0,1,0.0,4.5,no,no,no,no,no,0,,0,entrenamiento
+WS-00548,2026-04-17,Básico/Leads,Basic,154.29,7,2203,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00550,2026-06-23,Básico/Leads,Basic,136.04,22,716,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00553,2026-03-19,Básico/Leads,Basic,132.32,24,8299,si,3,0,,1034.1,no,no,no,no,no,7,,0,entrenamiento
+WS-00559,2026-04-28,Básico/Leads,Basic,135.94,3,1687,no,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-00564,2026-03-26,Básico/Leads,Basic,132.89,5,286,si,4,1,100.0,14.7,no,no,no,si,no,0,,0,entrenamiento
+WS-00565,2026-04-13,Básico/Leads,Basic,227.11,18,7288,si,4,0,,1.7,no,no,no,no,no,0,,0,entrenamiento
+WS-00566,2026-03-11,Básico/Leads,Basic,134.23,25,2494,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00571,2026-03-09,WhatsApp API,Professional,294.0,20,17001,no,5,1,100.0,5.6,no,no,no,si,no,0,3.0,0,entrenamiento
+WS-00577,2026-04-22,WhatsApp API,Professional,251.54,5,450,no,2,0,,,no,no,no,si,no,0,5.0,1,entrenamiento
+WS-00581,2026-06-04,Básico/Leads,Basic,82.45,26,16678,si,0,1,0.0,3.2,no,no,no,no,no,0,,0,evaluacion
+WS-00588,2026-05-22,WhatsApp API,Professional,221.9,10,1605,no,0,0,,,no,no,no,si,no,0,0.0,0,entrenamiento
+WS-00592,2026-05-15,WhatsApp API,Professional,188.11,17,34935,no,5,7,0.0,2.9,si,si,no,no,no,0,0.0,0,entrenamiento
+WS-00601,2026-07-03,WhatsApp API,Professional,162.24,26,30074,no,0,0,,,no,no,no,si,no,0,0.0,0,evaluacion
+WS-00604,2026-05-14,WhatsApp API,Professional,246.35,18,9810,no,0,4,0.0,2.6,si,si,no,no,no,0,0.0,0,entrenamiento
+WS-00607,2026-06-24,WhatsApp API,Professional,92.26,0,0,no,0,1,0.0,11.1,no,no,no,no,no,0,7.0,0,evaluacion
+WS-00608,2026-04-09,Básico/Leads,Basic,171.04,7,21966,no,3,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00611,2026-06-12,Básico/Leads,Basic,97.0,18,1700,no,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-00613,2026-04-29,WhatsApp API,Advanced,450.0,1,36,no,1,4,75.0,0.7,si,si,no,si,no,0,0.0,1,entrenamiento
+WS-00614,2026-06-16,WhatsApp API,Professional,133.0,15,30868,no,2,0,,,no,no,no,no,no,0,0.0,0,evaluacion
+WS-00626,2026-07-01,Básico/Leads,Basic,135.12,31,7141,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-00627,2026-05-08,WhatsApp API,Professional,282.72,19,2081,si,5,1,100.0,29.0,no,si,no,no,no,0,6.0,1,entrenamiento
+WS-00637,2026-05-13,Básico/Leads,Basic,137.15,11,2155,si,3,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00638,2026-05-14,Básico/Leads,Basic,137.62,18,3678,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00642,2026-03-25,Básico/Leads,Basic,97.0,26,22203,si,0,2,50.0,122.3,no,si,no,no,no,0,-19.0,0,entrenamiento
+WS-00650,2026-06-08,Básico/Leads,Basic,135.27,29,2767,si,0,2,0.0,12.2,no,no,no,no,no,0,,0,evaluacion
+WS-00655,2026-03-30,Básico/Leads,Basic,130.39,2,694,no,2,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00656,2026-05-04,Básico/Leads,Basic,138.26,26,14945,no,4,1,0.0,386.0,no,no,no,no,no,0,,0,entrenamiento
+WS-00663,2026-03-30,WhatsApp API,Professional,221.9,6,1847,si,1,0,,,no,no,no,no,no,19,-13.0,0,entrenamiento
+WS-00667,2026-04-23,WhatsApp API,Professional,186.78,22,5734,si,0,0,,,no,no,no,no,no,0,-14.0,0,entrenamiento
+WS-00669,2026-04-24,Básico/Leads,Basic,135.67,21,1142,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00671,2026-06-30,WhatsApp API,Advanced,344.3,4,497,si,0,4,25.0,523.4,si,si,no,si,no,0,-3.0,1,evaluacion
+WS-00673,2026-05-07,Básico/Leads,Basic,123.24,20,1946,si,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00674,2026-04-09,WhatsApp API,Professional,194.03,14,4492,si,6,5,0.0,4.9,si,no,no,no,no,4,8.0,0,entrenamiento
+WS-00678,2026-06-02,Básico/Leads,Basic,123.0,30,8648,si,0,2,50.0,6.1,no,si,no,no,no,0,,0,evaluacion
+WS-00679,2026-04-02,Básico/Leads,Basic,97.0,30,13851,si,0,5,60.0,58.7,si,si,no,no,no,0,,0,entrenamiento
+WS-00683,2026-03-03,WhatsApp API,Professional,244.37,22,3177,no,6,3,33.3,7.8,si,si,no,no,no,0,6.0,0,entrenamiento
+WS-00690,2026-03-24,Básico/Leads,Basic,150.79,19,2168,si,0,1,0.0,6.9,no,no,no,si,no,0,,0,entrenamiento
+WS-00695,2026-05-21,WhatsApp API,Professional,187.3,11,3396,no,0,3,0.0,2.0,si,si,no,no,no,0,1.0,1,entrenamiento
+WS-00697,2026-04-03,Básico/Leads,Basic,150.09,17,6258,no,4,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00699,2026-03-03,WhatsApp API,Professional,187.17,27,2861,no,4,0,,4.6,no,no,no,si,no,0,2.0,0,entrenamiento
+WS-00702,2026-04-24,Básico/Leads,Basic,154.83,3,280,no,4,2,0.0,1.1,si,no,no,no,no,0,,0,entrenamiento
+WS-00711,2026-06-19,WhatsApp API,Professional,186.71,21,1204,si,0,0,,,no,no,no,si,no,0,0.0,0,evaluacion
+WS-00714,2026-05-22,WhatsApp API,Professional,133.0,7,1447,no,0,3,0.0,11.8,si,si,no,no,no,0,3.0,0,entrenamiento
+WS-00715,2026-05-08,Básico/Leads,Basic,155.04,20,2049,si,0,1,100.0,0.4,no,no,no,no,no,0,,0,entrenamiento
+WS-00722,2026-05-12,Básico/Leads,Basic,110.0,28,3204,si,0,3,66.7,300.6,si,no,no,no,no,0,,1,entrenamiento
+WS-00723,2026-04-09,Básico/Leads,Basic,123.0,30,8470,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00725,2026-07-06,Básico/Leads,Basic,187.08,17,243,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00729,2026-06-15,WhatsApp API,Professional,133.0,15,11749,no,3,0,,16.5,no,no,no,no,no,0,1.0,0,evaluacion
+WS-00738,2026-05-26,Básico/Leads,Basic,191.68,20,17584,si,0,1,100.0,6.6,no,si,no,no,no,0,,0,entrenamiento
+WS-00739,2026-03-06,Básico/Leads,Basic,133.24,31,6695,si,0,1,0.0,5.6,no,no,no,no,no,2,,1,entrenamiento
+WS-00748,2026-04-20,WhatsApp API,Professional,158.57,8,2453,no,4,0,,,no,no,no,no,no,0,4.0,0,entrenamiento
+WS-00749,2026-05-14,WhatsApp API,Professional,610.11,27,18603,si,0,2,50.0,3.1,no,no,no,no,no,0,-9.0,0,entrenamiento
+WS-00751,2026-04-30,Básico/Leads,Basic,134.71,1,95,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00761,2026-06-22,WhatsApp API,Professional,186.76,16,8370,si,0,0,,,no,no,no,no,no,3,-5.0,1,evaluacion
+WS-00764,2026-04-27,Básico/Leads,Basic,154.66,3,170,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00771,2026-04-11,WhatsApp API,Professional,133.0,18,168,si,1,0,,149.3,no,no,no,no,no,6,0.0,1,entrenamiento
+WS-00774,2026-05-25,WhatsApp API,Professional,187.71,17,753,si,0,2,0.0,2.5,si,no,no,no,no,0,-14.0,0,entrenamiento
+WS-00776,2026-05-18,WhatsApp API,Professional,243.98,15,1434,si,1,0,,,no,no,no,no,no,0,9.0,1,entrenamiento
+WS-00779,2026-03-27,WhatsApp API,Professional,162.75,0,0,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00780,2026-06-25,WhatsApp API,Professional,148.08,5,2941,no,1,5,20.0,5.4,si,si,no,no,no,0,1.0,1,evaluacion
+WS-00781,2026-05-07,Básico/Leads,Basic,136.94,13,12307,no,2,1,0.0,1.2,no,no,no,si,no,0,,0,entrenamiento
+WS-00785,2026-05-20,WhatsApp API,Professional,167.53,15,652,si,0,1,0.0,4.3,no,si,no,no,no,0,6.0,0,entrenamiento
+WS-00791,2026-04-25,WhatsApp API,Professional,179.0,19,144431,si,0,3,33.3,8.6,si,no,no,si,no,0,-13.0,0,entrenamiento
+WS-00796,2026-05-18,Básico/Leads,Basic,139.1,14,651,no,2,1,0.0,1.1,no,no,no,no,no,0,,0,entrenamiento
+WS-00798,2026-07-13,Básico/Leads,Basic,134.99,31,14326,si,0,1,0.0,1.1,no,si,no,no,no,0,,0,evaluacion
+WS-00801,2026-07-15,Básico/Leads,Basic,77.6,12,1246,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00802,2026-03-18,Básico/Leads,Basic,133.83,16,7556,si,4,1,0.0,2.1,no,si,no,no,no,0,,0,entrenamiento
+WS-00809,2026-05-18,Básico/Leads,Basic,136.29,14,230,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00810,2026-04-24,Básico/Leads,Basic,138.71,2,650,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00811,2026-05-23,Básico/Leads,Basic,122.73,4,34,no,1,1,0.0,420.6,no,no,no,si,no,0,15.0,0,entrenamiento
+WS-00820,2026-05-19,WhatsApp API,Professional,168.85,31,5165,si,0,0,,,no,no,no,no,no,2,,0,entrenamiento
+WS-00824,2026-05-13,Básico/Leads,Basic,137.15,31,3051,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-00831,2026-07-06,WhatsApp API,Professional,116.76,18,24156,no,0,1,0.0,,no,no,no,no,no,0,8.0,0,evaluacion
+WS-00833,2026-03-13,Básico/Leads,Basic,132.48,13,9617,no,5,1,0.0,0.6,no,no,no,si,no,0,,0,entrenamiento
+WS-00835,2026-04-07,WhatsApp API,Professional,154.98,16,731,no,6,1,0.0,4.8,no,no,no,no,no,0,7.0,0,entrenamiento
+WS-00843,2026-05-05,Básico/Leads,Basic,134.85,31,5029,si,0,2,0.0,6.2,no,si,no,no,no,0,,0,entrenamiento
+WS-00844,2026-06-02,Básico/Leads,Basic,170.7,23,8705,no,1,1,0.0,0.6,no,no,no,no,no,0,,0,evaluacion
+WS-00846,2026-05-27,Básico/Leads,Basic,227.0,5,1903,no,1,1,0.0,3.5,no,no,no,si,si,0,,0,entrenamiento
+WS-00849,2026-03-13,WhatsApp API,Professional,163.48,8,1504,no,3,1,0.0,3.3,no,no,no,si,no,0,11.0,0,entrenamiento
+WS-00851,2026-03-24,Básico/Leads,Basic,132.97,6,1098,no,2,2,100.0,1.4,no,si,no,no,no,0,,0,entrenamiento
+WS-00856,2026-04-18,Básico/Leads,Basic,136.5,26,5295,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-00858,2026-05-08,Básico/Leads,Basic,155.04,20,2412,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00861,2026-03-27,Básico/Leads,Basic,201.22,4,392,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00864,2026-03-17,Básico/Leads,Basic,133.43,30,1924,si,0,1,0.0,5.7,no,no,no,no,no,1,,1,entrenamiento
+WS-00866,2026-07-01,Básico/Leads,Basic,97.0,28,749,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00868,2026-05-05,Básico/Leads,Basic,152.92,25,25500,no,3,3,33.3,7.8,si,si,no,no,no,0,,0,entrenamiento
+WS-00874,2026-05-04,WhatsApp API,Professional,185.74,22,181,si,0,0,,,no,no,no,no,no,5,-19.0,1,entrenamiento
+WS-00875,2026-06-23,Básico/Leads,Basic,136.04,26,6285,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00882,2026-07-13,WhatsApp API,Professional,149.92,18,7684,no,0,0,,,no,no,no,no,no,0,0.0,0,evaluacion
+WS-00895,2026-03-02,Básico/Leads,Basic,262.77,23,217,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00896,2026-05-01,Básico/Leads,Basic,135.25,0,0,si,0,0,,,no,no,no,si,no,1,,1,entrenamiento
+WS-00899,2026-04-06,Básico/Leads,Basic,262.32,21,19689,si,0,3,0.0,1.0,si,si,no,no,no,0,,0,entrenamiento
+WS-00901,2026-04-28,Básico/Leads,Basic,135.74,20,449,si,0,1,100.0,661.4,no,si,no,no,no,0,,1,entrenamiento
+WS-00905,2026-06-16,Básico/Leads,Basic,137.2,28,366,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-00907,2026-06-03,Básico/Leads,Basic,97.0,30,4659,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-00910,2026-03-17,WhatsApp API,Professional,182.96,13,1690,no,4,5,60.0,4.2,si,si,no,no,no,0,2.0,0,entrenamiento
+WS-00915,2026-05-19,WhatsApp API,Professional,168.85,14,1787,si,5,1,100.0,1.3,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-00920,2026-03-21,Básico/Leads,Basic,168.86,20,525,si,0,1,0.0,1.0,no,no,no,no,no,0,,0,entrenamiento
+WS-00921,2026-03-20,WhatsApp API,Advanced,283.0,26,31108,si,0,1,0.0,1.2,no,no,no,no,no,0,-14.0,0,entrenamiento
+WS-00922,2026-04-28,WhatsApp API,Professional,243.36,3,19,no,3,2,50.0,3.8,si,no,no,no,no,3,3.0,1,entrenamiento
+WS-00933,2026-04-10,Básico/Leads,Basic,135.49,30,3051,si,1,3,33.3,2.9,no,si,no,no,no,0,,0,entrenamiento
+WS-00942,2026-07-16,Básico/Leads,Basic,135.39,16,6264,no,0,2,0.0,20.4,no,si,no,no,no,0,0.0,1,evaluacion
+WS-00946,2026-04-09,WhatsApp API,Advanced,247.0,18,277,si,1,4,50.0,25.7,si,no,no,no,no,0,0.0,1,entrenamiento
+WS-00948,2026-04-14,Básico/Leads,Basic,97.0,17,2445,si,0,1,0.0,4.0,no,no,no,no,no,0,,0,entrenamiento
+WS-00950,2026-04-06,Básico/Leads,Basic,135.94,28,6720,si,0,3,66.7,4.5,si,si,no,no,no,0,,0,entrenamiento
+WS-00953,2026-05-08,WhatsApp API,Professional,168.63,31,16470,si,0,0,,206.3,no,no,no,no,no,0,,0,entrenamiento
+WS-00957,2026-06-03,WhatsApp API,Professional,171.38,25,8790,no,2,0,,,no,no,no,si,no,0,3.0,0,evaluacion
+WS-00958,2026-06-18,Básico/Leads,Basic,136.51,25,34315,si,1,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-00961,2026-05-12,Básico/Leads,Basic,155.87,31,2035,si,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-00962,2026-03-26,Básico/Leads,Basic,119.6,0,0,si,0,0,,,no,no,no,no,no,0,25.0,0,entrenamiento
+WS-00967,2026-05-04,Básico/Leads,Basic,153.62,22,1423,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-00969,2026-06-12,Básico/Leads,Basic,97.0,9,115,no,0,1,100.0,5.1,no,si,no,si,no,0,,0,evaluacion
+WS-00975,2026-04-14,WhatsApp API,Professional,187.31,24,9124,si,2,0,,,no,no,no,no,no,3,-5.0,0,entrenamiento
+WS-00981,2026-05-08,WhatsApp API,Professional,168.63,22,5383,no,2,0,,,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-00984,2026-03-19,WhatsApp API,Professional,181.42,18,5469,si,2,1,0.0,2.3,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-00986,2026-06-05,Básico/Leads,Basic,82.45,21,6355,no,0,1,0.0,12.5,no,si,no,no,no,0,,0,evaluacion
+WS-00989,2026-03-02,Básico/Leads,Basic,136.3,19,1868,no,3,1,100.0,414.0,no,si,no,si,no,1,,1,entrenamiento
+WS-00990,2026-04-30,WhatsApp API,Professional,184.71,14,3506,si,0,0,,,no,no,no,no,no,0,-13.0,0,entrenamiento
+WS-00994,2026-04-27,Básico/Leads,Basic,97.0,18,12576,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01002,2026-06-02,WhatsApp API,Professional,175.44,21,3239,no,2,0,,,no,no,no,no,no,0,15.0,0,evaluacion
+WS-01003,2026-05-29,Básico/Leads,Basic,136.45,0,0,no,3,1,0.0,0.3,no,no,no,no,no,0,,0,entrenamiento
+WS-01006,2026-03-03,WhatsApp API,Professional,280.59,25,11491,no,2,8,37.5,4.0,si,si,no,no,no,38,6.0,0,entrenamiento
+WS-01007,2026-03-02,WhatsApp API,Professional,186.89,29,27979,no,7,1,0.0,4.5,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-01012,2026-03-18,Básico/Leads,Basic,97.0,18,4999,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01030,2026-04-14,WhatsApp API,Professional,187.31,28,3693,si,1,0,,,no,no,no,si,no,0,-15.0,1,entrenamiento
+WS-01032,2026-07-02,WhatsApp API,Professional,184.54,25,1667,si,0,0,,,no,no,no,no,no,0,0.0,0,evaluacion
+WS-01035,2026-03-17,Básico/Leads,Basic,87.3,24,4886,si,1,0,,,no,no,no,si,no,0,0.0,1,entrenamiento
+WS-01038,2026-06-24,WhatsApp API,Professional,117.52,1,346,si,0,0,,,no,no,no,si,no,0,6.0,0,evaluacion
+WS-01047,2026-03-23,Básico/Leads,Basic,131.73,29,2186,si,0,0,,,no,no,no,si,no,0,-14.0,1,entrenamiento
+WS-01053,2026-03-17,Básico/Leads,Basic,133.43,15,7527,no,2,0,,3.1,no,no,no,no,no,0,,1,entrenamiento
+WS-01056,2026-05-05,WhatsApp API,Professional,133.0,26,41418,no,0,1,0.0,1.3,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-01060,2026-06-23,WhatsApp API,Professional,186.53,23,1856,si,1,0,,,no,no,no,si,no,0,-11.0,0,evaluacion
+WS-01066,2026-04-16,Básico/Leads,Basic,82.45,17,9633,si,0,1,100.0,4.6,no,si,no,no,no,0,,0,entrenamiento
+WS-01072,2026-03-23,Básico/Leads,Basic,201.0,9,5686,no,0,8,25.0,6.9,si,si,no,si,no,0,,0,entrenamiento
+WS-01083,2026-05-18,Básico/Leads,Basic,97.0,0,0,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01090,2026-03-26,WhatsApp API,Professional,182.21,6,325,no,0,2,0.0,1.3,no,si,no,no,no,0,0.0,0,entrenamiento
+WS-01092,2026-05-12,Básico/Leads,Basic,137.45,31,14680,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01103,2026-04-07,Básico/Leads,Basic,97.0,30,20419,si,0,0,,,no,no,no,si,no,1,,0,entrenamiento
+WS-01106,2026-07-14,WhatsApp API,Professional,133.0,26,13598,si,0,0,,,no,no,no,no,no,0,-8.0,0,evaluacion
+WS-01109,2026-03-25,Básico/Leads,Basic,133.2,2,285,si,1,2,100.0,6.5,si,si,no,no,no,0,,1,entrenamiento
+WS-01120,2026-06-16,WhatsApp API,Professional,500.32,3,138,si,2,15,20.0,4.4,si,si,no,no,no,4,8.0,0,evaluacion
+WS-01123,2026-03-05,Básico/Leads,Basic,120.97,31,5486,si,3,2,0.0,3.0,si,no,no,no,no,0,,0,entrenamiento
+WS-01125,2026-06-09,WhatsApp API,Professional,157.7,0,0,no,1,1,0.0,1.2,no,no,no,no,no,0,,0,evaluacion
+WS-01126,2026-03-09,WhatsApp API,Professional,153.06,15,7616,no,4,0,,,no,no,no,no,no,0,8.0,0,entrenamiento
+WS-01127,2026-03-13,WhatsApp API,Professional,119.7,11,314,si,3,2,0.0,2.6,no,si,no,no,no,29,5.0,0,entrenamiento
+WS-01129,2026-04-13,WhatsApp API,Professional,167.29,13,134,no,8,2,0.0,2.8,si,no,no,no,no,0,3.0,0,entrenamiento
+WS-01137,2026-03-24,Básico/Leads,Basic,132.97,6,1248,no,5,1,0.0,801.8,no,si,no,no,no,0,,0,entrenamiento
+WS-01151,2026-03-25,Básico/Leads,Basic,135.12,18,4744,si,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01152,2026-04-08,Básico/Leads,Basic,97.0,30,22649,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01153,2026-03-04,Básico/Leads,Basic,150.23,31,34824,si,0,0,,,no,no,no,no,no,2,,0,entrenamiento
+WS-01157,2026-07-14,WhatsApp API,Professional,184.93,17,15001,no,1,1,100.0,,no,si,no,no,no,0,1.0,1,evaluacion
+WS-01158,2026-03-30,Básico/Leads,Basic,97.0,2,245,no,0,1,0.0,2.5,no,si,no,no,no,0,,0,entrenamiento
+WS-01160,2026-04-24,WhatsApp API,Professional,484.57,3,2841,no,1,1,0.0,12.9,no,si,no,no,no,1,4.0,0,entrenamiento
+WS-01161,2026-03-26,Básico/Leads,Basic,97.0,20,825,si,0,3,66.7,4.2,si,si,no,no,no,0,,0,entrenamiento
+WS-01174,2026-06-02,WhatsApp API,Professional,134.38,0,0,no,2,1,0.0,2.3,no,no,no,no,no,1,,0,evaluacion
+WS-01175,2026-06-01,WhatsApp API,Professional,351.12,2,6,no,0,1,0.0,7.7,no,no,no,no,no,0,9.0,0,evaluacion
+WS-01186,2026-03-23,Básico/Leads,Basic,97.0,30,13942,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01188,2026-03-10,Básico/Leads,Basic,133.58,31,37057,si,1,4,25.0,7.8,si,si,no,no,no,0,,0,entrenamiento
+WS-01189,2026-07-15,Básico/Leads,Basic,135.58,12,639,no,0,6,50.0,22.9,si,si,no,no,no,0,,1,evaluacion
+WS-01190,2026-06-15,Básico/Leads,Basic,87.3,16,5783,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01197,2026-03-26,WhatsApp API,Professional,182.21,6,2079,no,2,0,,,no,no,no,no,no,0,0.0,1,entrenamiento
+WS-01199,2026-06-25,Básico/Leads,Basic,134.57,7,524,si,0,1,0.0,3.0,no,si,no,no,no,0,,0,evaluacion
+WS-01201,2026-04-28,Básico/Leads,Basic,135.94,16,2358,si,0,1,0.0,3.5,no,si,no,no,no,0,,0,entrenamiento
+WS-01209,2026-04-13,WhatsApp API,Professional,375.9,4,41,si,5,6,0.0,3.0,si,si,no,no,no,0,4.0,0,entrenamiento
+WS-01211,2026-03-04,Básico/Leads,Basic,168.45,18,8000,no,2,0,,1.2,no,no,no,no,no,0,,0,entrenamiento
+WS-01212,2026-05-08,Básico/Leads,Basic,110.0,21,1021,no,2,1,100.0,3.0,no,no,no,si,no,0,,0,entrenamiento
+WS-01213,2026-06-16,WhatsApp API,Professional,188.12,12,1127,no,0,1,100.0,1.8,no,no,no,no,no,0,2.0,0,evaluacion
+WS-01221,2026-04-05,WhatsApp API,Professional,119.7,30,7421,si,0,1,0.0,3.0,no,no,no,no,no,0,-9.0,0,entrenamiento
+WS-01225,2026-07-01,Básico/Leads,Basic,110.0,31,20981,si,0,3,33.3,82.3,si,no,no,no,no,0,,0,evaluacion
+WS-01228,2026-04-02,Básico/Leads,Basic,97.0,29,4995,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01229,2026-05-06,WhatsApp API,Professional,156.0,31,71100,si,0,0,,,no,no,no,no,no,0,-13.0,0,entrenamiento
+WS-01234,2026-04-01,Básico/Leads,Basic,97.0,30,9098,no,6,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01236,2026-04-24,Básico/Leads,Basic,285.83,4,1255,no,2,2,0.0,2.0,si,si,no,no,no,0,,0,entrenamiento
+WS-01242,2026-05-31,WhatsApp API,Professional,133.0,14,9875,si,0,1,0.0,1.4,no,si,no,no,no,0,-13.0,0,entrenamiento
+WS-01243,2026-05-29,Básico/Leads,Basic,136.45,0,0,si,0,2,100.0,55.7,si,si,no,no,no,0,,1,entrenamiento
+WS-01244,2026-06-24,Básico/Leads,Basic,134.57,0,0,no,0,2,50.0,6.1,si,no,no,no,no,0,,0,evaluacion
+WS-01247,2026-05-21,WhatsApp API,Professional,156.0,11,12268,no,2,0,,,no,no,no,si,no,0,0.0,0,entrenamiento
+WS-01248,2026-05-27,WhatsApp API,Professional,168.49,4,1020,no,2,2,50.0,9.6,si,no,no,no,no,1,1.0,1,entrenamiento
+WS-01249,2026-04-13,Básico/Leads,Basic,135.57,30,8333,si,0,1,0.0,93.2,no,no,no,no,no,0,,0,entrenamiento
+WS-01253,2026-05-08,Básico/Leads,Basic,97.0,24,6005,no,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01254,2026-06-01,WhatsApp API,Professional,149.36,30,12946,si,1,3,0.0,8.3,si,si,no,si,no,0,4.0,0,evaluacion
+WS-01256,2026-03-05,Básico/Leads,Basic,134.41,31,13292,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01257,2026-05-06,WhatsApp API,Professional,156.01,31,81429,si,0,2,0.0,391.1,no,si,no,no,no,0,-5.0,0,entrenamiento
+WS-01259,2026-03-12,WhatsApp API,Professional,164.64,13,576,no,5,1,100.0,2.6,no,no,no,si,no,0,6.0,0,entrenamiento
+WS-01260,2026-06-10,Básico/Leads,Basic,121.81,14,3409,no,1,1,0.0,4.1,no,si,no,si,no,0,,0,evaluacion
+WS-01268,2026-07-01,WhatsApp API,Professional,185.27,0,0,no,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-01270,2026-03-06,WhatsApp API,Professional,119.7,23,14052,no,4,0,,,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-01271,2026-03-18,Básico/Leads,Basic,133.83,4,69,no,3,2,0.0,5.4,si,si,no,no,no,0,,0,entrenamiento
+WS-01273,2026-04-10,WhatsApp API,Professional,167.82,9,3512,no,0,0,,,no,no,no,no,no,14,5.0,0,entrenamiento
+WS-01276,2026-07-08,WhatsApp API,Professional,184.91,10,147,no,0,10,20.0,2.5,si,si,no,no,no,0,3.0,1,evaluacion
+WS-01279,2026-03-31,WhatsApp API,Professional,216.44,0,0,no,4,1,100.0,2.8,no,no,no,no,no,0,10.0,0,entrenamiento
+WS-01280,2026-06-08,WhatsApp API,Professional,157.66,18,8329,si,3,2,0.0,7.9,no,si,no,no,no,0,5.0,1,evaluacion
+WS-01289,2026-04-14,WhatsApp API,Professional,168.58,10,1065,no,2,2,0.0,4.8,si,no,no,si,no,0,7.0,0,entrenamiento
+WS-01290,2026-06-04,WhatsApp API,Professional,168.54,7,113,no,1,0,,,no,no,no,no,no,0,26.0,0,evaluacion
+WS-01291,2026-03-10,WhatsApp API,Professional,133.0,11,699,no,4,0,,,no,no,no,no,no,0,15.0,0,entrenamiento
+WS-01296,2026-06-09,WhatsApp API,Professional,185.53,16,1452,si,1,3,33.3,3.6,no,no,no,si,no,0,6.0,1,evaluacion
+WS-01301,2026-04-20,Básico/Leads,Basic,110.0,25,13327,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01304,2026-06-26,WhatsApp API,Professional,185.12,6,840,si,1,1,0.0,52.8,no,no,no,no,no,0,-14.0,0,evaluacion
+WS-01307,2026-04-06,Básico/Leads,Basic,149.82,20,1225,no,1,6,16.7,2.4,si,si,no,no,no,0,,0,entrenamiento
+WS-01309,2026-07-01,Básico/Leads,Basic,97.0,27,4527,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01316,2026-06-10,Básico/Leads,Basic,135.34,4,85,no,0,1,0.0,842.2,no,no,no,si,no,0,,0,evaluacion
+WS-01318,2026-06-02,WhatsApp API,Professional,186.7,30,8456,si,0,2,0.0,715.0,no,si,no,no,no,0,-11.0,0,evaluacion
+WS-01322,2026-05-25,WhatsApp API,Professional,187.71,5,3350,no,2,0,,,no,no,no,no,no,0,2.0,0,entrenamiento
+WS-01331,2026-04-22,Básico/Leads,Basic,191.12,23,5375,si,0,5,60.0,3.1,si,si,no,si,no,0,,0,entrenamiento
+WS-01340,2026-06-20,WhatsApp API,Professional,133.0,26,45681,si,0,2,100.0,2.4,si,si,no,no,no,0,-14.0,0,evaluacion
+WS-01341,2026-03-24,Básico/Leads,Basic,131.73,16,328,si,2,1,0.0,9.6,no,no,no,no,no,0,13.0,0,entrenamiento
+WS-01349,2026-04-14,WhatsApp API,Professional,220.09,16,49113,no,0,1,0.0,4.6,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-01351,2026-04-28,Básico/Leads,Basic,135.94,21,2763,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01352,2026-07-11,Básico/Leads,Basic,169.45,19,1882,no,0,3,66.7,338.8,si,si,no,no,no,0,,1,evaluacion
+WS-01356,2026-05-06,Básico/Leads,Basic,135.0,6,105,no,1,1,0.0,41.4,no,no,no,no,no,0,,1,entrenamiento
+WS-01360,2026-04-10,Básico/Leads,Basic,136.0,18,7137,si,3,1,100.0,25.6,no,no,no,no,no,0,,0,entrenamiento
+WS-01361,2026-03-12,Básico/Leads,Basic,133.42,31,12090,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01363,2026-04-01,Básico/Leads,Basic,134.81,26,9069,si,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01364,2026-07-13,Básico/Leads,Basic,153.08,31,12435,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01371,2026-06-02,Básico/Leads,Basic,136.12,26,7019,si,3,8,25.0,4.4,si,si,si,no,no,0,,1,evaluacion
+WS-01372,2026-06-03,WhatsApp API,Professional,151.68,28,9582,si,2,3,66.7,3.4,si,si,no,no,no,0,1.0,0,evaluacion
+WS-01374,2026-07-01,WhatsApp API,Professional,185.39,18,737,no,0,3,100.0,14.1,si,no,no,no,no,0,9.0,1,evaluacion
+WS-01376,2026-05-19,WhatsApp API,Professional,284.74,0,0,si,0,0,,,no,no,no,no,no,2,,1,entrenamiento
+WS-01377,2026-03-24,Básico/Leads,Basic,132.97,4,249,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01378,2026-06-16,WhatsApp API,Professional,188.28,4,55,no,4,6,33.3,4.3,si,si,no,si,no,0,1.0,1,evaluacion
+WS-01384,2026-06-23,WhatsApp API,Professional,409.08,30,23297,si,0,1,0.0,2.5,no,no,no,si,si,0,-28.0,1,evaluacion
+WS-01385,2026-03-30,Básico/Leads,Basic,117.24,1,270,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01386,2026-04-13,WhatsApp API,Professional,185.88,14,1132,no,3,0,,,no,no,no,no,no,0,2.0,1,entrenamiento
+WS-01388,2026-03-27,Básico/Leads,Basic,167.23,1,157,no,2,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01389,2026-04-10,Básico/Leads,Basic,122.4,15,1384,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01392,2026-05-18,WhatsApp API,Professional,119.7,12,3343,no,3,6,50.0,19.2,si,si,no,no,no,0,11.0,0,entrenamiento
+WS-01393,2026-06-15,WhatsApp API,Professional,188.7,15,5336,no,2,0,,,no,no,no,no,no,0,1.0,0,evaluacion
+WS-01399,2026-07-04,Básico/Leads,Basic,171.52,26,16343,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01400,2026-05-08,Básico/Leads,Basic,136.65,21,1147,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01404,2026-04-22,Básico/Leads,Basic,136.31,24,7271,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01412,2026-05-19,Básico/Leads,Basic,116.31,13,9923,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01413,2026-04-09,Básico/Leads,Basic,135.49,30,7380,si,1,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01425,2026-03-04,Básico/Leads,Basic,133.49,28,20973,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01426,2026-05-01,Básico/Leads,Basic,135.25,31,1401,si,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-01444,2026-05-07,WhatsApp API,Professional,504.82,24,6241,no,2,3,0.0,4.3,no,si,no,no,no,0,1.0,0,entrenamiento
+WS-01445,2026-06-11,Básico/Leads,Basic,123.0,17,4123,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01447,2026-06-18,Básico/Leads,Basic,136.51,12,7958,no,0,7,42.9,3.8,si,si,no,no,no,0,,0,evaluacion
+WS-01454,2026-03-19,WhatsApp API,Professional,133.0,4,36,si,0,3,0.0,1.4,si,no,no,no,no,0,-13.0,0,entrenamiento
+WS-01457,2026-05-08,Básico/Leads,Basic,136.65,0,0,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01464,2026-05-07,Básico/Leads,Basic,190.58,17,119,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01473,2026-03-23,WhatsApp API,Professional,235.82,1,2,no,2,3,33.3,4.0,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-01477,2026-03-19,WhatsApp API,Professional,163.28,18,2272,si,2,1,0.0,4.9,no,no,no,no,no,35,4.0,0,entrenamiento
+WS-01480,2026-03-06,Básico/Leads,Basic,137.0,26,5559,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01489,2026-06-16,Básico/Leads,Basic,137.21,6,341,no,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-01490,2026-03-18,Básico/Leads,Basic,133.83,14,775,no,2,1,0.0,3.8,no,si,no,no,no,0,,0,entrenamiento
+WS-01496,2026-05-19,Básico/Leads,Basic,97.0,27,17700,si,0,1,0.0,8.2,no,si,no,no,no,0,,1,entrenamiento
+WS-01501,2026-06-12,Básico/Leads,Basic,97.0,30,3205,si,0,1,100.0,3.7,no,si,no,no,no,0,,0,evaluacion
+WS-01503,2026-03-20,Básico/Leads,Basic,133.17,9,1870,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01504,2026-06-08,Básico/Leads,Basic,121.75,18,1031,no,1,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01510,2026-03-06,WhatsApp API,Professional,240.61,8,92,no,0,0,,,no,no,no,no,no,0,8.0,1,entrenamiento
+WS-01517,2026-06-01,WhatsApp API,Professional,168.03,26,4851,no,3,3,0.0,3.3,si,si,no,no,no,0,1.0,0,evaluacion
+WS-01527,2026-03-19,Básico/Leads,Basic,218.55,8,1861,no,5,1,100.0,7.8,no,si,no,si,no,0,,0,entrenamiento
+WS-01530,2026-05-28,WhatsApp API,Professional,186.51,24,1865,si,1,1,0.0,9.6,no,no,no,no,no,0,-3.0,0,entrenamiento
+WS-01537,2026-04-02,WhatsApp API,Professional,163.64,23,15278,si,6,3,0.0,5.2,si,si,no,no,no,18,6.0,0,entrenamiento
+WS-01538,2026-03-24,Básico/Leads,Basic,132.97,22,4081,si,0,1,0.0,3.0,no,no,no,no,no,0,,0,entrenamiento
+WS-01541,2026-04-16,Básico/Leads,Basic,97.0,15,1215,no,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01544,2026-03-19,Básico/Leads,Basic,124.95,2,66,no,1,5,20.0,2.6,si,si,no,no,no,0,,0,entrenamiento
+WS-01549,2026-04-30,Básico/Leads,Basic,122.32,0,0,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01570,2026-05-27,Básico/Leads,Basic,136.53,0,0,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01581,2026-06-03,Básico/Leads,Basic,97.0,21,2286,si,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-01582,2026-04-28,Básico/Leads,Basic,97.0,27,10198,si,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-01588,2026-07-01,WhatsApp API,Professional,185.27,13,287,si,0,0,,,no,no,no,si,no,0,-26.0,1,evaluacion
+WS-01592,2026-06-03,WhatsApp API,Professional,159.17,17,11343,si,2,1,0.0,5.7,no,si,no,no,no,0,8.0,0,evaluacion
+WS-01594,2026-03-04,Básico/Leads,Basic,133.49,31,1009,si,5,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01595,2026-06-23,Básico/Leads,Basic,136.04,15,3847,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01604,2026-03-11,Básico/Leads,Basic,276.76,21,6288,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01606,2026-04-25,Básico/Leads,Basic,135.96,18,2964,si,0,2,50.0,2.5,si,no,no,no,no,0,,0,entrenamiento
+WS-01610,2026-05-12,Básico/Leads,Basic,137.45,29,5935,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01615,2026-05-20,WhatsApp API,Professional,133.0,7,2521,no,4,0,,,no,no,no,no,no,0,5.0,1,entrenamiento
+WS-01620,2026-04-28,WhatsApp API,Advanced,536.76,0,0,no,0,1,0.0,5.0,no,si,no,no,no,0,,0,entrenamiento
+WS-01621,2026-03-23,WhatsApp API,Professional,218.79,8,6049,no,3,2,0.0,4.2,no,no,no,si,no,0,1.0,0,entrenamiento
+WS-01630,2026-04-28,Básico/Leads,Basic,122.35,0,0,no,5,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01635,2026-04-21,Básico/Leads,Basic,136.61,18,13406,si,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-01636,2026-05-04,WhatsApp API,Professional,133.0,0,0,no,1,2,0.0,637.9,si,si,no,no,no,0,,0,entrenamiento
+WS-01638,2026-06-26,WhatsApp API,Professional,133.0,15,99,si,0,0,,,no,no,no,no,no,0,0.0,0,evaluacion
+WS-01640,2026-03-12,WhatsApp API,Professional,350.63,31,17174,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01645,2026-03-04,WhatsApp API,Professional,179.0,20,1676,no,3,1,100.0,90.1,no,no,no,no,no,0,0.0,0,entrenamiento
+WS-01654,2026-06-19,WhatsApp API,Professional,186.71,13,4204,si,0,2,0.0,3.4,no,si,no,no,no,0,-1.0,0,evaluacion
+WS-01657,2026-07-01,Básico/Leads,Basic,135.12,31,20882,si,0,7,57.1,1.7,si,si,no,no,no,0,,0,evaluacion
+WS-01663,2026-07-16,WhatsApp API,Professional,133.0,0,0,no,0,0,,,no,no,no,no,no,0,28.0,1,evaluacion
+WS-01667,2026-07-08,Básico/Leads,Basic,135.92,27,2522,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-01669,2026-05-13,WhatsApp API,Professional,220.97,13,18823,si,2,1,0.0,614.6,no,si,no,no,no,0,0.0,0,entrenamiento
+WS-01673,2026-07-10,WhatsApp API,Professional,354.06,8,812,no,0,0,,,no,no,no,no,no,0,0.0,1,evaluacion
+WS-01674,2026-05-21,WhatsApp API,Professional,106.4,0,0,no,1,1,100.0,19.2,no,si,no,no,no,0,1.0,0,entrenamiento
+WS-01677,2026-04-24,Básico/Leads,Basic,115.32,7,4012,no,4,4,50.0,2.6,si,no,no,si,no,0,20.0,0,entrenamiento
+WS-01682,2026-07-06,Básico/Leads,Basic,135.16,31,23552,si,0,7,42.9,20.2,si,si,no,no,no,0,,0,evaluacion
+WS-01686,2026-06-05,Básico/Leads,Basic,136.74,22,7157,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01695,2026-06-24,Básico/Leads,Basic,152.61,21,14277,si,0,7,28.6,87.8,si,si,no,si,no,0,,0,evaluacion
+WS-01697,2026-05-06,Básico/Leads,Basic,154.83,12,758,si,3,1,0.0,1.2,no,no,no,no,no,0,,0,entrenamiento
+WS-01700,2026-05-17,WhatsApp API,Professional,186.88,14,9023,no,0,2,0.0,4.8,si,no,no,no,no,0,1.0,0,entrenamiento
+WS-01701,2026-05-29,WhatsApp API,Professional,133.0,0,0,no,0,0,,,no,no,no,no,no,0,3.0,1,entrenamiento
+WS-01710,2026-05-19,WhatsApp API,Professional,283.82,13,2923,si,0,0,,,no,no,no,no,no,0,-1.0,0,entrenamiento
+WS-01717,2026-05-15,WhatsApp API,Professional,133.0,31,69076,si,0,0,,,no,no,no,no,no,0,-14.0,0,entrenamiento
+WS-01724,2026-06-19,Básico/Leads,Basic,136.17,26,26021,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01725,2026-04-30,Básico/Leads,Basic,97.0,15,379,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01733,2026-03-29,Básico/Leads,Basic,130.39,20,4054,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01734,2026-07-08,WhatsApp API,Professional,116.49,0,0,no,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-01736,2026-03-31,WhatsApp API,Professional,202.0,1,2,no,4,6,33.3,2.9,si,si,no,si,no,0,1.0,0,entrenamiento
+WS-01737,2026-04-08,Básico/Leads,Basic,97.0,23,6813,no,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01739,2026-07-03,WhatsApp API,Professional,221.9,0,0,no,0,0,,,no,no,no,si,no,0,,1,evaluacion
+WS-01740,2026-05-22,Básico/Leads,Basic,77.6,24,5941,si,0,2,50.0,28.9,si,no,no,no,no,0,,0,entrenamiento
+WS-01741,2026-05-21,WhatsApp API,Professional,133.0,7,1736,no,2,2,0.0,1.4,si,si,no,no,no,0,4.0,0,entrenamiento
+WS-01746,2026-06-11,WhatsApp API,Professional,133.89,19,1170,no,2,0,,,no,no,no,no,no,0,1.0,0,evaluacion
+WS-01748,2026-03-12,WhatsApp API,Professional,214.95,14,1599,no,4,0,,10.7,no,no,no,si,no,0,4.0,0,entrenamiento
+WS-01749,2026-06-01,WhatsApp API,Professional,186.7,30,103101,si,0,1,0.0,,no,no,no,si,no,0,-15.0,0,evaluacion
+WS-01751,2026-04-29,WhatsApp API,Professional,167.71,18,7346,si,0,1,0.0,7.1,no,si,no,no,no,0,19.0,0,entrenamiento
+WS-01755,2026-04-08,Básico/Leads,Basic,134.88,23,11785,no,2,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01757,2026-06-26,WhatsApp API,Professional,167.53,0,0,no,0,0,,,no,no,no,no,no,0,5.0,0,evaluacion
+WS-01763,2026-07-13,Básico/Leads,Basic,134.99,24,41621,si,0,2,0.0,26.9,no,no,no,no,no,0,,0,evaluacion
+WS-01764,2026-04-06,Básico/Leads,Basic,118.9,24,1542,no,0,1,100.0,10.5,no,si,no,no,no,0,,0,entrenamiento
+WS-01770,2026-03-24,Básico/Leads,Basic,132.97,7,526,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01778,2026-07-07,WhatsApp API,Professional,185.09,21,1584,si,0,2,50.0,2.5,no,si,no,si,no,0,1.0,0,evaluacion
+WS-01787,2026-03-26,Básico/Leads,Basic,110.0,4,299,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01791,2026-03-24,Básico/Leads,Basic,132.97,23,5958,si,0,1,0.0,3.3,no,si,no,no,no,0,,0,entrenamiento
+WS-01794,2026-06-24,Básico/Leads,Basic,136.04,20,2154,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01799,2026-07-12,Básico/Leads,Basic,121.74,31,37063,si,0,0,,708.6,no,no,no,no,no,0,,0,evaluacion
+WS-01808,2026-04-01,WhatsApp API,Professional,347.61,30,13127,si,3,0,,,no,no,no,si,no,0,-6.0,1,entrenamiento
+WS-01812,2026-05-26,Básico/Leads,Basic,136.71,4,187,no,2,1,0.0,0.6,no,no,no,no,no,0,,1,entrenamiento
+WS-01816,2026-07-01,Básico/Leads,Basic,110.0,24,432,si,0,2,100.0,1.2,no,si,no,no,no,0,,0,evaluacion
+WS-01817,2026-05-06,WhatsApp API,Professional,186.65,28,4430,si,1,4,25.0,7.0,si,si,no,no,no,0,1.0,0,entrenamiento
+WS-01819,2026-05-25,Básico/Leads,Basic,97.0,4,1207,no,1,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-01820,2026-07-15,WhatsApp API,Professional,185.9,31,15647,si,0,2,50.0,115.4,si,no,no,no,no,0,0.0,0,evaluacion
+WS-01821,2026-03-09,Básico/Leads,Basic,105.06,16,5600,no,2,0,,,no,no,no,no,no,1,,0,entrenamiento
+WS-01833,2026-04-30,Básico/Leads,Basic,99.0,0,0,no,0,1,0.0,19.4,no,no,no,no,no,0,,0,entrenamiento
+WS-01839,2026-07-14,Básico/Leads,Basic,134.99,19,2167,si,0,1,0.0,,no,si,no,no,no,0,,0,evaluacion
+WS-01852,2026-04-08,WhatsApp API,Professional,273.43,22,70899,si,3,9,33.3,3.4,si,no,no,si,no,10,1.0,0,entrenamiento
+WS-01854,2026-03-09,Básico/Leads,Basic,131.33,22,25293,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01859,2026-04-27,Básico/Leads,Basic,135.74,0,0,no,4,4,50.0,5.1,si,si,no,no,no,0,,0,entrenamiento
+WS-01862,2026-03-17,WhatsApp API,Professional,182.96,28,3365,si,0,2,0.0,8.5,si,no,no,no,no,0,-13.0,1,entrenamiento
+WS-01865,2026-04-10,Básico/Leads,Basic,136.0,30,3683,si,1,2,50.0,2.4,si,si,no,si,no,0,,0,entrenamiento
+WS-01872,2026-05-28,Básico/Leads,Basic,136.03,13,2222,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01875,2026-07-08,WhatsApp API,Professional,184.91,18,7035,no,0,0,,,no,no,no,no,no,0,0.0,1,evaluacion
+WS-01881,2026-05-11,WhatsApp API,Professional,133.0,21,1532,si,0,0,,,no,no,no,no,no,0,1.0,1,entrenamiento
+WS-01889,2026-04-03,Básico/Leads,Basic,97.0,30,17242,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01892,2026-03-31,Básico/Leads,Basic,130.32,0,0,si,3,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-01897,2026-03-23,Básico/Leads,Basic,131.73,30,6656,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01903,2026-06-18,WhatsApp API,Professional,166.18,13,14643,no,1,0,,,no,no,no,no,no,7,0.0,0,evaluacion
+WS-01905,2026-04-23,Básico/Leads,Basic,87.3,19,614,si,2,1,0.0,2.0,no,si,no,no,no,0,,0,entrenamiento
+WS-01912,2026-04-16,WhatsApp API,Professional,245.23,14,13238,no,0,0,,,no,no,no,no,no,0,0.0,1,entrenamiento
+WS-01921,2026-06-23,Básico/Leads,Basic,136.21,7,328,si,0,6,83.3,5.0,si,si,no,no,no,0,17.0,0,evaluacion
+WS-01922,2026-03-24,Básico/Leads,Basic,186.43,8,8894,no,4,8,25.0,2.6,si,si,no,no,no,0,,1,entrenamiento
+WS-01924,2026-05-30,WhatsApp API,Professional,134.41,3,4,si,3,2,50.0,3.2,si,si,no,si,no,0,6.0,0,entrenamiento
+WS-01931,2026-03-25,Básico/Leads,Basic,120.84,5,495,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01932,2026-06-05,WhatsApp API,Advanced,247.0,8,36721,si,0,2,100.0,2.6,si,si,no,si,no,0,-6.0,1,evaluacion
+WS-01941,2026-04-06,Básico/Leads,Basic,132.11,0,0,no,1,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-01955,2026-05-20,Básico/Leads,Basic,135.76,7,61,no,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-01956,2026-05-12,Básico/Leads,Basic,174.29,19,893,no,0,2,100.0,15.1,si,si,no,no,no,0,,1,entrenamiento
+WS-01958,2026-05-29,WhatsApp API,Professional,187.09,0,0,no,0,1,100.0,15.1,no,si,no,no,no,0,3.0,1,entrenamiento
+WS-01972,2026-06-16,Básico/Leads,Basic,97.0,14,3744,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-01978,2026-06-17,WhatsApp API,Professional,221.9,10,610,si,0,0,,,no,no,no,no,no,0,-15.0,0,evaluacion
+WS-01983,2026-07-06,WhatsApp API,Professional,133.0,13,493,si,0,8,62.5,4.3,si,si,si,no,no,0,0.0,1,evaluacion
+WS-01984,2026-05-18,Básico/Leads,Basic,172.87,12,2111,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-01986,2026-03-30,Básico/Leads,Basic,130.27,1,487,no,3,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02002,2026-05-29,WhatsApp API,Professional,134.7,0,0,no,0,0,,,no,no,no,no,no,0,20.0,0,entrenamiento
+WS-02003,2026-05-12,Básico/Leads,Basic,137.45,16,26553,no,2,1,0.0,1.9,no,no,no,no,no,0,,1,entrenamiento
+WS-02024,2026-05-22,Básico/Leads,Basic,136.6,13,6409,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02029,2026-03-17,Básico/Leads,Basic,133.43,15,2354,no,2,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02033,2026-04-30,Básico/Leads,Basic,134.71,15,21402,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02036,2026-07-14,Básico/Leads,Basic,121.39,17,7228,no,1,2,0.0,10.9,no,si,no,no,no,0,,0,evaluacion
+WS-02037,2026-04-08,Básico/Leads,Basic,134.88,17,10022,no,3,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-02040,2026-04-22,Básico/Leads,Basic,154.58,20,6980,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02042,2026-05-11,Básico/Leads,Basic,137.22,0,0,no,3,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02045,2026-04-30,Básico/Leads,Basic,97.0,1,165,no,0,3,0.0,2.2,si,no,no,si,no,0,,0,entrenamiento
+WS-02057,2026-07-09,WhatsApp API,Professional,184.33,22,7275,no,2,3,33.3,8.0,si,si,no,no,no,0,1.0,1,evaluacion
+WS-02071,2026-04-28,Básico/Leads,Basic,97.0,3,208,si,1,1,0.0,0.5,no,si,no,si,no,0,,0,entrenamiento
+WS-02073,2026-05-14,Básico/Leads,Basic,87.3,11,3761,no,3,1,0.0,1.7,no,no,no,no,no,0,,1,entrenamiento
+WS-02074,2026-04-21,WhatsApp API,Professional,359.02,6,419,no,0,0,,,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-02083,2026-03-18,Básico/Leads,Basic,120.45,7,2469,no,3,1,0.0,2.8,no,no,no,si,no,0,,0,entrenamiento
+WS-02085,2026-05-12,WhatsApp API,Professional,246.05,18,3800,no,5,2,50.0,1.7,si,si,no,si,no,0,3.0,0,entrenamiento
+WS-02086,2026-03-11,Básico/Leads,Basic,134.23,29,4087,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02089,2026-06-17,Básico/Leads,Basic,137.31,28,8318,si,0,0,,,no,no,no,si,no,0,,1,evaluacion
+WS-02090,2026-05-28,WhatsApp API,Professional,186.51,2,41,no,0,12,33.3,1.8,si,si,no,no,no,0,1.0,0,entrenamiento
+WS-02096,2026-03-13,WhatsApp API,Professional,181.64,7,190,no,3,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02097,2026-03-19,WhatsApp API,Professional,133.0,5,31,no,9,0,,,no,no,no,no,no,0,25.0,0,entrenamiento
+WS-02102,2026-05-12,WhatsApp API,Professional,188.46,20,29832,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02110,2026-03-21,Básico/Leads,Basic,132.03,31,12497,si,0,1,0.0,,no,no,no,si,no,0,,0,entrenamiento
+WS-02111,2026-05-27,Básico/Leads,Basic,201.08,15,4241,si,0,1,0.0,3.4,no,no,no,no,no,0,,0,entrenamiento
+WS-02112,2026-03-23,WhatsApp API,Professional,180.63,0,0,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02116,2026-03-24,Básico/Leads,Basic,277.46,3,44,si,2,2,100.0,4.0,no,si,no,no,no,0,,0,entrenamiento
+WS-02120,2026-03-09,WhatsApp API,Professional,133.0,0,0,no,1,0,,,no,no,no,no,no,28,23.0,1,entrenamiento
+WS-02126,2026-06-16,WhatsApp API,Professional,169.31,10,242,no,2,1,0.0,424.4,no,no,no,si,no,0,3.0,0,evaluacion
+WS-02128,2026-05-21,Básico/Leads,Basic,208.54,25,1425,si,0,2,0.0,326.9,no,si,no,no,no,0,,0,entrenamiento
+WS-02129,2026-03-20,Básico/Leads,Basic,97.0,5,104,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02132,2026-03-30,WhatsApp API,Professional,178.61,1,138,no,4,1,0.0,4.5,no,no,no,no,no,21,1.0,1,entrenamiento
+WS-02134,2026-04-29,Básico/Leads,Basic,153.97,16,5314,si,0,2,0.0,1.9,si,no,no,no,no,0,,0,entrenamiento
+WS-02136,2026-06-03,WhatsApp API,Professional,167.97,4,47,no,5,2,0.0,4.5,no,si,no,no,no,1,27.0,1,evaluacion
+WS-02145,2026-07-01,Básico/Leads,Basic,135.12,30,14661,si,0,7,28.6,7.6,si,si,no,no,no,0,,1,evaluacion
+WS-02147,2026-04-29,Básico/Leads,Basic,135.91,13,1041,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02153,2026-05-20,WhatsApp API,Professional,186.14,3,48,no,3,7,57.1,5.9,si,si,no,no,no,0,2.0,1,entrenamiento
+WS-02154,2026-04-28,Básico/Leads,Basic,134.71,0,0,no,3,1,0.0,4.9,no,no,no,no,no,0,,0,entrenamiento
+WS-02167,2026-03-19,Básico/Leads,Basic,167.78,27,11198,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-02170,2026-04-14,Básico/Leads,Basic,97.0,30,15144,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02173,2026-05-11,WhatsApp API,Professional,169.33,17,2075,no,3,4,25.0,6.5,si,no,no,no,no,0,2.0,0,entrenamiento
+WS-02195,2026-06-19,WhatsApp API,Professional,243.76,7,393,si,0,0,,,no,no,no,no,no,1,-2.0,0,evaluacion
+WS-02198,2026-05-22,WhatsApp API,Advanced,247.0,12,156308,si,0,8,37.5,5.4,si,si,no,si,si,0,-2.0,0,entrenamiento
+WS-02201,2026-05-04,Básico/Leads,Basic,135.46,31,8104,si,0,2,0.0,9.6,no,si,no,si,no,0,,1,entrenamiento
+WS-02208,2026-04-30,Básico/Leads,Basic,109.8,0,0,no,2,1,0.0,2.8,no,no,no,no,no,0,,0,entrenamiento
+WS-02209,2026-03-04,Básico/Leads,Basic,133.49,30,33019,si,5,3,33.3,5.8,si,si,no,si,no,0,,0,entrenamiento
+WS-02210,2026-07-09,WhatsApp API,Professional,184.33,29,1862,si,0,1,0.0,,no,no,no,no,no,0,-15.0,0,evaluacion
+WS-02211,2026-05-23,Básico/Leads,Basic,162.0,8,14942,no,0,6,33.3,3.4,si,si,no,si,no,0,14.0,1,entrenamiento
+WS-02212,2026-05-21,Básico/Leads,Basic,154.74,25,600,si,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02217,2026-03-05,Básico/Leads,Basic,134.41,31,8434,si,2,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02223,2026-04-11,Básico/Leads,Basic,97.0,20,21033,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02227,2026-03-12,Básico/Leads,Basic,97.0,31,11358,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02228,2026-07-09,Básico/Leads,Basic,137.21,31,23690,si,0,1,100.0,,no,no,no,no,no,0,,0,evaluacion
+WS-02231,2026-06-15,WhatsApp API,Professional,188.7,0,0,si,0,0,,,no,no,no,no,no,0,24.0,1,evaluacion
+WS-02233,2026-03-05,Básico/Leads,Basic,97.0,31,4793,si,0,1,0.0,17.8,no,no,no,no,no,0,,1,entrenamiento
+WS-02239,2026-04-23,Básico/Leads,Basic,136.22,3,2397,no,3,1,0.0,1343.2,no,si,no,no,no,0,,0,entrenamiento
+WS-02245,2026-05-13,WhatsApp API,Professional,133.0,17,1984,si,0,1,0.0,7.0,no,no,no,no,no,0,-4.0,0,entrenamiento
+WS-02251,2026-04-10,Básico/Leads,Basic,154.22,18,63976,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02252,2026-03-14,WhatsApp API,Professional,180.49,23,609,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02253,2026-06-23,WhatsApp API,Professional,175.34,0,0,no,0,1,0.0,,no,no,no,no,no,0,23.0,0,evaluacion
+WS-02254,2026-04-20,WhatsApp API,Professional,248.24,2,7,no,1,0,,,no,no,no,no,no,5,9.0,0,entrenamiento
+WS-02257,2026-04-07,Básico/Leads,Basic,132.98,23,1891,no,3,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-02268,2026-04-07,Básico/Leads,Basic,132.98,4,85,si,2,2,0.0,2.5,si,si,no,si,no,2,,1,entrenamiento
+WS-02273,2026-06-02,WhatsApp API,Professional,357.72,13,667,no,2,0,,,no,no,no,no,no,0,8.0,0,evaluacion
+WS-02276,2026-06-22,WhatsApp API,Professional,150.45,3,111,no,1,0,,,no,no,no,si,no,0,2.0,0,evaluacion
+WS-02278,2026-05-28,WhatsApp API,Professional,159.77,0,0,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02279,2026-06-05,WhatsApp API,Professional,195.83,0,0,no,1,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-02281,2026-05-05,WhatsApp API,Professional,119.7,21,3049,si,4,0,,,no,no,no,no,no,5,6.0,0,entrenamiento
+WS-02288,2026-03-18,WhatsApp API,Professional,155.97,12,869,si,5,2,50.0,3.8,no,no,no,no,no,0,2.0,0,entrenamiento
+WS-02292,2026-03-30,Básico/Leads,Basic,130.27,6,920,si,0,1,100.0,6.4,no,no,no,no,no,0,,0,entrenamiento
+WS-02293,2026-05-29,WhatsApp API,Professional,133.0,5,12,si,0,6,83.3,8.3,si,si,no,no,no,0,0.0,0,entrenamiento
+WS-02295,2026-06-17,Básico/Leads,Basic,137.31,10,2505,no,0,1,0.0,4.6,no,si,no,no,no,0,,0,evaluacion
+WS-02300,2026-05-07,WhatsApp API,Professional,133.0,31,6716,si,1,2,50.0,4.6,no,no,no,si,no,0,-9.0,1,entrenamiento
+WS-02301,2026-03-26,Básico/Leads,Basic,119.6,5,887,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02303,2026-04-09,Básico/Leads,Basic,138.46,16,15828,si,2,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02309,2026-04-23,Básico/Leads,Basic,97.0,22,15840,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02312,2026-06-08,WhatsApp API,Professional,185.48,30,11595,si,0,1,100.0,8.8,no,si,no,no,no,0,-10.0,0,evaluacion
+WS-02319,2026-07-13,WhatsApp API,Professional,133.0,31,134527,si,0,0,,,no,no,no,no,no,0,-14.0,0,evaluacion
+WS-02320,2026-04-17,WhatsApp API,Professional,245.23,11,471,no,3,2,0.0,4.8,no,si,no,no,no,0,5.0,1,entrenamiento
+WS-02323,2026-04-22,WhatsApp API,Professional,149.52,4,4803,no,5,0,,,no,no,no,no,no,0,5.0,0,entrenamiento
+WS-02329,2026-05-20,Básico/Leads,Basic,123.0,12,14365,no,0,5,0.0,1.6,si,si,no,si,no,0,,1,entrenamiento
+WS-02333,2026-06-26,WhatsApp API,Professional,92.56,0,0,no,0,0,,,no,no,no,si,no,3,,1,evaluacion
+WS-02343,2026-03-03,WhatsApp API,Professional,187.17,31,3775,si,0,3,66.7,1.4,no,si,no,no,no,0,1.0,1,entrenamiento
+WS-02350,2026-06-19,WhatsApp API,Professional,133.0,15,4422,si,0,2,0.0,383.7,no,si,no,si,no,1,0.0,1,evaluacion
+WS-02352,2026-07-01,Básico/Leads,Basic,123.0,31,37424,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02358,2026-07-13,Básico/Leads,Basic,134.99,31,9416,si,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-02359,2026-04-07,WhatsApp API,Professional,133.0,27,16117,si,2,1,0.0,64.8,no,no,no,no,no,0,-3.0,1,entrenamiento
+WS-02362,2026-07-07,WhatsApp API,Professional,117.41,18,2310,no,0,9,44.4,28.2,si,si,no,no,no,0,0.0,0,evaluacion
+WS-02363,2026-04-22,WhatsApp API,Professional,219.61,3,480,no,3,3,33.3,2.5,si,si,no,no,no,2,5.0,0,entrenamiento
+WS-02377,2026-05-29,WhatsApp API,Professional,133.0,3,55,no,0,1,100.0,0.4,no,si,no,no,no,1,0.0,0,entrenamiento
+WS-02378,2026-05-29,WhatsApp API,Professional,133.0,3,57,no,0,0,,,no,no,no,no,no,8,0.0,1,entrenamiento
+WS-02379,2026-04-17,Básico/Leads,Basic,154.29,23,2732,si,0,1,100.0,0.4,no,si,no,si,no,0,1.0,0,entrenamiento
+WS-02392,2026-06-25,WhatsApp API,Professional,91.91,6,507,si,1,3,0.0,2.8,no,si,no,si,no,0,2.0,0,evaluacion
+WS-02395,2026-05-08,Básico/Leads,Basic,97.0,31,21117,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02396,2026-05-26,Básico/Leads,Basic,136.71,21,12853,si,0,3,0.0,9.1,no,si,no,si,no,2,-15.0,1,entrenamiento
+WS-02398,2026-04-02,Básico/Leads,Basic,138.47,13,9257,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02405,2026-03-21,Básico/Leads,Basic,110.0,9,269,no,0,1,0.0,845.9,no,si,no,no,no,0,,0,entrenamiento
+WS-02412,2026-07-06,WhatsApp API,Professional,185.33,23,1426,si,5,0,,,no,no,no,si,no,0,0.0,0,evaluacion
+WS-02415,2026-04-12,Básico/Leads,Basic,97.0,30,15110,si,0,1,0.0,1.0,no,no,no,no,no,0,,0,entrenamiento
+WS-02419,2026-05-13,WhatsApp API,Professional,221.9,12,523,no,0,0,,,no,no,no,no,no,0,1.0,1,entrenamiento
+WS-02424,2026-05-06,WhatsApp API,Professional,217.25,20,7134,no,4,0,,,no,no,no,no,no,0,6.0,0,entrenamiento
+WS-02435,2026-06-24,WhatsApp API,Professional,312.15,5,442,no,0,3,0.0,19.0,si,si,no,no,no,1,1.0,1,evaluacion
+WS-02437,2026-05-07,Básico/Leads,Basic,156.28,16,8262,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02445,2026-04-08,Básico/Leads,Basic,134.88,23,7042,si,1,1,0.0,11.6,no,no,no,si,no,0,,0,entrenamiento
+WS-02446,2026-05-29,WhatsApp API,Professional,219.83,0,0,no,4,1,0.0,22.2,no,no,no,no,no,0,5.0,0,entrenamiento
+WS-02448,2026-06-17,Básico/Leads,Basic,97.0,14,1224,no,0,0,,,no,no,no,si,no,0,,1,evaluacion
+WS-02456,2026-03-02,WhatsApp API,Advanced,1962.09,30,48684,no,4,3,66.7,808.9,si,si,no,no,no,0,,0,entrenamiento
+WS-02459,2026-04-16,Básico/Leads,Basic,173.23,13,6082,si,3,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-02461,2026-07-15,Básico/Leads,Basic,134.87,30,18078,si,0,2,100.0,10.2,si,no,no,no,no,0,,1,evaluacion
+WS-02469,2026-06-12,Básico/Leads,Basic,97.0,17,458,no,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-02474,2026-05-20,Básico/Leads,Basic,190.66,24,9880,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02475,2026-06-02,Básico/Leads,Basic,97.0,14,429,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-02477,2026-07-15,WhatsApp API,Professional,185.9,0,0,no,0,0,,,no,no,no,no,no,1,,1,evaluacion
+WS-02484,2026-04-06,WhatsApp API,Professional,181.37,30,5696,si,2,0,,,no,no,no,si,no,6,-14.0,0,entrenamiento
+WS-02486,2026-06-22,WhatsApp API,Professional,186.77,4,130,si,0,0,,,no,no,no,no,no,0,4.0,0,evaluacion
+WS-02488,2026-05-25,Básico/Leads,Basic,136.9,6,207,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02499,2026-03-03,WhatsApp API,Professional,187.17,31,3908,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02505,2026-06-04,WhatsApp API,Professional,217.61,16,657,si,0,5,100.0,3.1,si,si,no,no,no,0,0.0,0,evaluacion
+WS-02509,2026-03-06,WhatsApp API,Professional,244.97,20,10799,no,6,0,,1.2,no,no,no,no,no,17,6.0,0,entrenamiento
+WS-02510,2026-07-02,Básico/Leads,Basic,134.59,31,2118,si,0,2,50.0,,no,no,no,no,no,0,,0,evaluacion
+WS-02514,2026-05-01,Básico/Leads,Basic,121.72,27,782267,si,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02515,2026-04-20,Básico/Leads,Basic,172.53,0,0,no,0,1,100.0,1.4,no,no,no,no,no,0,,0,entrenamiento
+WS-02519,2026-05-25,WhatsApp API,Professional,221.9,3,169,si,0,1,0.0,349.1,no,no,no,no,no,0,-18.0,0,entrenamiento
+WS-02524,2026-04-09,Básico/Leads,Basic,153.65,22,12265,no,4,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02527,2026-05-07,Básico/Leads,Basic,136.94,21,5960,no,0,1,0.0,17.4,no,no,no,si,no,0,,1,entrenamiento
+WS-02529,2026-04-08,Básico/Leads,Basic,134.88,21,4433,si,4,2,0.0,2.2,no,no,no,no,no,0,,0,entrenamiento
+WS-02530,2026-07-03,Básico/Leads,Basic,207.98,27,2372,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02533,2026-05-05,WhatsApp API,Professional,356.4,31,21721,si,0,3,33.3,3.4,si,si,no,no,no,0,-14.0,0,entrenamiento
+WS-02536,2026-05-20,Básico/Leads,Basic,135.76,11,1779,no,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-02541,2026-05-18,Básico/Leads,Basic,172.82,27,5801,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02550,2026-07-13,Básico/Leads,Basic,134.99,24,44743,si,0,1,100.0,3.3,no,si,no,no,no,0,,0,evaluacion
+WS-02554,2026-06-22,WhatsApp API,Professional,93.38,7,90,no,0,0,,,no,no,no,no,no,1,0.0,0,evaluacion
+WS-02557,2026-07-13,Básico/Leads,Basic,97.0,31,30460,si,0,1,0.0,,no,no,si,no,no,0,,1,evaluacion
+WS-02558,2026-05-06,WhatsApp API,Professional,395.52,24,19443,no,4,3,33.3,6.0,si,si,no,si,no,0,2.0,0,entrenamiento
+WS-02562,2026-05-14,WhatsApp API,Professional,188.69,12,825,no,2,2,50.0,408.8,no,si,no,no,no,0,6.0,1,entrenamiento
+WS-02570,2026-04-08,WhatsApp API,Professional,241.45,23,5844,no,1,2,50.0,6.3,no,si,no,si,no,0,2.0,0,entrenamiento
+WS-02574,2026-04-02,Básico/Leads,Basic,132.61,27,7408,no,0,1,0.0,2.7,no,si,no,si,no,0,,0,entrenamiento
+WS-02586,2026-04-16,Básico/Leads,Basic,129.0,28,2152,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02588,2026-06-04,WhatsApp API,Professional,156.0,27,6184,no,1,3,66.7,7.2,si,si,no,no,no,0,0.0,0,evaluacion
+WS-02589,2026-07-02,Básico/Leads,Basic,152.63,31,9177,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02596,2026-06-24,WhatsApp API,Professional,66.5,0,0,si,0,2,100.0,690.2,si,si,no,si,no,0,13.0,1,evaluacion
+WS-02600,2026-06-12,Básico/Leads,Basic,97.0,29,17381,si,0,1,0.0,7.4,no,no,no,si,no,0,,0,evaluacion
+WS-02602,2026-06-29,WhatsApp API,Professional,133.0,28,14361,si,0,1,100.0,5.4,no,si,no,si,no,0,-14.0,0,evaluacion
+WS-02603,2026-03-18,Básico/Leads,Basic,97.0,28,115152,si,0,3,33.3,3.0,no,si,no,no,no,0,,1,entrenamiento
+WS-02605,2026-03-06,Básico/Leads,Basic,133.24,29,2418,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02606,2026-03-25,Básico/Leads,Basic,133.2,6,1312,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02608,2026-04-21,Básico/Leads,Basic,116.12,5,30,no,3,1,0.0,6.4,no,no,no,no,no,0,,0,entrenamiento
+WS-02611,2026-03-06,WhatsApp API,Professional,164.42,8,11353,si,0,1,100.0,7.2,no,si,no,no,no,0,20.0,0,entrenamiento
+WS-02613,2026-06-17,Básico/Leads,Basic,137.31,21,2780,si,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-02619,2026-04-08,WhatsApp API,Professional,133.0,30,3468,si,0,2,0.0,26.7,si,si,no,si,no,0,-14.0,0,entrenamiento
+WS-02625,2026-06-25,WhatsApp API,Professional,92.26,5,231,no,0,10,70.0,3.5,si,si,si,no,no,0,0.0,0,evaluacion
+WS-02633,2026-04-14,Básico/Leads,Basic,136.61,30,3870,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-02642,2026-06-04,Básico/Leads,Basic,97.0,26,8382,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02651,2026-04-08,WhatsApp API,Professional,184.94,18,2254,no,6,0,,,no,no,no,si,no,0,5.0,1,entrenamiento
+WS-02653,2026-04-28,Básico/Leads,Basic,135.74,2,146,no,5,5,20.0,3.0,si,si,no,no,no,0,28.0,0,entrenamiento
+WS-02657,2026-04-21,WhatsApp API,Professional,244.55,6,639,no,4,0,,,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-02664,2026-06-07,Básico/Leads,Basic,97.0,6,6474,no,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-02682,2026-04-01,Básico/Leads,Basic,132.09,30,11011,si,0,1,0.0,1.4,no,si,no,si,no,0,,0,entrenamiento
+WS-02685,2026-06-06,WhatsApp API,Professional,148.34,3,3,no,1,2,0.0,5.7,si,no,no,si,no,0,13.0,1,evaluacion
+WS-02686,2026-05-15,WhatsApp API,Professional,188.62,1,1,no,3,0,,,no,no,no,no,no,0,20.0,0,entrenamiento
+WS-02689,2026-06-08,WhatsApp API,Professional,185.48,30,1541,si,0,0,,,no,no,no,si,si,0,-10.0,0,evaluacion
+WS-02692,2026-05-05,Básico/Leads,Basic,134.85,31,22309,si,1,1,0.0,2.7,no,no,no,si,no,0,,0,entrenamiento
+WS-02694,2026-06-01,WhatsApp API,Professional,351.12,18,931,si,1,2,100.0,23.4,si,si,no,no,no,0,3.0,0,evaluacion
+WS-02697,2026-05-29,WhatsApp API,Professional,133.0,16,7915,si,0,0,,,no,no,no,no,no,0,-13.0,0,entrenamiento
+WS-02704,2026-06-16,Básico/Leads,Basic,173.13,12,7323,si,1,4,75.0,10.8,si,si,no,no,no,0,,0,evaluacion
+WS-02718,2026-04-17,Básico/Leads,Basic,191.8,11,13527,si,2,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-02721,2026-05-26,WhatsApp API,Professional,277.1,6,3792,no,0,1,100.0,7.6,no,no,no,no,no,0,0.0,0,entrenamiento
+WS-02724,2026-07-03,WhatsApp API,Professional,185.4,26,228,no,0,0,,,no,no,no,no,no,0,0.0,0,evaluacion
+WS-02725,2026-05-18,Básico/Leads,Basic,136.29,27,13212,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02730,2026-07-14,Básico/Leads,Basic,134.87,0,0,si,0,1,100.0,51.2,no,no,si,no,no,0,,1,evaluacion
+WS-02731,2026-05-12,WhatsApp API,Professional,133.0,13,1522,si,0,0,,,no,no,no,no,no,0,-5.0,0,entrenamiento
+WS-02732,2026-06-11,Básico/Leads,Basic,208.32,8,58,no,0,2,0.0,0.5,si,no,no,no,no,0,,0,evaluacion
+WS-02734,2026-06-09,WhatsApp API,Advanced,308.0,21,18350,si,2,1,100.0,11.1,no,si,no,no,no,0,1.0,0,evaluacion
+WS-02738,2026-06-08,Básico/Leads,Basic,149.0,30,20911,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02741,2026-04-09,WhatsApp API,Professional,188.62,11,2770,no,1,3,0.0,3.3,si,si,no,no,no,0,11.0,0,entrenamiento
+WS-02743,2026-03-10,WhatsApp API,Professional,183.16,12,2810,si,1,1,0.0,3.4,no,no,no,no,no,0,10.0,1,entrenamiento
+WS-02746,2026-03-30,Básico/Leads,Basic,117.24,0,0,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02754,2026-03-07,WhatsApp API,Professional,125.92,12,601,no,0,0,,,no,no,no,si,no,0,-2.0,1,entrenamiento
+WS-02762,2026-07-13,WhatsApp API,Professional,185.09,8,3915,no,0,1,0.0,6.4,no,no,no,no,no,0,1.0,0,evaluacion
+WS-02766,2026-05-20,Básico/Leads,Basic,164.9,3,78,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02781,2026-05-25,WhatsApp API,Professional,168.94,7,2948,si,2,1,0.0,6.7,no,no,no,si,no,0,0.0,0,entrenamiento
+WS-02782,2026-03-10,Básico/Leads,Basic,133.58,18,2136,no,4,1,0.0,419.3,no,no,no,no,no,0,,1,entrenamiento
+WS-02791,2026-06-29,Básico/Leads,Basic,134.97,1,653,si,0,9,66.7,3.8,si,si,no,si,no,0,,1,evaluacion
+WS-02794,2026-04-27,Básico/Leads,Basic,135.74,4,2353,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02798,2026-06-03,Básico/Leads,Basic,136.57,28,17001,no,2,1,0.0,3.2,no,no,no,no,no,0,,1,evaluacion
+WS-02801,2026-05-04,WhatsApp API,Professional,218.81,31,11898,si,2,0,,,no,no,no,si,no,14,-16.0,0,entrenamiento
+WS-02802,2026-03-03,Básico/Leads,Basic,122.86,21,583,no,7,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02813,2026-05-11,WhatsApp API,Professional,188.15,18,1638,si,1,1,0.0,4.2,no,si,no,si,no,0,7.0,0,entrenamiento
+WS-02820,2026-06-26,WhatsApp API,Professional,185.12,16,6374,si,0,6,16.7,12.6,si,si,no,no,no,0,-9.0,0,evaluacion
+WS-02824,2026-07-09,Básico/Leads,Basic,110.0,31,9682,si,0,8,50.0,3.1,si,si,no,no,no,0,,1,evaluacion
+WS-02826,2026-03-25,Básico/Leads,Basic,167.52,1,1,si,2,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02828,2026-05-04,WhatsApp API,Professional,221.9,27,4823,no,0,4,100.0,6.1,si,si,no,no,no,0,1.0,0,entrenamiento
+WS-02836,2026-04-22,WhatsApp API,Professional,187.31,1,1,no,0,0,,,no,no,no,no,no,0,29.0,0,entrenamiento
+WS-02853,2026-03-13,Básico/Leads,Basic,132.48,31,2973,si,0,7,0.0,6.7,si,si,no,no,no,3,,1,entrenamiento
+WS-02855,2026-06-19,Básico/Leads,Basic,136.17,12,9551,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02856,2026-06-12,WhatsApp API,Professional,183.82,21,1331,si,0,1,100.0,,no,no,no,si,no,0,21.0,0,evaluacion
+WS-02859,2026-04-22,Básico/Leads,Basic,97.0,0,0,no,0,2,0.0,39.1,no,no,no,si,no,0,,1,entrenamiento
+WS-02860,2026-07-07,Básico/Leads,Basic,135.92,0,0,si,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-02863,2026-07-15,WhatsApp API,Professional,218.13,10,306,si,1,0,,,no,no,no,no,no,0,5.0,0,evaluacion
+WS-02865,2026-04-06,WhatsApp API,Professional,236.5,29,55248,si,1,2,0.0,5.5,si,si,no,si,no,0,-16.0,0,entrenamiento
+WS-02867,2026-03-11,Básico/Leads,Basic,97.0,20,15572,no,4,3,0.0,4.8,si,no,no,no,no,0,,0,entrenamiento
+WS-02869,2026-06-09,WhatsApp API,Professional,133.0,30,67122,si,0,1,0.0,48.4,no,no,no,no,no,0,-14.0,0,evaluacion
+WS-02871,2026-06-15,WhatsApp API,Professional,169.83,0,0,no,0,0,,,no,no,no,no,no,4,,0,evaluacion
+WS-02872,2026-06-04,WhatsApp API,Professional,133.0,26,96476,si,0,3,0.0,164.0,si,si,no,si,no,0,-2.0,0,evaluacion
+WS-02873,2026-03-23,WhatsApp API,Professional,133.0,12,1032,si,0,2,0.0,45.6,si,si,no,no,no,0,-7.0,1,entrenamiento
+WS-02874,2026-07-13,Básico/Leads,Basic,134.99,30,7793,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-02886,2026-03-05,Básico/Leads,Basic,206.47,23,835,no,2,1,100.0,1.5,no,si,no,si,no,0,,0,entrenamiento
+WS-02887,2026-06-23,WhatsApp API,Professional,93.27,5,4624,no,2,1,100.0,4.0,no,no,no,no,no,0,6.0,0,evaluacion
+WS-02899,2026-05-29,WhatsApp API,Professional,187.09,0,0,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02905,2026-06-24,WhatsApp API,Professional,117.63,0,0,si,0,3,66.7,6.1,si,si,no,si,no,7,22.0,0,evaluacion
+WS-02907,2026-06-18,WhatsApp API,Professional,133.0,0,0,no,1,0,,,no,no,no,no,no,0,22.0,0,evaluacion
+WS-02912,2026-03-18,WhatsApp API,Professional,239.57,0,0,si,6,0,,,no,no,no,no,no,0,14.0,0,entrenamiento
+WS-02914,2026-03-10,Básico/Leads,Basic,133.58,31,20848,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02919,2026-04-15,WhatsApp API,Professional,278.96,7,56,si,11,0,,,no,no,no,no,no,0,15.0,0,entrenamiento
+WS-02920,2026-06-03,WhatsApp API,Professional,187.26,19,283,no,3,0,,,no,no,no,no,no,0,5.0,1,evaluacion
+WS-02922,2026-03-23,Básico/Leads,Basic,131.73,2,50,no,4,1,0.0,,no,no,no,no,no,0,,1,entrenamiento
+WS-02925,2026-03-08,Básico/Leads,Basic,97.0,31,21788,si,0,3,0.0,39.3,no,si,no,no,no,0,,0,entrenamiento
+WS-02930,2026-07-07,WhatsApp API,Professional,257.2,22,6361,no,0,5,40.0,14.5,si,si,no,no,no,0,3.0,0,evaluacion
+WS-02934,2026-04-23,Básico/Leads,Basic,97.0,30,8919,si,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-02938,2026-03-30,Básico/Leads,Basic,130.27,0,0,no,3,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02940,2026-05-27,WhatsApp API,Professional,187.21,2,2,no,0,1,0.0,5.7,no,no,no,no,no,0,6.0,0,entrenamiento
+WS-02943,2026-03-19,Básico/Leads,Basic,135.04,27,11845,si,2,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-02953,2026-06-08,WhatsApp API,Professional,185.48,30,4637,si,0,0,,,no,no,no,no,no,0,-10.0,0,evaluacion
+WS-02957,2026-03-05,WhatsApp API,Professional,184.29,31,138104,si,0,0,,,no,no,no,no,no,9,,0,entrenamiento
+WS-02960,2026-03-06,WhatsApp API,Professional,182.69,22,5087,no,6,5,80.0,9.8,si,si,no,si,no,0,4.0,0,entrenamiento
+WS-02982,2026-03-19,Básico/Leads,Basic,132.32,12,626,no,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-02986,2026-05-07,Básico/Leads,Basic,97.0,24,22483,no,1,1,0.0,2.8,no,si,no,no,no,0,1.0,0,entrenamiento
+WS-02988,2026-03-09,WhatsApp API,Professional,188.07,21,5893,no,6,2,50.0,3.3,no,si,no,no,no,33,2.0,0,entrenamiento
+WS-02989,2026-05-06,WhatsApp API,Professional,184.89,29,4318,si,0,0,,,no,no,no,no,no,0,-26.0,0,entrenamiento
+WS-03002,2026-04-24,Básico/Leads,Basic,135.67,21,6099,si,0,4,50.0,6.5,si,si,no,no,no,0,,0,entrenamiento
+WS-03004,2026-03-18,WhatsApp API,Advanced,247.0,31,4081,si,2,4,25.0,2.3,si,si,no,no,no,4,-14.0,0,entrenamiento
+WS-03008,2026-03-02,WhatsApp API,Professional,483.36,31,7810,si,4,0,,,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-03018,2026-06-22,WhatsApp API,Professional,93.38,8,447,no,3,0,,,no,no,no,no,no,0,2.0,1,evaluacion
+WS-03022,2026-05-13,Básico/Leads,Basic,97.0,30,4635,si,0,1,0.0,393.6,no,no,no,no,no,0,,0,entrenamiento
+WS-03025,2026-03-05,Básico/Leads,Basic,134.41,29,1918,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03026,2026-06-24,WhatsApp API,Professional,165.55,0,0,no,0,0,,,no,no,no,no,no,0,6.0,0,evaluacion
+WS-03027,2026-06-01,WhatsApp API,Professional,351.12,4,388,no,0,0,,,no,no,no,no,no,0,9.0,0,evaluacion
+WS-03030,2026-04-06,Básico/Leads,Basic,87.3,30,25651,si,0,7,28.6,1.7,si,si,no,no,no,0,,0,entrenamiento
+WS-03032,2026-03-28,WhatsApp API,Professional,178.79,3,76,si,0,0,,,no,no,no,no,no,6,0.0,1,entrenamiento
+WS-03034,2026-04-30,WhatsApp API,Professional,184.71,12,1584,si,2,0,,,no,no,no,no,no,0,-11.0,1,entrenamiento
+WS-03039,2026-06-10,Básico/Leads,Basic,258.13,29,7236,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03040,2026-07-09,Básico/Leads,Basic,134.86,31,19132,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03042,2026-07-16,WhatsApp API,Professional,185.9,0,0,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03055,2026-03-11,WhatsApp API,Professional,184.05,9,369,no,0,5,40.0,6.9,si,si,si,si,no,4,9.0,1,entrenamiento
+WS-03056,2026-03-31,Básico/Leads,Basic,130.32,0,0,no,0,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-03057,2026-04-21,WhatsApp API,Professional,187.31,17,5051,si,1,2,0.0,2.8,si,si,no,si,no,0,-7.0,0,entrenamiento
+WS-03058,2026-04-29,WhatsApp API,Professional,133.0,14,2842,si,0,7,14.3,4.7,si,si,no,no,no,0,-16.0,0,entrenamiento
+WS-03059,2026-05-12,Básico/Leads,Basic,137.45,0,0,no,1,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-03061,2026-03-30,Básico/Leads,Basic,130.27,2,1276,no,2,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-03062,2026-06-25,WhatsApp API,Professional,317.1,0,0,si,4,0,,,no,no,no,no,no,0,11.0,0,evaluacion
+WS-03069,2026-04-08,Básico/Leads,Basic,107.91,16,1386,no,1,1,0.0,10.9,no,no,no,no,no,0,,0,entrenamiento
+WS-03082,2026-04-23,Básico/Leads,Basic,136.22,22,5517,si,0,1,0.0,0.9,no,si,no,no,no,0,,1,entrenamiento
+WS-03083,2026-03-27,WhatsApp API,Professional,180.83,11,40310,si,0,2,50.0,1.8,no,no,si,si,no,0,-6.0,1,entrenamiento
+WS-03085,2026-03-12,Básico/Leads,Basic,133.42,4,21,no,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03089,2026-05-30,Básico/Leads,Basic,190.9,14,7574,si,0,6,66.7,4.4,si,si,no,si,si,0,,0,entrenamiento
+WS-03095,2026-03-12,Básico/Leads,Basic,133.42,14,95,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03097,2026-04-17,WhatsApp API,Professional,159.66,20,2203,si,0,0,,,no,no,no,no,no,0,0.0,0,entrenamiento
+WS-03100,2026-04-03,Básico/Leads,Basic,132.35,30,34840,si,1,1,0.0,2.1,no,no,no,si,no,0,,1,entrenamiento
+WS-03129,2026-04-10,WhatsApp API,Professional,206.93,2,1121,no,0,0,,,no,no,no,no,no,4,15.0,0,entrenamiento
+WS-03130,2026-04-21,WhatsApp API,Professional,159.21,8,399,no,4,2,0.0,23.4,si,no,no,no,no,0,3.0,0,entrenamiento
+WS-03139,2026-07-15,Básico/Leads,Basic,135.58,25,1596,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03143,2026-05-19,Básico/Leads,Basic,191.73,24,3722,si,0,5,0.0,4.9,si,no,no,no,no,0,,0,entrenamiento
+WS-03147,2026-04-14,WhatsApp API,Professional,187.31,10,6656,no,3,0,,,no,no,no,no,no,0,7.0,0,entrenamiento
+WS-03149,2026-04-24,Básico/Leads,Basic,135.67,15,467,si,0,0,,,no,no,no,no,no,0,-14.0,0,entrenamiento
+WS-03155,2026-03-18,WhatsApp API,Professional,106.4,8,6775,no,6,3,33.3,6.8,si,si,no,si,no,0,6.0,0,entrenamiento
+WS-03159,2026-06-24,WhatsApp API,Professional,166.06,16,2038,si,2,0,,,no,no,no,no,no,0,-9.0,0,evaluacion
+WS-03172,2026-03-05,Básico/Leads,Basic,134.41,12,2974,no,2,1,0.0,0.8,no,no,no,si,no,0,,1,entrenamiento
+WS-03176,2026-05-08,WhatsApp API,Professional,133.0,29,11091,si,0,1,100.0,0.5,no,no,no,si,no,0,-5.0,0,entrenamiento
+WS-03178,2026-06-01,Básico/Leads,Basic,136.16,17,937,no,5,0,,5.4,no,no,no,si,no,0,,0,evaluacion
+WS-03179,2026-05-29,WhatsApp API,Professional,133.0,0,0,no,0,0,,,no,no,no,no,no,0,3.0,1,entrenamiento
+WS-03180,2026-05-26,Básico/Leads,Basic,136.71,4,1846,no,2,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03181,2026-04-30,WhatsApp API,Professional,184.71,20,683,si,0,1,0.0,2.7,no,no,no,no,no,5,-22.0,0,entrenamiento
+WS-03184,2026-06-29,Básico/Leads,Basic,134.97,0,0,no,0,5,40.0,3.2,si,si,no,si,no,0,,0,evaluacion
+WS-03185,2026-03-27,Básico/Leads,Basic,131.88,23,12766,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03187,2026-03-09,WhatsApp API,Professional,180.07,20,6597,no,7,0,,,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-03191,2026-07-14,Básico/Leads,Basic,153.08,22,22082,si,0,0,,,no,no,no,no,no,0,-4.0,0,evaluacion
+WS-03193,2026-06-11,Básico/Leads,Basic,135.62,1,3,si,0,4,0.0,4.5,si,no,no,no,no,0,,0,evaluacion
+WS-03194,2026-03-17,Básico/Leads,Basic,97.0,31,2974,si,0,1,0.0,6.8,no,si,no,si,no,0,,0,entrenamiento
+WS-03196,2026-04-10,WhatsApp API,Professional,186.47,1,39,no,5,0,,,no,no,no,no,no,0,20.0,0,entrenamiento
+WS-03199,2026-06-02,WhatsApp API,Professional,123.37,20,5387,no,2,5,20.0,4.8,si,si,no,no,no,0,6.0,0,evaluacion
+WS-03201,2026-03-09,Básico/Leads,Basic,166.53,25,1062,si,0,1,0.0,125.0,no,si,no,no,no,0,,1,entrenamiento
+WS-03202,2026-07-13,WhatsApp API,Professional,185.09,29,3985,si,0,0,,,no,no,no,no,no,0,0.0,1,evaluacion
+WS-03203,2026-06-16,WhatsApp API,Professional,133.0,17,572,si,2,1,0.0,20.3,no,no,no,no,no,5,0.0,1,evaluacion
+WS-03210,2026-05-26,WhatsApp API,Professional,168.71,0,0,no,0,0,,,no,no,no,no,no,0,24.0,0,entrenamiento
+WS-03212,2026-06-25,Básico/Leads,Basic,134.06,1,1,no,0,1,0.0,16.9,no,no,no,si,no,0,,1,evaluacion
+WS-03215,2026-03-11,Básico/Leads,Basic,134.23,13,466,no,2,1,0.0,2.5,no,no,no,no,no,0,,1,entrenamiento
+WS-03216,2026-05-04,WhatsApp API,Professional,185.74,25,1411,no,5,0,,,no,no,no,no,no,0,1.0,0,entrenamiento
+WS-03232,2026-06-01,WhatsApp API,Professional,186.7,0,0,no,1,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03236,2026-05-09,WhatsApp API,Professional,188.61,31,12838,si,1,13,46.2,3.8,si,si,si,si,no,37,-12.0,1,entrenamiento
+WS-03237,2026-05-12,WhatsApp API,Professional,150.77,18,12196,no,2,3,0.0,2.5,si,si,no,no,no,0,2.0,0,entrenamiento
+WS-03238,2026-05-10,Básico/Leads,Basic,229.74,21,36520,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03240,2026-04-07,Básico/Leads,Basic,132.98,20,1710,no,2,0,,,no,no,no,no,no,3,,0,entrenamiento
+WS-03245,2026-05-21,WhatsApp API,Professional,187.09,28,1719,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03246,2026-04-28,Básico/Leads,Basic,122.35,2,32,no,2,2,0.0,425.5,si,si,no,no,no,0,,0,entrenamiento
+WS-03247,2026-04-20,Básico/Leads,Basic,136.5,26,7283,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03256,2026-05-13,Básico/Leads,Basic,137.15,11,277,si,2,1,100.0,5.5,no,si,no,no,no,0,,1,entrenamiento
+WS-03259,2026-04-14,WhatsApp API,Professional,133.0,30,21088,si,1,0,,,no,no,no,si,no,0,-13.0,0,entrenamiento
+WS-03260,2026-03-15,WhatsApp API,Professional,337.18,14,5801,no,4,1,0.0,740.7,no,no,no,no,no,0,3.0,0,entrenamiento
+WS-03261,2026-06-09,Básico/Leads,Legacy,105.45,6,1608,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03263,2026-03-12,Básico/Leads,Basic,151.3,15,12707,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03267,2026-05-18,WhatsApp API,Professional,186.87,0,0,no,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-03268,2026-03-10,WhatsApp API,Professional,133.0,16,1903,si,4,5,40.0,1.0,si,si,si,no,no,0,1.0,1,entrenamiento
+WS-03276,2026-03-30,Básico/Leads,Basic,148.67,0,0,no,3,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-03283,2026-06-12,Básico/Leads,Basic,97.0,18,1514,no,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-03287,2026-06-02,Básico/Leads,Basic,122.55,23,4702,no,1,2,0.0,4.9,no,si,no,no,no,0,,0,evaluacion
+WS-03294,2026-05-26,WhatsApp API,Professional,183.83,0,0,si,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-03304,2026-06-22,Básico/Leads,Basic,97.0,23,4283,si,0,0,,,no,no,no,no,no,0,29.0,0,evaluacion
+WS-03316,2026-03-05,Básico/Leads,Basic,134.41,31,8842,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03320,2026-03-21,Básico/Leads,Basic,132.03,8,18714,no,2,1,100.0,1.5,no,no,no,si,no,0,,0,entrenamiento
+WS-03326,2026-03-03,Básico/Leads,Basic,136.51,29,22958,no,1,1,0.0,2.5,no,no,no,no,no,0,,1,entrenamiento
+WS-03327,2026-07-10,Básico/Leads,Basic,97.0,2,14,no,0,3,33.3,11.9,si,si,si,no,no,0,,1,evaluacion
+WS-03328,2026-06-25,WhatsApp API,Professional,119.7,2,2,no,0,3,0.0,4.9,si,no,no,no,no,0,0.0,0,evaluacion
+WS-03331,2026-07-14,WhatsApp API,Professional,116.51,2,62,no,0,5,20.0,32.5,si,si,no,no,no,0,16.0,0,evaluacion
+WS-03333,2026-06-09,WhatsApp API,Professional,133.0,15,1909,no,3,5,20.0,5.6,si,si,no,no,no,0,8.0,0,evaluacion
+WS-03335,2026-07-02,WhatsApp API,Professional,133.0,31,40924,si,0,5,0.0,48.0,si,si,no,no,no,0,-20.0,0,evaluacion
+WS-03339,2026-05-05,Básico/Leads,Basic,134.85,0,0,no,1,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-03342,2026-03-02,Básico/Leads,Basic,136.3,31,21708,si,0,15,20.0,4.7,si,si,no,no,no,0,,0,entrenamiento
+WS-03355,2026-06-09,Básico/Leads,Basic,97.0,27,7822,si,0,1,0.0,7.0,no,si,no,no,no,0,,0,evaluacion
+WS-03356,2026-04-14,Básico/Leads,Basic,136.61,14,3240,no,0,1,100.0,1.5,no,no,no,no,no,0,,0,entrenamiento
+WS-03360,2026-07-01,WhatsApp API,Professional,185.27,31,11305,si,0,1,0.0,36.3,no,si,no,no,no,0,0.0,0,evaluacion
+WS-03367,2026-05-05,WhatsApp API,Professional,166.4,4,150,no,0,1,0.0,2.0,no,no,no,no,no,0,23.0,0,entrenamiento
+WS-03379,2026-03-10,Básico/Leads,Basic,133.58,31,12757,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03382,2026-05-26,WhatsApp API,Professional,168.71,0,0,si,4,0,,,no,no,no,no,no,0,21.0,0,entrenamiento
+WS-03385,2026-05-08,WhatsApp API,Professional,187.37,1,3,si,2,0,,,no,no,no,si,no,3,21.0,0,entrenamiento
+WS-03386,2026-07-07,Básico/Leads,Basic,87.3,25,14479,no,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03388,2026-06-17,Básico/Leads,Basic,172.26,12,6598,no,0,2,50.0,4.8,si,si,no,si,no,0,,0,evaluacion
+WS-03392,2026-04-13,WhatsApp API,Professional,219.64,29,9431,si,2,5,0.0,3.7,si,si,no,si,no,0,-14.0,1,entrenamiento
+WS-03396,2026-06-17,Básico/Leads,Basic,137.31,0,0,no,0,0,,,no,no,no,no,no,0,,1,evaluacion
+WS-03399,2026-05-25,Básico/Leads,Basic,97.0,1,3,si,0,1,0.0,1.6,no,no,no,no,no,0,,0,entrenamiento
+WS-03403,2026-05-18,WhatsApp API,Professional,186.87,11,219,si,1,0,,,no,no,no,no,no,0,-19.0,0,entrenamiento
+WS-03411,2026-03-02,Básico/Leads,Basic,123.0,29,24087,no,0,0,,,no,no,no,no,no,0,,1,entrenamiento
+WS-03412,2026-03-11,Básico/Leads,Basic,134.23,18,2320,no,3,1,0.0,4.3,no,no,no,no,no,0,,0,entrenamiento
+WS-03416,2026-05-16,Básico/Leads,Basic,172.83,25,2460,si,0,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03431,2026-06-02,WhatsApp API,Professional,219.3,13,7283,no,1,5,0.0,5.4,si,no,no,no,no,0,16.0,0,evaluacion
+WS-03432,2026-03-23,Básico/Leads,Basic,131.73,0,0,no,2,6,0.0,2.4,si,si,no,no,no,1,18.0,0,entrenamiento
+WS-03435,2026-05-06,Básico/Leads,Basic,97.0,23,2016,no,5,0,,0.5,no,no,no,no,no,0,,0,entrenamiento
+WS-03446,2026-07-08,WhatsApp API,Professional,92.45,15,2697,si,0,1,0.0,5.8,no,si,no,no,no,0,14.0,0,evaluacion
+WS-03449,2026-07-06,Básico/Leads,Basic,97.0,12,832,si,0,0,,,no,no,no,no,no,0,,0,evaluacion
+WS-03455,2026-04-15,WhatsApp API,Professional,187.69,9,286,no,2,2,0.0,5.8,no,si,no,si,no,0,1.0,0,entrenamiento
+WS-03456,2026-06-12,Básico/Leads,Basic,97.0,16,1331,no,0,0,,,no,no,no,si,no,0,,0,evaluacion
+WS-03459,2026-04-27,Básico/Leads,Basic,135.74,4,1508,no,1,0,,,no,no,no,no,no,0,,0,entrenamiento
+WS-03479,2026-05-29,WhatsApp API,Professional,175.87,0,0,no,2,0,,,no,no,no,no,no,0,5.0,0,entrenamiento
+WS-03483,2026-06-26,WhatsApp API,Professional,116.62,4,2372,si,1,6,33.3,4.9,si,si,no,no,no,5,3.0,0,evaluacion
+WS-03490,2026-04-20,WhatsApp API,Professional,219.52,0,0,si,1,0,,,no,no,no,si,no,0,,1,entrenamiento
+WS-03495,2026-03-05,Básico/Leads,Basic,134.41,8,274,no,0,0,,,no,no,no,si,no,0,,0,entrenamiento
+WS-03496,2026-03-20,Básico/Leads,Basic,97.0,26,5137,si,0,5,20.0,43.0,si,si,no,si,no,0,,1,entrenamiento
+WS-03509,2026-06-09,WhatsApp API,Professional,184.51,25,709,si,1,0,,,no,no,no,no,no,1,-15.0,0,evaluacion
+WS-03511,2026-05-29,Básico/Leads,Basic,264.46,3,51,no,0,12,25.0,2.5,si,si,no,no,no,0,,0,entrenamiento
+WS-03520,2026-06-08,WhatsApp API,Professional,166.93,13,3758,no,3,0,,,no,no,no,no,no,0,10.0,0,evaluacion
+WS-03521,2026-06-29,Básico/Leads,Basic,107.98,1,688,no,0,8,12.5,2.6,si,si,no,si,no,0,,0,evaluacion
+WS-03523,2026-06-05,WhatsApp API,Professional,143.43,10,313,no,3,0,,,no,no,no,no,no,0,7.0,0,evaluacion
+WS-03525,2026-06-15,WhatsApp API,Professional,169.83,14,5825,no,0,0,,,no,no,no,si,no,1,3.0,0,evaluacion
