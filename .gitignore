@@ -1,0 +1,20 @@
+# Entornos y caché de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datos crudos de LeadSales (se descargan con data/descargar_datos.py; no se suben)
+data/raw/
+
+# Credenciales y configuración local
+.env
+.streamlit/secrets.toml
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

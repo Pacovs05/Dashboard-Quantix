@@ -1,0 +1,16 @@
+# Python 3.11 o superior. Versiones probadas: los modelos .joblib se entrenaron con scikit-learn 1.9.1 y xgboost 3.4.1.
+# Tablero
+streamlit==1.67.0
+plotly==7.2.0
+# Datos y modelos
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+xgboost==3.4.1
+joblib==1.6.0
+pyarrow==26.0.1
+# Descarga de datos crudos desde Google Drive
+gdown==6.5.2
+# Notebooks (solo para reproducir el proceso analítico)
+jupyter==1.1.1
+nbformat==5.11.1
