@@ -1,0 +1,1021 @@
+{
+  "fecha_entrenamiento": "2026-12-03",
+  "semilla": 42,
+  "versiones": {
+    "python": "3.13.18",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "pandas": "3.0.5"
+  },
+  "unidad": "cuenta",
+  "corte": "día 30 desde el alta (T0 + 30)",
+  "horizonte": "baja en los 60 días siguientes (días 31–90)",
+  "particion": {
+    "entrenamiento": "altas 1-mar a 31-may-2026",
+    "evaluacion": "altas 1-jun a 17-jul-2026",
+    "n_entrenamiento": 577,
+    "bajas_entrenamiento": 150,
+    "n_eval": 266,
+    "bajas_eval": 62
+  },
+  "riesgo": {
+    "archivo": "riesgo_logistica.joblib",
+    "tipo": "Regresión logística L2 (HO5, contrato del Churn Engine)",
+    "variables": [
+      "F01_wapi",
+      "F02_arranque_pre",
+      "F03_dias_obs",
+      "F04_uso_rel",
+      "F06_log_msj_dia",
+      "F07_1",
+      "F07_2mas",
+      "log_tk",
+      "F10_f",
+      "sin_tickets"
+    ],
+    "C": 0.001,
+    "rejilla_C": [
+      0.001,
+      0.002848035868435802,
+      0.008111308307896872,
+      0.02310129700083159,
+      0.0657933224657568,
+      0.1873817422860383,
+      0.5336699231206307,
+      1.5199110829529332,
+      4.328761281083057,
+      12.32846739442066,
+      35.11191734215127,
+      100.0
+    ],
+    "validacion_cruzada": "estratificada repetida 5 × 10, PR-AUC",
+    "pr_auc_cv": [
+      0.3678,
+      0.0637
+    ],
+    "coeficientes_estandarizados": {
+      "F01_wapi": 0.0003,
+      "F02_arranque_pre": 0.0108,
+      "F03_dias_obs": -0.0007,
+      "F04_uso_rel": -0.0186,
+      "F06_log_msj_dia": -0.0181,
+      "F07_1": 0.0181,
+      "F07_2mas": -0.0234,
+      "log_tk": -0.0097,
+      "F10_f": -0.0047,
+      "sin_tickets": 0.0135
+    }
+  },
+  "alternativo": {
+    "archivo": "alternativo_xgb.joblib",
+    "tipo": "XGBoost (E4)",
+    "variables": [
+      "F01_wapi",
+      "F02_arranque_pre",
+      "F03_dias_obs",
+      "F04_uso_rel",
+      "F06_log_msj_dia",
+      "F07_1",
+      "F07_2mas",
+      "log_tk",
+      "F10_f",
+      "sin_tickets",
+      "F13_mora",
+      "F22_lenta",
+      "F23_sin_conex14",
+      "log_mrr"
+    ],
+    "n_arboles": 10
+  },
+  "perfiles": {
+    "archivo": "perfiles_kmeans.joblib",
+    "variables": [
+      "F04_uso_rel",
+      "F06_log_msj_dia",
+      "F02_arranque_pre",
+      "F07_c",
+      "log_tk",
+      "K12",
+      "F13_mora"
+    ],
+    "k": 4,
+    "tasa_baja": [
+      {
+        "perfil": "Activas acompañadas",
+        "cuentas": 239,
+        "bajas": 50
+      },
+      {
+        "perfil": "Autónomas con pre-actividad",
+        "cuentas": 282,
+        "bajas": 69
+      },
+      {
+        "perfil": "Fricción de soporte",
+        "cuentas": 184,
+        "bajas": 44
+      },
+      {
+        "perfil": "Sin activación",
+        "cuentas": 138,
+        "bajas": 49
+      }
+    ]
+  },
+  "metricas_eval": [
+    {
+      "modelo": "Prevalencia (sin modelo)",
+      "pr_auc": 0.2331,
+      "ic95": [
+        0.1842,
+        0.282
+      ],
+      "roc_auc": 0.5,
+      "brier": 0.1795,
+      "pendiente_calibracion": null
+    },
+    {
+      "modelo": "Regla simple (uso bajo)",
+      "pr_auc": 0.2779,
+      "ic95": [
+        0.214,
+        0.3545
+      ],
+      "roc_auc": 0.5825,
+      "brier": 0.3045,
+      "pendiente_calibracion": null
+    },
+    {
+      "modelo": "Nuestro modelo (logística)",
+      "pr_auc": 0.2738,
+      "ic95": [
+        0.2075,
+        0.3811
+      ],
+      "roc_auc": 0.5275,
+      "brier": 0.1793,
+      "pendiente_calibracion": 2.48
+    },
+    {
+      "modelo": "Modelo alternativo (XGBoost)",
+      "pr_auc": 0.3649,
+      "ic95": [
+        0.273,
+        0.4941
+      ],
+      "roc_auc": 0.6107,
+      "brier": 0.2421,
+      "pendiente_calibracion": 1.61
+    }
+  ],
+  "curvas_k": {
+    "Regla simple (uso bajo)": [
+      {
+        "K": 1,
+        "revisadas": 7,
+        "capturadas": 2,
+        "recall": 0.0323,
+        "precision": 0.2857
+      },
+      {
+        "K": 2,
+        "revisadas": 14,
+        "capturadas": 4,
+        "recall": 0.0645,
+        "precision": 0.2857
+      },
+      {
+        "K": 3,
+        "revisadas": 21,
+        "capturadas": 6,
+        "recall": 0.0968,
+        "precision": 0.2857
+      },
+      {
+        "K": 4,
+        "revisadas": 28,
+        "capturadas": 12,
+        "recall": 0.1935,
+        "precision": 0.4286
+      },
+      {
+        "K": 5,
+        "revisadas": 35,
+        "capturadas": 16,
+        "recall": 0.2581,
+        "precision": 0.4571
+      },
+      {
+        "K": 6,
+        "revisadas": 42,
+        "capturadas": 17,
+        "recall": 0.2742,
+        "precision": 0.4048
+      },
+      {
+        "K": 7,
+        "revisadas": 49,
+        "capturadas": 18,
+        "recall": 0.2903,
+        "precision": 0.3673
+      },
+      {
+        "K": 8,
+        "revisadas": 56,
+        "capturadas": 19,
+        "recall": 0.3065,
+        "precision": 0.3393
+      },
+      {
+        "K": 9,
+        "revisadas": 63,
+        "capturadas": 23,
+        "recall": 0.371,
+        "precision": 0.3651
+      },
+      {
+        "K": 10,
+        "revisadas": 70,
+        "capturadas": 25,
+        "recall": 0.4032,
+        "precision": 0.3571
+      },
+      {
+        "K": 11,
+        "revisadas": 77,
+        "capturadas": 26,
+        "recall": 0.4194,
+        "precision": 0.3377
+      },
+      {
+        "K": 12,
+        "revisadas": 84,
+        "capturadas": 27,
+        "recall": 0.4355,
+        "precision": 0.3214
+      },
+      {
+        "K": 13,
+        "revisadas": 91,
+        "capturadas": 28,
+        "recall": 0.4516,
+        "precision": 0.3077
+      },
+      {
+        "K": 14,
+        "revisadas": 98,
+        "capturadas": 29,
+        "recall": 0.4677,
+        "precision": 0.2959
+      },
+      {
+        "K": 15,
+        "revisadas": 105,
+        "capturadas": 29,
+        "recall": 0.4677,
+        "precision": 0.2762
+      },
+      {
+        "K": 16,
+        "revisadas": 112,
+        "capturadas": 31,
+        "recall": 0.5,
+        "precision": 0.2768
+      },
+      {
+        "K": 17,
+        "revisadas": 119,
+        "capturadas": 32,
+        "recall": 0.5161,
+        "precision": 0.2689
+      },
+      {
+        "K": 18,
+        "revisadas": 126,
+        "capturadas": 34,
+        "recall": 0.5484,
+        "precision": 0.2698
+      },
+      {
+        "K": 19,
+        "revisadas": 133,
+        "capturadas": 38,
+        "recall": 0.6129,
+        "precision": 0.2857
+      },
+      {
+        "K": 20,
+        "revisadas": 140,
+        "capturadas": 39,
+        "recall": 0.629,
+        "precision": 0.2786
+      },
+      {
+        "K": 21,
+        "revisadas": 147,
+        "capturadas": 43,
+        "recall": 0.6935,
+        "precision": 0.2925
+      },
+      {
+        "K": 22,
+        "revisadas": 154,
+        "capturadas": 44,
+        "recall": 0.7097,
+        "precision": 0.2857
+      },
+      {
+        "K": 23,
+        "revisadas": 161,
+        "capturadas": 45,
+        "recall": 0.7258,
+        "precision": 0.2795
+      },
+      {
+        "K": 24,
+        "revisadas": 168,
+        "capturadas": 47,
+        "recall": 0.7581,
+        "precision": 0.2798
+      },
+      {
+        "K": 25,
+        "revisadas": 175,
+        "capturadas": 48,
+        "recall": 0.7742,
+        "precision": 0.2743
+      },
+      {
+        "K": 26,
+        "revisadas": 182,
+        "capturadas": 49,
+        "recall": 0.7903,
+        "precision": 0.2692
+      },
+      {
+        "K": 27,
+        "revisadas": 189,
+        "capturadas": 50,
+        "recall": 0.8065,
+        "precision": 0.2646
+      },
+      {
+        "K": 28,
+        "revisadas": 196,
+        "capturadas": 50,
+        "recall": 0.8065,
+        "precision": 0.2551
+      },
+      {
+        "K": 29,
+        "revisadas": 202,
+        "capturadas": 51,
+        "recall": 0.8226,
+        "precision": 0.2525
+      },
+      {
+        "K": 30,
+        "revisadas": 207,
+        "capturadas": 51,
+        "recall": 0.8226,
+        "precision": 0.2464
+      },
+      {
+        "K": 31,
+        "revisadas": 212,
+        "capturadas": 52,
+        "recall": 0.8387,
+        "precision": 0.2453
+      },
+      {
+        "K": 32,
+        "revisadas": 217,
+        "capturadas": 53,
+        "recall": 0.8548,
+        "precision": 0.2442
+      },
+      {
+        "K": 33,
+        "revisadas": 222,
+        "capturadas": 54,
+        "recall": 0.871,
+        "precision": 0.2432
+      },
+      {
+        "K": 34,
+        "revisadas": 227,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2467
+      },
+      {
+        "K": 35,
+        "revisadas": 232,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2414
+      },
+      {
+        "K": 36,
+        "revisadas": 237,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2363
+      },
+      {
+        "K": 37,
+        "revisadas": 242,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2314
+      },
+      {
+        "K": 38,
+        "revisadas": 247,
+        "capturadas": 59,
+        "recall": 0.9516,
+        "precision": 0.2389
+      },
+      {
+        "K": 39,
+        "revisadas": 252,
+        "capturadas": 60,
+        "recall": 0.9677,
+        "precision": 0.2381
+      },
+      {
+        "K": 40,
+        "revisadas": 256,
+        "capturadas": 61,
+        "recall": 0.9839,
+        "precision": 0.2383
+      }
+    ],
+    "Nuestro modelo (logística)": [
+      {
+        "K": 1,
+        "revisadas": 7,
+        "capturadas": 3,
+        "recall": 0.0484,
+        "precision": 0.4286
+      },
+      {
+        "K": 2,
+        "revisadas": 14,
+        "capturadas": 6,
+        "recall": 0.0968,
+        "precision": 0.4286
+      },
+      {
+        "K": 3,
+        "revisadas": 21,
+        "capturadas": 8,
+        "recall": 0.129,
+        "precision": 0.381
+      },
+      {
+        "K": 4,
+        "revisadas": 28,
+        "capturadas": 11,
+        "recall": 0.1774,
+        "precision": 0.3929
+      },
+      {
+        "K": 5,
+        "revisadas": 35,
+        "capturadas": 12,
+        "recall": 0.1935,
+        "precision": 0.3429
+      },
+      {
+        "K": 6,
+        "revisadas": 42,
+        "capturadas": 15,
+        "recall": 0.2419,
+        "precision": 0.3571
+      },
+      {
+        "K": 7,
+        "revisadas": 49,
+        "capturadas": 16,
+        "recall": 0.2581,
+        "precision": 0.3265
+      },
+      {
+        "K": 8,
+        "revisadas": 56,
+        "capturadas": 18,
+        "recall": 0.2903,
+        "precision": 0.3214
+      },
+      {
+        "K": 9,
+        "revisadas": 63,
+        "capturadas": 21,
+        "recall": 0.3387,
+        "precision": 0.3333
+      },
+      {
+        "K": 10,
+        "revisadas": 70,
+        "capturadas": 22,
+        "recall": 0.3548,
+        "precision": 0.3143
+      },
+      {
+        "K": 11,
+        "revisadas": 77,
+        "capturadas": 22,
+        "recall": 0.3548,
+        "precision": 0.2857
+      },
+      {
+        "K": 12,
+        "revisadas": 84,
+        "capturadas": 24,
+        "recall": 0.3871,
+        "precision": 0.2857
+      },
+      {
+        "K": 13,
+        "revisadas": 91,
+        "capturadas": 26,
+        "recall": 0.4194,
+        "precision": 0.2857
+      },
+      {
+        "K": 14,
+        "revisadas": 98,
+        "capturadas": 28,
+        "recall": 0.4516,
+        "precision": 0.2857
+      },
+      {
+        "K": 15,
+        "revisadas": 105,
+        "capturadas": 29,
+        "recall": 0.4677,
+        "precision": 0.2762
+      },
+      {
+        "K": 16,
+        "revisadas": 112,
+        "capturadas": 29,
+        "recall": 0.4677,
+        "precision": 0.2589
+      },
+      {
+        "K": 17,
+        "revisadas": 119,
+        "capturadas": 29,
+        "recall": 0.4677,
+        "precision": 0.2437
+      },
+      {
+        "K": 18,
+        "revisadas": 126,
+        "capturadas": 31,
+        "recall": 0.5,
+        "precision": 0.246
+      },
+      {
+        "K": 19,
+        "revisadas": 133,
+        "capturadas": 31,
+        "recall": 0.5,
+        "precision": 0.2331
+      },
+      {
+        "K": 20,
+        "revisadas": 140,
+        "capturadas": 34,
+        "recall": 0.5484,
+        "precision": 0.2429
+      },
+      {
+        "K": 21,
+        "revisadas": 147,
+        "capturadas": 35,
+        "recall": 0.5645,
+        "precision": 0.2381
+      },
+      {
+        "K": 22,
+        "revisadas": 154,
+        "capturadas": 36,
+        "recall": 0.5806,
+        "precision": 0.2338
+      },
+      {
+        "K": 23,
+        "revisadas": 161,
+        "capturadas": 38,
+        "recall": 0.6129,
+        "precision": 0.236
+      },
+      {
+        "K": 24,
+        "revisadas": 168,
+        "capturadas": 40,
+        "recall": 0.6452,
+        "precision": 0.2381
+      },
+      {
+        "K": 25,
+        "revisadas": 175,
+        "capturadas": 40,
+        "recall": 0.6452,
+        "precision": 0.2286
+      },
+      {
+        "K": 26,
+        "revisadas": 182,
+        "capturadas": 43,
+        "recall": 0.6935,
+        "precision": 0.2363
+      },
+      {
+        "K": 27,
+        "revisadas": 189,
+        "capturadas": 43,
+        "recall": 0.6935,
+        "precision": 0.2275
+      },
+      {
+        "K": 28,
+        "revisadas": 196,
+        "capturadas": 45,
+        "recall": 0.7258,
+        "precision": 0.2296
+      },
+      {
+        "K": 29,
+        "revisadas": 202,
+        "capturadas": 45,
+        "recall": 0.7258,
+        "precision": 0.2228
+      },
+      {
+        "K": 30,
+        "revisadas": 207,
+        "capturadas": 47,
+        "recall": 0.7581,
+        "precision": 0.2271
+      },
+      {
+        "K": 31,
+        "revisadas": 212,
+        "capturadas": 47,
+        "recall": 0.7581,
+        "precision": 0.2217
+      },
+      {
+        "K": 32,
+        "revisadas": 217,
+        "capturadas": 50,
+        "recall": 0.8065,
+        "precision": 0.2304
+      },
+      {
+        "K": 33,
+        "revisadas": 222,
+        "capturadas": 51,
+        "recall": 0.8226,
+        "precision": 0.2297
+      },
+      {
+        "K": 34,
+        "revisadas": 227,
+        "capturadas": 52,
+        "recall": 0.8387,
+        "precision": 0.2291
+      },
+      {
+        "K": 35,
+        "revisadas": 232,
+        "capturadas": 53,
+        "recall": 0.8548,
+        "precision": 0.2284
+      },
+      {
+        "K": 36,
+        "revisadas": 237,
+        "capturadas": 55,
+        "recall": 0.8871,
+        "precision": 0.2321
+      },
+      {
+        "K": 37,
+        "revisadas": 242,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2314
+      },
+      {
+        "K": 38,
+        "revisadas": 247,
+        "capturadas": 58,
+        "recall": 0.9355,
+        "precision": 0.2348
+      },
+      {
+        "K": 39,
+        "revisadas": 252,
+        "capturadas": 60,
+        "recall": 0.9677,
+        "precision": 0.2381
+      },
+      {
+        "K": 40,
+        "revisadas": 256,
+        "capturadas": 61,
+        "recall": 0.9839,
+        "precision": 0.2383
+      }
+    ],
+    "Modelo alternativo (XGBoost)": [
+      {
+        "K": 1,
+        "revisadas": 7,
+        "capturadas": 2,
+        "recall": 0.0323,
+        "precision": 0.2857
+      },
+      {
+        "K": 2,
+        "revisadas": 14,
+        "capturadas": 7,
+        "recall": 0.1129,
+        "precision": 0.5
+      },
+      {
+        "K": 3,
+        "revisadas": 21,
+        "capturadas": 11,
+        "recall": 0.1774,
+        "precision": 0.5238
+      },
+      {
+        "K": 4,
+        "revisadas": 28,
+        "capturadas": 14,
+        "recall": 0.2258,
+        "precision": 0.5
+      },
+      {
+        "K": 5,
+        "revisadas": 35,
+        "capturadas": 17,
+        "recall": 0.2742,
+        "precision": 0.4857
+      },
+      {
+        "K": 6,
+        "revisadas": 42,
+        "capturadas": 17,
+        "recall": 0.2742,
+        "precision": 0.4048
+      },
+      {
+        "K": 7,
+        "revisadas": 49,
+        "capturadas": 21,
+        "recall": 0.3387,
+        "precision": 0.4286
+      },
+      {
+        "K": 8,
+        "revisadas": 56,
+        "capturadas": 22,
+        "recall": 0.3548,
+        "precision": 0.3929
+      },
+      {
+        "K": 9,
+        "revisadas": 63,
+        "capturadas": 23,
+        "recall": 0.371,
+        "precision": 0.3651
+      },
+      {
+        "K": 10,
+        "revisadas": 70,
+        "capturadas": 24,
+        "recall": 0.3871,
+        "precision": 0.3429
+      },
+      {
+        "K": 11,
+        "revisadas": 77,
+        "capturadas": 24,
+        "recall": 0.3871,
+        "precision": 0.3117
+      },
+      {
+        "K": 12,
+        "revisadas": 84,
+        "capturadas": 26,
+        "recall": 0.4194,
+        "precision": 0.3095
+      },
+      {
+        "K": 13,
+        "revisadas": 91,
+        "capturadas": 28,
+        "recall": 0.4516,
+        "precision": 0.3077
+      },
+      {
+        "K": 14,
+        "revisadas": 98,
+        "capturadas": 28,
+        "recall": 0.4516,
+        "precision": 0.2857
+      },
+      {
+        "K": 15,
+        "revisadas": 105,
+        "capturadas": 30,
+        "recall": 0.4839,
+        "precision": 0.2857
+      },
+      {
+        "K": 16,
+        "revisadas": 112,
+        "capturadas": 31,
+        "recall": 0.5,
+        "precision": 0.2768
+      },
+      {
+        "K": 17,
+        "revisadas": 119,
+        "capturadas": 32,
+        "recall": 0.5161,
+        "precision": 0.2689
+      },
+      {
+        "K": 18,
+        "revisadas": 126,
+        "capturadas": 36,
+        "recall": 0.5806,
+        "precision": 0.2857
+      },
+      {
+        "K": 19,
+        "revisadas": 133,
+        "capturadas": 38,
+        "recall": 0.6129,
+        "precision": 0.2857
+      },
+      {
+        "K": 20,
+        "revisadas": 140,
+        "capturadas": 39,
+        "recall": 0.629,
+        "precision": 0.2786
+      },
+      {
+        "K": 21,
+        "revisadas": 147,
+        "capturadas": 41,
+        "recall": 0.6613,
+        "precision": 0.2789
+      },
+      {
+        "K": 22,
+        "revisadas": 154,
+        "capturadas": 42,
+        "recall": 0.6774,
+        "precision": 0.2727
+      },
+      {
+        "K": 23,
+        "revisadas": 161,
+        "capturadas": 44,
+        "recall": 0.7097,
+        "precision": 0.2733
+      },
+      {
+        "K": 24,
+        "revisadas": 168,
+        "capturadas": 47,
+        "recall": 0.7581,
+        "precision": 0.2798
+      },
+      {
+        "K": 25,
+        "revisadas": 175,
+        "capturadas": 48,
+        "recall": 0.7742,
+        "precision": 0.2743
+      },
+      {
+        "K": 26,
+        "revisadas": 182,
+        "capturadas": 49,
+        "recall": 0.7903,
+        "precision": 0.2692
+      },
+      {
+        "K": 27,
+        "revisadas": 189,
+        "capturadas": 52,
+        "recall": 0.8387,
+        "precision": 0.2751
+      },
+      {
+        "K": 28,
+        "revisadas": 196,
+        "capturadas": 55,
+        "recall": 0.8871,
+        "precision": 0.2806
+      },
+      {
+        "K": 29,
+        "revisadas": 202,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2772
+      },
+      {
+        "K": 30,
+        "revisadas": 207,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2705
+      },
+      {
+        "K": 31,
+        "revisadas": 212,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2642
+      },
+      {
+        "K": 32,
+        "revisadas": 217,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2581
+      },
+      {
+        "K": 33,
+        "revisadas": 222,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2523
+      },
+      {
+        "K": 34,
+        "revisadas": 227,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2467
+      },
+      {
+        "K": 35,
+        "revisadas": 232,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2414
+      },
+      {
+        "K": 36,
+        "revisadas": 237,
+        "capturadas": 56,
+        "recall": 0.9032,
+        "precision": 0.2363
+      },
+      {
+        "K": 37,
+        "revisadas": 242,
+        "capturadas": 58,
+        "recall": 0.9355,
+        "precision": 0.2397
+      },
+      {
+        "K": 38,
+        "revisadas": 247,
+        "capturadas": 58,
+        "recall": 0.9355,
+        "precision": 0.2348
+      },
+      {
+        "K": 39,
+        "revisadas": 252,
+        "capturadas": 58,
+        "recall": 0.9355,
+        "precision": 0.2302
+      },
+      {
+        "K": 40,
+        "revisadas": 256,
+        "capturadas": 58,
+        "recall": 0.9355,
+        "precision": 0.2266
+      }
+    ]
+  },
+  "umbral_respuesta_lenta_min": 10.47,
+  "tope_tickets_p99": 8.240000000000009
+}
