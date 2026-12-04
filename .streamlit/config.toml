@@ -1,0 +1,10 @@
+# Tema del tablero: mismos valores que app/estilos.py y docs/diseno/sistema_visual.md
+[theme]
+primaryColor = "#4338CA"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F7FB"
+textColor = "#1F2937"
+font = "sans serif"
+
+[server]
+maxUploadSize = 20   # MB; suficiente para miles de cuentas en la plantilla
